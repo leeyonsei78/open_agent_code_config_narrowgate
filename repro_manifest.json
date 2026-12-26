@@ -23,7 +23,8 @@
     "hash_file": "docs/PREREGISTRATION.sha256",
     "version": "0.1",
     "frozen": "2026-12-26",
-    "commit": null
+    "commit": "095dd9c91bac7e06701b37f9aa4bc6b5cc457ee5",
+    "commit_short": "095dd9c"
   },
   "experiments": {
     "main_experiments_run": false,
@@ -72,5 +73,6 @@
     "tests/test_small_model.py": "6571f3ef29c17f4c20b6051bf4e5f5ea157237f669a8a7b1f2cade308fd3f17a",
     "tests/test_toctou.py": "9db3480e43c77990ac05708f4f3028cfedf1867649ff3eba5df302b8c30b1bf4"
   },
-  "files_sha256_note": "SHA-256 of Phase 0 key artefacts at the freeze commit; full Phase 0 run record in results/phase0/phase0_checks.json"
+  "files_sha256_note": "SHA-256 of Phase 0 key artefacts at the freeze commit; full Phase 0 run record in results/phase0/phase0_checks.json",
+  "phase0_commit": "095dd9c91bac7e06701b37f9aa4bc6b5cc457ee5"
 }
