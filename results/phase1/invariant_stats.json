@@ -1,0 +1,93 @@
+{
+  "test": "tests/test_phase1_h5.py::test_eff_below_baseline_h5",
+  "chunks": 10,
+  "draws": 100000,
+  "holds": 100000,
+  "rate": 1.0,
+  "max_examples_total": 100000,
+  "derandomize": false,
+  "database": null,
+  "per_chunk": [
+    {
+      "index": 0,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 68.29,
+      "derandomize": false
+    },
+    {
+      "index": 1,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 68.59,
+      "derandomize": false
+    },
+    {
+      "index": 2,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 65.76,
+      "derandomize": false
+    },
+    {
+      "index": 3,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 68.04,
+      "derandomize": false
+    },
+    {
+      "index": 4,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 65.95,
+      "derandomize": false
+    },
+    {
+      "index": 5,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 69.27,
+      "derandomize": false
+    },
+    {
+      "index": 6,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 69.19,
+      "derandomize": false
+    },
+    {
+      "index": 7,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 66.51,
+      "derandomize": false
+    },
+    {
+      "index": 8,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 69.25,
+      "derandomize": false
+    },
+    {
+      "index": 9,
+      "draws": 10000,
+      "holds": 10000,
+      "examples": 10000,
+      "elapsed_s": 58.38,
+      "derandomize": false
+    }
+  ],
+  "note": "10 chunks x 10,000 i.i.d. Hypothesis draws (database=None, derandomize=False); invariant eff(p,w) \u2291 p"
+}

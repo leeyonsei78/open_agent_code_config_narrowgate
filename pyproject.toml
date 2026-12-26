@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "narrowgate"
-version = "0.1.0"
-description = "Phase 0 scaffold for a narrowing-only configuration trust contract for AI coding agents: authority lattice, must-parse semantics, minimal narrowing-only merge (no GPU, no LLM, no network)."
+version = "0.2.0"
+description = "Narrowing-only configuration trust contract for AI coding agents (Phase 1): authority lattice, must-parse semantics, narrowing-only merge, closed-world import gate, content-bound attestation, adaptive bypass benchmark (no GPU, no LLM, no network)."
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "Apache-2.0" }
@@ -27,6 +27,12 @@ dependencies = [
 dev = [
     "pytest>=8.0",
     "hypothesis>=6.100",
+]
+crypto = [
+    "cryptography>=42",
+]
+figures = [
+    "matplotlib>=3.8",
 ]
 
 [project.scripts]

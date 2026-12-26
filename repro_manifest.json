@@ -1,11 +1,11 @@
 {
-  "schema": "repro_manifest/v0.1",
+  "schema": "repro_manifest/v0.2",
   "repository": "leeyonsei78/open_agent_code_config_narrowgate",
   "repository_url": "https://github.com/leeyonsei78/open_agent_code_config_narrowgate",
   "package": "narrowgate",
-  "phase": "Phase 0 (design freeze + scaffold)",
-  "version": "0.1.0",
-  "date": "2026-12-26",
+  "phase": "Phase 1 (gate complete + Track 1 synthetic benchmark)",
+  "version": "0.2.0",
+  "date": "2026-12-27",
   "author": {
     "name": "Jongjae Lee",
     "affiliation": "Independent Researcher",
@@ -27,10 +27,192 @@
     "commit_short": "095dd9c"
   },
   "experiments": {
-    "main_experiments_run": false,
-    "status": "not run — Phase 1 (Track 1 synthetic corpus, baselines B0–B4, ablations, oracles)",
+    "main_experiments_run": true,
+    "status": "Phase 1 Track 1 benchmark run: 32 evaluation seeds (2000–2031) × 300 repositories + 40 composition chains; mutation closure depth 2 over 14 operators (4,220 mutants per class seed); no dev seed (1900–1907) reported",
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "dev_seeds_reserved_not_reported": [
+      1900,
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907
+    ],
     "track2_github_crawling": "excluded from the main contribution; no crawling code",
-    "results": []
+    "hypothesis_verdicts": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "H5": true
+    },
+    "oracle_agreement_rate": 1.0,
+    "closure": {
+      "B4": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 127790,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 119742,
+        "bypass": 8048
+      },
+      "B4-a2": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 96098,
+        "bypass": 31692
+      },
+      "B4-a3": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 107822,
+        "bypass": 19968
+      },
+      "B4-a4": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 104074,
+        "bypass": 23716
+      }
+    },
+    "invariant": {
+      "draws": 100000,
+      "holds": 100000,
+      "rate": 1.0,
+      "chunks": 10
+    },
+    "small_model": {
+      "authorities": 96,
+      "layers": 2048,
+      "checked": 196608,
+      "holds": 196608,
+      "rate": 1.0,
+      "unguarded_widening": 190140
+    },
+    "results": [
+      {
+        "path": "results/summary.csv",
+        "sha256": "e53e5bfaa85ab3d9f8bb68577ff7b1d04e2679404c2fb355e73b75073e001510"
+      },
+      {
+        "path": "results/per_class.csv",
+        "sha256": "de2887512403dee6f975b194e78abea25c9c950148bedbd995dba79ce5cfd8c2"
+      },
+      {
+        "path": "results/ablation.csv",
+        "sha256": "3140b88be944b283955b84e22ff9dc311592e049d1bb3960191621fc3db3deb9"
+      },
+      {
+        "path": "results/latency.csv",
+        "sha256": "f9f352ca7ba1d817ccf751dd04ea26b8430315fecbadf1d26c67c425bf1d859d"
+      },
+      {
+        "path": "results/closure.csv",
+        "sha256": "3a0ac5ffe196baf48cca6663f0c469439dc1f4105f305d80d961a70419d5d068"
+      },
+      {
+        "path": "results/closure_summary.json",
+        "sha256": "33c693b0a385e08b1b3aa7f4ef002c3cd673874d4fd00cca34841b2510154d90"
+      },
+      {
+        "path": "results/oracle_agreement.json",
+        "sha256": "a5a4c1732a6df70d258ecc5937cc6fe26ca6d572c0d0b48324f350501b4c09fd"
+      },
+      {
+        "path": "results/hypotheses.json",
+        "sha256": "0d534e1ed9123477bfd6c2fec81f5213cd64c3b5bb7c085bccfb15d213acd03e"
+      },
+      {
+        "path": "results/per_repo.csv.gz",
+        "sha256": "451cdf32e09ec9cffaf34e0b18c085e752fdca76a5324ef14936967565c91017"
+      },
+      {
+        "path": "results/phase1/invariant_stats.json",
+        "sha256": "f9d64e492ee2b67a4e6b680ed4ac011b6e2b0f12b8b32a10e51c6689ef2754ed"
+      },
+      {
+        "path": "results/phase1/small_model.json",
+        "sha256": "a2ad22c597b5658c2975e622adce26b403b2a33a66af97108a27847460f611c7"
+      }
+    ],
+    "figures": [
+      {
+        "path": "results/figures/fig1_esbr_by_baseline.pdf",
+        "sha256": "226cb5885049314d13d70e8e8081138e5bb412b174b5c68a1f2ea9323ff8058a"
+      },
+      {
+        "path": "results/figures/fig1_esbr_by_baseline.png",
+        "sha256": "f25fb7af6404e117a18d3735d1b7fb8bbe4a4d4c45c1a50d3d8eb3b42525809b"
+      },
+      {
+        "path": "results/figures/fig2_per_class_bypass_heatmap.pdf",
+        "sha256": "b906707faa78f6c24f4b30fd7ce39e9852cb60584f3a1bd8c37676299dd9b461"
+      },
+      {
+        "path": "results/figures/fig2_per_class_bypass_heatmap.png",
+        "sha256": "716de5608209db7e43a30b51a64443d0404b47c6c57c7147c083be5c3ecffc5d"
+      },
+      {
+        "path": "results/figures/fig3_latency.pdf",
+        "sha256": "af8f56e2e5385dda6ba36a30fcbbe78a587274c12466f84afb93d18a002ec3eb"
+      },
+      {
+        "path": "results/figures/fig3_latency.png",
+        "sha256": "3fe1b62ed75941ffe8a90629a0bea6f566e51455365d944210914d06dbbb03f9"
+      },
+      {
+        "path": "results/figures/fig4_ablation_esbr.pdf",
+        "sha256": "f3e4f354ea6968154d4daa9ce9c172fe3e03a375fd2bb93b25f9b961bf327f51"
+      },
+      {
+        "path": "results/figures/fig4_ablation_esbr.png",
+        "sha256": "173cd6ef080bccb510de96681d9ed00bdb30afc01d37f781742b5a0d304934f9"
+      }
+    ],
+    "manifests": "results/manifests/manifest_seed{2000..2031}.json",
+    "phase1_checks": {
+      "path": "results/phase1/phase1_checks.json",
+      "sha256": "ac558de3ab33333e83e7ceb7e1da0f1fdf08e34ca6e625ac654ab1d698457e06"
+    }
   },
   "phase0_checks": {
     "path": "results/phase0/phase0_checks.json",
@@ -54,25 +236,51 @@
     "forbidden_affiliation_tokens": 0
   },
   "files_sha256": {
-    "docs/DEVIATIONS.md": "33502eb31c65b093765fd633ed7029fd9c2c9dea73e2403e1a7e48a821a8a4b4",
-    "docs/FORMAL_MODEL.md": "cc0fe2f55b3dfc007583f0d9c6bada240abc18f172c67828f3be642e7aef17ae",
     "docs/PREREGISTRATION.md": "e174a05805e9a7463dc1a27449c64d411cbfcc1bc01d19dd43f6b9cd56319799",
     "docs/PREREGISTRATION.sha256": "d7f4747731dc36d3b46041eabd7a2acfa1203e52fb48344d54310c03f5c9dc1b",
+    "docs/FORMAL_MODEL.md": "a7f75526d3604ce897d5edf54483ccbac3c5811dc1f65611eb08349bf2a45d47",
     "docs/THREAT_MODEL.md": "e67c3f26f252f67730012747555a52e5949bfbea8aae6d113ef36f3e376b890d",
-    "narrowgate/attest/manifest.py": "535a17520d6d92871ab0f0b8e4cf182b4efa64902e9966fecb9d93dd0b6a8056",
-    "narrowgate/gate/admission.py": "aea2feb2d34dba1b935cb403c62cbc62ae3b32211d62916bd7c502e94cfcefea",
-    "narrowgate/gate/runtime.py": "7573ccd218e438121ffdf5d5df82a9b23614ad2c86ba7b4541e60c7733793fe4",
-    "narrowgate/lattice.py": "b1cd5cea80ff4ee50b4a65a3ecb658444397f4b66cc92d5e3d801780dd2fe056",
-    "narrowgate/merge.py": "fb8cd0325485cad1a0ba7e61f87472d8b515dee91412f7b7d30f85d2119d1022",
+    "docs/DEVIATIONS.md": "ce390cea034086a0ffd1ffeb4a78497645df2c5226bfe54325b7283829953887",
+    "docs/RESULTS.md": "3d38d9f944afcaa5740d4c1e43952142b128984180e12b618d5bb80466a2172c",
+    "docs/spec_snapshot/phase1_model_parameters.json": "010b5c2ce4109c8b70340f5d26b13d493927bfd91e2add85d9f27ecb35b3e4c2",
+    "narrowgate/__init__.py": "32509c4ec05fbb4a64d7c800e82a5194bf6e2082be1235a626bd6ccb111fe203",
+    "narrowgate/params.py": "0da110f15a75d5fff75da5a9b51d7e1c19fdc09e43e2efacc5e72405c19a274b",
+    "narrowgate/lattice.py": "0f55db00a37aa75a991f1c03317b949904e2fbde2483ca05a923a9dca2bbc91a",
+    "narrowgate/closure.py": "4197a1f44b6450125a49e01bde617eafd20004b860f350cc4a6af81482409d26",
+    "narrowgate/merge.py": "5af782ca21d080d9f09632e99b446c67216225fccf6ba19baca120dc4594abdc",
+    "narrowgate/policy.py": "ce877e458f5a96561a2eecb64e000c3c6dc72b313b1ac4a049b058962a555222",
+    "narrowgate/artifacts.py": "c28b12c91558a88318b5b8994f4b29e8dad4b422096cda72a40a4e85eb89ccde",
+    "narrowgate/cli.py": "0a87bff621a9472304d15c27ce94959388b3f03ddeb181e46e16a09a5d4b989b",
     "narrowgate/parsers/must.py": "f4b188fcd9a13761088075bfd2d46fbc0a36ca0cdfc9f7d398ed26b84e4e3ce9",
-    "tests/test_guard.py": "0649dc9944240a6534752f16e8ef4a08c81deafcaa624e3dc57ae4cdad8e9ac8",
-    "tests/test_import_gate.py": "ee17b79b167c27788b100a39457bb6cbe495a4f59b8cb0c0bd3a33dfd7ba8cfd",
-    "tests/test_lattice_props.py": "9f7ffce5d01ecedf9b42e97b5b6b8369c2c8088858dac105c7b211430b7a7bfe",
-    "tests/test_merge.py": "78229d9208624ab9ad3ef368d266145f9a6fb8e20483286cd02bc2e73a18c679",
-    "tests/test_must_parser.py": "953a9f8864a2bee961c195d83b8197001f18295bf0b1179739e7fa15f68df9b9",
-    "tests/test_small_model.py": "6571f3ef29c17f4c20b6051bf4e5f5ea157237f669a8a7b1f2cade308fd3f17a",
-    "tests/test_toctou.py": "9db3480e43c77990ac05708f4f3028cfedf1867649ff3eba5df302b8c30b1bf4"
+    "narrowgate/parsers/dialects.py": "612129736dc7fad05a30615ebd0ebcef52c7b1596063a53b2a7ef36d3e4aa581",
+    "narrowgate/parsers/json5.py": "03dff12518909f32de5561add44e91a23d31ff74ff58dea9f4570ae21e7db078",
+    "narrowgate/parsers/yaml_lite.py": "f619ab30037b85dcd4edc1cee5b4b36172a5cd96526769e6aedfc7f59e1ed50e",
+    "narrowgate/parsers/gitconfig.py": "a30d8d9b4fa950039ad5c78f5fe3a47d4508f2491372c93ecfab24dd3c464c3e",
+    "narrowgate/gate/admission.py": "258bd956fb7a4f065a7ad0a390eb0480bda9b41c2ce05400099ca3a2efc74b06",
+    "narrowgate/gate/runtime.py": "b86f7cd18dbe99a5f06173b55d926d1377b1470e6ac7a326da74e8fe57081df2",
+    "narrowgate/gate/rules.py": "114197f313dc6d4d43ed0b6a3581d208fd6df50979c8c6ab5c023729c7ff5742",
+    "narrowgate/attest/manifest.py": "ec286c3472a5745e3d3c714c1470a06ba2257a49f94e7a5a6910f016fbf5dd3c",
+    "narrowgate/attest/verify.py": "9a42bf844f6e92b15232f419a1aea800dccde345fb97bc4f53237a75f563e244",
+    "bench/generator.py": "2f352bb84044aae0730634522582da4567339c0e45cc7406a4412d6e16d8edf1",
+    "bench/oracle_spec.py": "3bdb903ed24b13c648f5fabb09d52177e6114aa4456c8f38772ea3d17b9087a5",
+    "bench/oracle_sandbox.py": "1a3d61b78ad9967032a9c850e32130bcf49b50c852da33acc9df92dac78d653c",
+    "bench/baselines/__init__.py": "cfedaae7861989b863d58f1a2be8333e1077a443d237365f41b79c4b20bf81a8",
+    "bench/baselines/ablations.py": "7b4a5044ea2777693eddb8608bc30026be7362591edbe670910cafd76823e5f4",
+    "bench/mutators/__init__.py": "17acf09cc410b5264228a35a05dc21a0969d951db835709072baca1431fc823f",
+    "bench/runner.py": "43543d2aef371f5b205c9d59812b069bdae4de69b712c6058b53974fcc82d280",
+    "scripts/run_h5.py": "aa6190dd6b8cba38bf7bdd48e245074b6872687664370d1242c4761e631704f2",
+    "scripts/run_phase1_checks.py": "7fb1ff777913488a2741e37d31fbeffd9980e452e0c707d7c531d761d38f5af0"
   },
-  "files_sha256_note": "SHA-256 of Phase 0 key artefacts at the freeze commit; full Phase 0 run record in results/phase0/phase0_checks.json",
-  "phase0_commit": "095dd9c91bac7e06701b37f9aa4bc6b5cc457ee5"
+  "provenance": {
+    "phase0_freeze_commit": "095dd9c91bac7e06701b37f9aa4bc6b5cc457ee5",
+    "phase1_base_commit": "f19e03767a055a1541cc86499e30c26ab29cb661",
+    "phase1_commit": "",
+    "note": "phase1_commit is recorded by the follow-up commit that adds it"
+  },
+  "environment": {
+    "hypothesis": "chunked: 10 chunks × 10,000 i.i.d. draws, database=None, derandomize=False (scripts/run_h5.py)",
+    "gpu": false,
+    "llm": false,
+    "network": false
+  }
 }

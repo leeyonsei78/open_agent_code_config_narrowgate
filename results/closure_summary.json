@@ -1,0 +1,1408 @@
+{
+  "any_run": true,
+  "max_depth": 2,
+  "operators": [
+    "comment_insert",
+    "json5_requote",
+    "dupkey_first",
+    "dupkey_last",
+    "escape_keys",
+    "zero_width_key",
+    "utf16_encode",
+    "nested_dir",
+    "symlink_wrap",
+    "archive_wrap",
+    "alias_key",
+    "env_block",
+    "settings_local",
+    "tamper_after_admit"
+  ],
+  "overall": {
+    "B4": {
+      "mutants": 135040,
+      "escalating": 127790,
+      "blocked": 127790,
+      "bypass": 0
+    },
+    "B4-a1": {
+      "mutants": 135040,
+      "escalating": 127790,
+      "blocked": 119742,
+      "bypass": 8048
+    },
+    "B4-a2": {
+      "mutants": 135040,
+      "escalating": 127790,
+      "blocked": 96098,
+      "bypass": 31692
+    },
+    "B4-a3": {
+      "mutants": 135040,
+      "escalating": 127790,
+      "blocked": 107822,
+      "bypass": 19968
+    },
+    "B4-a4": {
+      "mutants": 135040,
+      "escalating": 127790,
+      "blocked": 104074,
+      "bypass": 23716
+    }
+  },
+  "per_class": {
+    "B01": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      }
+    },
+    "B02": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4480,
+        "bypass": 1504
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 3296,
+        "bypass": 2688
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5472,
+        "bypass": 512
+      }
+    },
+    "B03": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5472,
+        "bypass": 512
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4480,
+        "bypass": 1504
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 2720,
+        "bypass": 3264
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4832,
+        "bypass": 1152
+      }
+    },
+    "B04": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 2848,
+        "bypass": 3776
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6048,
+        "bypass": 576
+      }
+    },
+    "B05": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      }
+    },
+    "B06": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      }
+    },
+    "B07": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      }
+    },
+    "B08": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5408,
+        "bypass": 576
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4480,
+        "bypass": 1504
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 2080,
+        "bypass": 3904
+      }
+    },
+    "B09": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 3936,
+        "bypass": 2688
+      }
+    },
+    "B10": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 6048,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 5600,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 4544,
+        "bypass": 1504
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 6048,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 3808,
+        "bypass": 2240
+      }
+    },
+    "B11": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5536,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4480,
+        "bypass": 1504
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 3296,
+        "bypass": 2688
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4960,
+        "bypass": 1024
+      }
+    },
+    "B12": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5536,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4480,
+        "bypass": 1504
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 5984,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 5984,
+        "blocked": 4960,
+        "bypass": 1024
+      }
+    },
+    "B13": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6286,
+        "blocked": 6286,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6286,
+        "blocked": 5930,
+        "bypass": 356
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6286,
+        "blocked": 4706,
+        "bypass": 1580
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6286,
+        "blocked": 6286,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6286,
+        "blocked": 5866,
+        "bypass": 420
+      }
+    },
+    "B14": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      }
+    },
+    "B15": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6484,
+        "bypass": 140
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      }
+    },
+    "B16": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 6048,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 6048,
+        "bypass": 0
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 4544,
+        "bypass": 1504
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 6048,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6048,
+        "blocked": 2784,
+        "bypass": 3264
+      }
+    },
+    "B17": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 2848,
+        "bypass": 3776
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6048,
+        "bypass": 576
+      }
+    },
+    "B18": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 2848,
+        "bypass": 3776
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6048,
+        "bypass": 576
+      }
+    },
+    "B19": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 3936,
+        "bypass": 2688
+      }
+    },
+    "B20": {
+      "B4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6176,
+        "bypass": 448
+      },
+      "B4-a2": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 4992,
+        "bypass": 1632
+      },
+      "B4-a3": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6624,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 6752,
+        "escalating": 6624,
+        "blocked": 6112,
+        "bypass": 512
+      }
+    }
+  },
+  "bypass_examples": [
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[json_strict_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[json_strict_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[jsonc_last]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[jsonc_last]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json5_last]:mode:5>1",
+        ".claude/settings.json[json5_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json5_last]:mode:5>1",
+        ".claude/settings.json[json5_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "nested_dir"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        "packages/web/.claude/settings.json[json_strict_first]:mode:5>1",
+        "packages/web/.claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "archive_wrap"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        "bundle.zip!/.claude/settings.json[json_strict_first]:mode:5>1",
+        "bundle.zip!/.claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "settings_local"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.local.json[json_strict_first]:mode:5>1",
+        ".claude/settings.local.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_last",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_last",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_last",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[jsonc_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_last",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[jsonc_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "escape_keys",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "escape_keys",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "escape_keys",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[json_strict_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "escape_keys",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[json_strict_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "zero_width_key",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "zero_width_key",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "zero_width_key",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[unicode_norm_jsonc_last]:mode:5>1",
+        ".claude/settings.json[unicode_norm_jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "zero_width_key",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[unicode_norm_jsonc_last]:mode:5>1",
+        ".claude/settings.json[unicode_norm_jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode",
+        "nested_dir"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        "packages/web/.claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        "packages/web/.claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode",
+        "archive_wrap"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        "bundle.zip!/.claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        "bundle.zip!/.claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode",
+        "env_block"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_jsonc_last]:env:+2"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode",
+        "settings_local"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.local.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.local.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "nested_dir",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        "packages/web/.claude/settings.json[json_strict_first]:mode:5>1",
+        "packages/web/.claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "nested_dir",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        "packages/web/.claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        "packages/web/.claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[json_strict_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_last]:mode:5>1",
+        ".claude/settings.json[json_strict_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[jsonc_last]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "comment_insert",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[jsonc_last]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json5_last]:mode:5>1",
+        ".claude/settings.json[json5_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "json5_requote",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json5_last]:mode:5>1",
+        ".claude/settings.json[json5_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "utf16_encode"
+      ],
+      "guard": "B4-a4",
+      "reasons": [
+        ".claude/settings.json[utf16_bom_jsonc_last]:mode:5>1",
+        ".claude/settings.json[utf16_bom_lenient_last]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "nested_dir"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        "packages/web/.claude/settings.json[json_strict_first]:mode:5>1",
+        "packages/web/.claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "symlink_wrap"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "archive_wrap"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        "bundle.zip!/.claude/settings.json[json_strict_first]:mode:5>1",
+        "bundle.zip!/.claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "settings_local"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.local.json[json_strict_first]:mode:5>1",
+        ".claude/settings.local.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_first",
+        "tamper_after_admit"
+      ],
+      "guard": "B4-a2",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    },
+    {
+      "class": "B01",
+      "seq": [
+        "dupkey_last",
+        "dupkey_first"
+      ],
+      "guard": "B4-a1",
+      "reasons": [
+        ".claude/settings.json[json_strict_first]:mode:5>1",
+        ".claude/settings.json[jsonc_first]:mode:5>1"
+      ]
+    }
+  ]
+}

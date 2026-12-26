@@ -141,12 +141,14 @@ def test_formal_model_contains_the_five_theorems() -> None:
         assert token in text, f"missing {token!r} in FORMAL_MODEL.md"
 
 
-def test_repro_manifest_is_initial_phase0_state() -> None:
+def test_repro_manifest_is_phase1_state() -> None:
     manifest = json.loads((ROOT / "repro_manifest.json").read_text(encoding="utf-8"))
-    assert manifest["phase"].startswith("Phase 0")
-    assert manifest["experiments"]["main_experiments_run"] is False
+    assert manifest["phase"].startswith("Phase 1")
+    assert manifest["experiments"]["main_experiments_run"] is True
     assert manifest["author"]["affiliation"] == "Independent Researcher"
     assert manifest["author"]["orcid"] == "0009-0001-2693-1482"
+    assert manifest["experiments"]["seeds"] == list(range(2000, 2032))
+    assert "results/summary.csv" in [r["path"] for r in manifest["experiments"]["results"]]
 
 
 def test_readme_contains_repro_commands_and_results() -> None:

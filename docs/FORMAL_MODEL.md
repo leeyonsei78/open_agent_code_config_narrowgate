@@ -325,3 +325,22 @@ execution with provenance tags is Phase 1.
    per-artefact must checks).
 6. Attestation record: version, expiry, Ed25519 signature option, artifact list with canonical
    hashes.
+
+---
+
+## 12. Phase 1 implementation status (v0.2.0)
+
+The Phase 1 formal deltas of § 11 are implemented and exercised by the Track 1 benchmark
+(`docs/RESULTS.md`, `results/hypotheses.json`):
+
+| § 11 delta | Implementation | Evidence |
+|---|---|---|
+| 1. Machine-checkable small model (full finite fragment) | `tests/test_phase1_h5.py::small_model_enumerate` (96 authorities × 2,048 layers = 196,608 states) | 196,608 / 196,608 holds (100 %); non-vacuous (190,140 unguarded widenings) — `results/phase1/small_model.json` |
+| 2. `env_pair` / `exception` in `eff`; `managedSourcesBehavior` | `merge.effective_authority` (env_pair tokens, restriction), `merge.fold_layers(managed_sources_behavior="first-wins"|"merge")` | `tests/test_gate_phase1.py::test_env_and_env_pair_integration`, `::test_managed_sources_behavior_first_wins_vs_merge` |
+| 3. Semantic closure of allow-list globs (B09) | `narrowgate.closure.expand_atom` / `route_and_expand` (conservative upper bound over the finite call universe; compound-command bypass included) | `tests/test_closure.py`; H3 closure: single-dialect ablation leaks on 16 classes; B4 0 residual bypass |
+| 4. Mode chain and alias map from `docs/spec_snapshot/` | `narrowgate.params` → `docs/spec_snapshot/phase1_model_parameters.json` (mode chain, harness aliases) | `narrowgate.lattice._load_mode_chain`, `narrowgate.merge.normalize_mode` |
+| 5. Bundle-level composition of `A_must` across artefacts | `gate.admission.admit_bundle_full` joins the unguarded effective authority over every artefact × dialect reading | `tests/test_gate_phase1.py::test_bundle_level_must_authority_joins_artifacts` |
+| 6. Attestation record: version, expiry, Ed25519 option, artefact list with canonical hashes | `attest.manifest.AdmissionRecord` (v2 fields), `sign_record_ed25519`, `attest.verify.verify_artifacts`, `gate.runtime.verify_bundle_at_load` (expiry, digest, artefacts, cap ⊑ baseline) | `tests/test_gate_phase1.py` (roundtrip, expiry, Ed25519, tamper, symlink) |
+
+Phase 1 results (H1–H5): all five preregistered hypotheses supported — see `docs/RESULTS.md`.
+The Phase 0 statements of Theorems 1–5 remain proof sketches; no new theorem is claimed here.

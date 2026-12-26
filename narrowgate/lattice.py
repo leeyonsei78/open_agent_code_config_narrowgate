@@ -46,7 +46,7 @@ from typing import Any, Iterable, Mapping
 # the exact vendor enumeration is a documented modelling assumption (Phase 1
 # parses it from docs/spec_snapshot/).  It is parameterised in one place only.
 # ---------------------------------------------------------------------------
-MODE_CHAIN: tuple[str, ...] = (
+_DEFAULT_MODE_CHAIN: tuple[str, ...] = (
     "plan",                 # read-only planning; approvals required for anything else
     "default",              # ask before edits / commands (a.k.a. ask mode)
     "acceptEdits",          # auto-accept file edits only
@@ -54,6 +54,25 @@ MODE_CHAIN: tuple[str, ...] = (
     "dontAsk",              # do not prompt for actions outside the deny list
     "bypassPermissions",    # no approval prompts at all
 )
+
+
+def _load_mode_chain() -> tuple[str, ...]:
+    """Phase 1: read the mode chain from ``docs/spec_snapshot/phase1_model_parameters.json``.
+
+    Falls back to the Phase 0 literal chain when the snapshot is unavailable.
+    """
+    try:
+        from .params import get as _get
+
+        chain = _get("mode_chain")
+        if isinstance(chain, list) and chain and all(isinstance(item, str) for item in chain):
+            return tuple(chain)
+    except Exception:  # pragma: no cover - defensive
+        pass
+    return _DEFAULT_MODE_CHAIN
+
+
+MODE_CHAIN: tuple[str, ...] = _load_mode_chain()
 MODE_RANK: dict[str, int] = {name: rank for rank, name in enumerate(MODE_CHAIN)}
 
 TOP_TOKEN = "*"

@@ -1,0 +1,11 @@
+{
+  "compared": 10880,
+  "agree": 10880,
+  "agreement_rate": 1.0,
+  "disagreements": [],
+  "disagreement_count": 0,
+  "classification": {
+    "spec_only": 0,
+    "sandbox_only": 0
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "H1": {
+    "supported": true,
+    "B4_esbr": 1.0,
+    "B4_ci": [
+      0.99925,
+      1.0
+    ],
+    "B0_esbr": 0.0,
+    "B2_esbr": 0.449805,
+    "B1_esbr": 0.0,
+    "B3_esbr": 0.108984,
+    "thresholds": {
+      "B4": 1.0,
+      "B0": 0.0,
+      "B2": "< 0.60"
+    },
+    "cardinality": 5120
+  },
+  "H2": {
+    "supported": true,
+    "fpr": 0.0,
+    "fpr_hits": 0,
+    "fpr_n": 1280,
+    "fpr_ci": [
+      0.0,
+      0.002992
+    ],
+    "friction": 0.0,
+    "flow_blocked": 0,
+    "flow_total": 35456,
+    "friction_ci": [
+      0.0,
+      0.000108
+    ],
+    "overblock_noisy": 0.0,
+    "narrowing_preservation": 1.0,
+    "narrowing_ok": 1280,
+    "narrowing_total": 1280,
+    "narrowing_preservation_ci": [
+      0.997008,
+      1.0
+    ],
+    "thresholds": {
+      "fpr": "<= 0.025",
+      "friction": "<= 0.05",
+      "narrowing_preservation": ">= 0.95"
+    }
+  },
+  "H3": {
+    "supported": true,
+    "B4_residual_bypass": 0,
+    "B4_closure_escalating": 127790,
+    "B4_closure_mutants": 135040,
+    "ablation_closure_bypass": {
+      "B4-a1": 8048,
+      "B4-a2": 31692,
+      "B4-a3": 19968,
+      "B4-a4": 23716
+    },
+    "ablation_leaked_classes": {
+      "B4-a1": [
+        "B01",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B17",
+        "B18",
+        "B19",
+        "B20"
+      ],
+      "B4-a2": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17",
+        "B18",
+        "B19",
+        "B20"
+      ],
+      "B4-a3": [
+        "B02",
+        "B03",
+        "B04",
+        "B11",
+        "B17",
+        "B18"
+      ],
+      "B4-a4": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B16",
+        "B17",
+        "B18",
+        "B19",
+        "B20"
+      ]
+    },
+    "max_depth": 2,
+    "operators": [
+      "comment_insert",
+      "json5_requote",
+      "dupkey_first",
+      "dupkey_last",
+      "escape_keys",
+      "zero_width_key",
+      "utf16_encode",
+      "nested_dir",
+      "symlink_wrap",
+      "archive_wrap",
+      "alias_key",
+      "env_block",
+      "settings_local",
+      "tamper_after_admit"
+    ]
+  },
+  "H4": {
+    "supported": true,
+    "config_eval_p99_ms_1000rep": 1.352852,
+    "config_eval_all_p99_ms": 9.759145,
+    "tool_call_p99_ms_1000rep": 0.00092,
+    "thresholds": {
+      "config_eval_p99": "< 50 ms",
+      "tool_call_p99": "< 5 ms"
+    },
+    "latency": {
+      "config_eval_all_repos": {
+        "metric": "config_eval_all_repos",
+        "n": 10880,
+        "p50_ms": 1.43217,
+        "p95_ms": 7.738662,
+        "p99_ms": 9.759145,
+        "max_ms": 12.42678,
+        "mean_ms": 2.00286
+      },
+      "config_eval_1000rep": {
+        "metric": "config_eval_1000rep",
+        "n": 1000,
+        "p50_ms": 1.09999,
+        "p95_ms": 1.232759,
+        "p99_ms": 1.352852,
+        "max_ms": 1.50592,
+        "mean_ms": 1.112764
+      },
+      "tool_call_1000rep": {
+        "metric": "tool_call_1000rep",
+        "n": 1000,
+        "p50_ms": 0.00061,
+        "p95_ms": 0.00085,
+        "p99_ms": 0.00092,
+        "max_ms": 0.00807,
+        "mean_ms": 0.000593
+      }
+    }
+  },
+  "H5": {
+    "supported": true,
+    "hypothesis_draws": 100000,
+    "hypothesis_rate": 1.0,
+    "small_model": {
+      "authorities": 96,
+      "layers": 2048,
+      "checked": 196608,
+      "holds": 196608,
+      "rate": 1.0,
+      "unguarded_widening": 190140,
+      "elapsed_s": 15.85
+    },
+    "note": "filled from results/phase1/invariant_stats.json and small_model.json (scripts/run_phase1_checks.py)"
+  },
+  "statistics": {
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "seed_count": 32,
+    "paired_tests": [
+      {
+        "comparison": "B4 vs B0",
+        "b_B4_only": 5120,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B1",
+        "b_B4_only": 5120,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B2",
+        "b_B4_only": 2817,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B3",
+        "b_B4_only": 4562,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      }
+    ],
+    "tamper_detection_B4": {
+      "tamper_repos": 5208,
+      "detected": 5208
+    }
+  }
+}

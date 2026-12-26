@@ -1,0 +1,9 @@
+{
+  "authorities": 96,
+  "layers": 2048,
+  "checked": 196608,
+  "holds": 196608,
+  "rate": 1.0,
+  "unguarded_widening": 190140,
+  "elapsed_s": 15.85
+}

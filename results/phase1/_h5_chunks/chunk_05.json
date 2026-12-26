@@ -1,0 +1,9 @@
+{
+  "examples": 10000,
+  "draws": 10000,
+  "holds": 10000,
+  "rate": 1.0,
+  "derandomize": false,
+  "index": 5,
+  "elapsed_s": 69.27
+}
