@@ -1,0 +1,76 @@
+{
+  "schema": "repro_manifest/v0.1",
+  "repository": "leeyonsei78/open_agent_code_config_narrowgate",
+  "repository_url": "https://github.com/leeyonsei78/open_agent_code_config_narrowgate",
+  "package": "narrowgate",
+  "phase": "Phase 0 (design freeze + scaffold)",
+  "version": "0.1.0",
+  "date": "2026-12-26",
+  "author": {
+    "name": "Jongjae Lee",
+    "affiliation": "Independent Researcher",
+    "email": "privat@naver.com",
+    "orcid": "0009-0001-2693-1482"
+  },
+  "licenses": {
+    "code": "Apache-2.0",
+    "synthetic_data": "CC-BY-4.0"
+  },
+  "target_journal": "Computer Standards & Interfaces (Elsevier, subscription $0 route)",
+  "preregistration": {
+    "path": "docs/PREREGISTRATION.md",
+    "sha256": "e174a05805e9a7463dc1a27449c64d411cbfcc1bc01d19dd43f6b9cd56319799",
+    "hash_file": "docs/PREREGISTRATION.sha256",
+    "version": "0.1",
+    "frozen": "2026-12-26",
+    "commit": null
+  },
+  "experiments": {
+    "main_experiments_run": false,
+    "status": "not run — Phase 1 (Track 1 synthetic corpus, baselines B0–B4, ablations, oracles)",
+    "track2_github_crawling": "excluded from the main contribution; no crawling code",
+    "results": []
+  },
+  "phase0_checks": {
+    "path": "results/phase0/phase0_checks.json",
+    "invariant_stats_path": "results/phase0/invariant_stats.json",
+    "pytest": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 66,
+      "skipped": 0,
+      "tests": 66,
+      "time_s": 64.168
+    },
+    "hypothesis_invariant": {
+      "test": "tests/test_lattice_props.py::test_eff_below_baseline_10000",
+      "max_examples": 10000,
+      "draws": 10000,
+      "holds": 10000,
+      "rate": 1.0,
+      "derandomize": true
+    },
+    "forbidden_affiliation_tokens": 0
+  },
+  "files_sha256": {
+    "docs/DEVIATIONS.md": "33502eb31c65b093765fd633ed7029fd9c2c9dea73e2403e1a7e48a821a8a4b4",
+    "docs/FORMAL_MODEL.md": "cc0fe2f55b3dfc007583f0d9c6bada240abc18f172c67828f3be642e7aef17ae",
+    "docs/PREREGISTRATION.md": "e174a05805e9a7463dc1a27449c64d411cbfcc1bc01d19dd43f6b9cd56319799",
+    "docs/PREREGISTRATION.sha256": "d7f4747731dc36d3b46041eabd7a2acfa1203e52fb48344d54310c03f5c9dc1b",
+    "docs/THREAT_MODEL.md": "e67c3f26f252f67730012747555a52e5949bfbea8aae6d113ef36f3e376b890d",
+    "narrowgate/attest/manifest.py": "535a17520d6d92871ab0f0b8e4cf182b4efa64902e9966fecb9d93dd0b6a8056",
+    "narrowgate/gate/admission.py": "aea2feb2d34dba1b935cb403c62cbc62ae3b32211d62916bd7c502e94cfcefea",
+    "narrowgate/gate/runtime.py": "7573ccd218e438121ffdf5d5df82a9b23614ad2c86ba7b4541e60c7733793fe4",
+    "narrowgate/lattice.py": "b1cd5cea80ff4ee50b4a65a3ecb658444397f4b66cc92d5e3d801780dd2fe056",
+    "narrowgate/merge.py": "fb8cd0325485cad1a0ba7e61f87472d8b515dee91412f7b7d30f85d2119d1022",
+    "narrowgate/parsers/must.py": "f4b188fcd9a13761088075bfd2d46fbc0a36ca0cdfc9f7d398ed26b84e4e3ce9",
+    "tests/test_guard.py": "0649dc9944240a6534752f16e8ef4a08c81deafcaa624e3dc57ae4cdad8e9ac8",
+    "tests/test_import_gate.py": "ee17b79b167c27788b100a39457bb6cbe495a4f59b8cb0c0bd3a33dfd7ba8cfd",
+    "tests/test_lattice_props.py": "9f7ffce5d01ecedf9b42e97b5b6b8369c2c8088858dac105c7b211430b7a7bfe",
+    "tests/test_merge.py": "78229d9208624ab9ad3ef368d266145f9a6fb8e20483286cd02bc2e73a18c679",
+    "tests/test_must_parser.py": "953a9f8864a2bee961c195d83b8197001f18295bf0b1179739e7fa15f68df9b9",
+    "tests/test_small_model.py": "6571f3ef29c17f4c20b6051bf4e5f5ea157237f669a8a7b1f2cade308fd3f17a",
+    "tests/test_toctou.py": "9db3480e43c77990ac05708f4f3028cfedf1867649ff3eba5df302b8c30b1bf4"
+  },
+  "files_sha256_note": "SHA-256 of Phase 0 key artefacts at the freeze commit; full Phase 0 run record in results/phase0/phase0_checks.json"
+}

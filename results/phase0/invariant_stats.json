@@ -1,0 +1,8 @@
+{
+  "max_examples": 10000,
+  "draws": 10000,
+  "holds": 10000,
+  "rate": 1.0,
+  "derandomize": true,
+  "hypothesis_settings": "max_examples=10000, deadline=None, database=None, derandomize=True"
+}

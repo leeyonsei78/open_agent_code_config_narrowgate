@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository or its artifacts, please cite it."
+title: "open_agent_code_config_narrowgate: A Narrowing-Only Conformance Contract for AI Coding-Agent Configuration (Phase 0 scaffold)"
+type: software
+version: "0.1.0"
+date-released: 2026-12-26
+license: Apache-2.0
+authors:
+  - family-names: Lee
+    given-names: Jongjae
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0001-2693-1482"
+repository-code: "https://github.com/leeyonsei78/open_agent_code_config_narrowgate"
+url: "https://github.com/leeyonsei78/open_agent_code_config_narrowgate"
+keywords:
+  - AI coding agents
+  - configuration security
+  - privilege escalation
+  - narrowing-only policy
+  - policy lattice
+  - supply-chain security
+  - air-gapped transfer
+  - conformance contract
+abstract: >-
+  Phase 0 scaffold (v0.1.0) for a narrowing-only configuration trust contract for AI coding
+  agents: the authority lattice and narrowing-only invariant (eff(p,w) <= p), must-parse
+  semantics over parser differences, a minimal narrowing-only merge with key-kind combine
+  operators, a provisional content-bound import gate, preregistration v0.1 and property tests.
+  Source code is licensed under Apache-2.0; synthetic data and corpora are licensed under
+  CC-BY-4.0. Main experiments (Track 1 synthetic corpus, baselines B0-B4) are Phase 1.
