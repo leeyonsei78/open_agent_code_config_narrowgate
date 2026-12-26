@@ -274,8 +274,9 @@
   "provenance": {
     "phase0_freeze_commit": "095dd9c91bac7e06701b37f9aa4bc6b5cc457ee5",
     "phase1_base_commit": "f19e03767a055a1541cc86499e30c26ab29cb661",
-    "phase1_commit": "",
-    "note": "phase1_commit is recorded by the follow-up commit that adds it"
+    "phase1_commit": "c5ff99119e346a0915f106af811428c043874024",
+    "note": "phase1_commit is the Phase 1 freeze commit (gate + benchmark + results); recorded by the follow-up commit that adds this line",
+    "phase1_commit_short": "c5ff991"
   },
   "environment": {
     "hypothesis": "chunked: 10 chunks × 10,000 i.i.d. draws, database=None, derandomize=False (scripts/run_h5.py)",
