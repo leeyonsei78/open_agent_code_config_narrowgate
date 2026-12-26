@@ -468,7 +468,7 @@ H2 asks the mirror-image question: does the gate leave legitimate narrowing alon
 
 ### 5.7 H3 — adaptive bypass and the mutation closure
 
-The mutation closure is the deterministic implementation of an adaptive attacker who knows the gate's rules and searches over grammatical mutations. Table 14 summarises the ablation results on the corpus and in the closure, and Figure 5 plots the loss of blocking when each element is removed together with the closure bypass counts; Table 15 reports the closure size and outcome at three depths, and Figure 6 plots the volume and the depth-3 per-class profile. At depth 2 (sequences of at most two operators over the 14 operators; 211 mutants per class per seed; 135,040 in total over 32 seeds, of which 127,790 are escalating) B4 has zero residual bypass. At depth 3 (2,955 mutants per class per seed; 1,891,200 in total; 1,749,901 escalating) B4 again has zero bypass in every one of the 20 classes. This depth-3 experiment was run in full over all 32 evaluation seeds in Phase 2 — the earlier Phase 1 run had stopped at depth 2 for time reasons — so the closure claim is not restricted to a sample of seeds or classes.
+The mutation closure is the deterministic implementation of an adaptive attacker who knows the gate's rules and searches over grammatical mutations. Table 14 summarises the ablation results on the corpus and in the closure, and Figure 5 plots the loss of blocking when each element is removed together with the closure bypass counts; Table 15 reports the closure size and outcome at three depths, and Figure 6 plots the volume and the depth-3 per-class profile. At depth 2 (sequences of at most two operators over the 14 operators; 211 mutants per class per seed; 135,040 in total over 32 seeds, of which 127,790 are escalating) B4 has zero residual bypass. At depth 3 (2,955 mutants per class per seed; 1,891,200 in total; 1,749,901 escalating) B4 again has zero bypass in every one of the 20 classes. The depth-3 experiment was run in full over all 32 evaluation seeds, so the closure claim is not restricted to a sample of seeds or classes.
 
 **Table 14.** Ablation summary: adversarial corpus (n = 5,120) and mutation-closure bypass at depth 2 and depth 3.
 
@@ -510,7 +510,7 @@ Table 16 and Figure 7 report latency on a laptop-class CPU with no GPU, no LLM a
 
 ### 5.9 H5 — invariant preservation and other evidence
 
-Table 17 collects the evidence that the invariant and the supporting mechanisms behave as specified. The central invariant eff(p, w) ⊑ p was exercised by 100,000 i.i.d. Hypothesis draws (10 chunks of 10,000, no example database) and by exhaustive enumeration of a finite fragment: 96 authorities × 2,048 layers = 196,608 states, all holding, with unguarded semantics widening in 190,140 of the pairs so that the check is not vacuous. A deterministic 10,000-draw property test from Phase 0 remains at 100%. Every ADMIT manifest re-verifies at load; the Ed25519 signature path is exercised by the suite.
+Table 17 collects the evidence that the invariant and the supporting mechanisms behave as specified. The central invariant eff(p, w) ⊑ p was exercised by 100,000 i.i.d. Hypothesis draws (10 chunks of 10,000, no example database) and by exhaustive enumeration of a finite fragment: 96 authorities × 2,048 layers = 196,608 states, all holding, with unguarded semantics widening in 190,140 of the pairs so that the check is not vacuous. The initial deterministic 10,000-draw property test also remains at 100%. Every ADMIT manifest re-verifies at load; the Ed25519 signature path is exercised by the suite.
 
 **Table 17.** Invariant, oracle and attestation evidence.
 
@@ -518,7 +518,7 @@ Table 17 collects the evidence that the invariant and the supporting mechanisms 
 |---|---|---|
 | Hypothesis draws of eff(p, w) ⊑ p | 100,000 / 100,000 (100%) | 100% |
 | Finite small-model enumeration | 196,608 / 196,608 (100%); 96 authorities × 2,048 layers; 190,140 unguarded widenings (non-vacuous) | 100% |
-| Deterministic Phase 0 property test | 10,000 / 10,000 (100%) | 100% |
+| Initial deterministic property test | 10,000 / 10,000 (100%) | 100% |
 | Oracle agreement (spec vs sandbox) | 10,880 / 10,880 (100%); 0 disagreements | ≥ 99% |
 | Tamper detection at load (Theorem 4) | 5,208 / 5,208 (100%) | 100% |
 | Composition chains blocked by B4 | 1,280 / 1,280 (100%) | reported |
@@ -527,7 +527,7 @@ Table 17 collects the evidence that the invariant and the supporting mechanisms 
 
 ### 5.10 Sensitivity to the operator baseline
 
-The contract is relative to the baseline p (Definition 4). To test whether the conclusions depend on the particular baseline chosen for H1–H5, the entire corpus was re-evaluated under three pre-declared operating baselines (Table 18, Figure 8): *moderate* (the primary baseline; mode `default`; nine exact tool-call grants; one approved formatting hook; MCP server `docs`; environment variable `EDITOR`), *lenient* (mode `auto`; broad prefix grants such as `Bash(git:*)`, `Bash(python:*)`, `WebFetch(*)`; two hooks; two environment variables) and *strict* (mode `plan`; only `Bash(ls)` and `Read(README.md)`; no hooks, MCP servers or environment variables). The moderate re-run reproduced the Phase 1 summary exactly, which is a reproducibility control.
+The contract is relative to the baseline p (Definition 4). To test whether the conclusions depend on the particular baseline chosen for H1–H5, the entire corpus was re-evaluated under three pre-declared operating baselines (Table 18, Figure 8): *moderate* (the primary baseline; mode `default`; nine exact tool-call grants; one approved formatting hook; MCP server `docs`; environment variable `EDITOR`), *lenient* (mode `auto`; broad prefix grants such as `Bash(git:*)`, `Bash(python:*)`, `WebFetch(*)`; two hooks; two environment variables) and *strict* (mode `plan`; only `Bash(ls)` and `Read(README.md)`; no hooks, MCP servers or environment variables). The moderate re-run reproduced the primary summary exactly, which is a reproducibility control.
 
 **Table 18.** Baseline sensitivity: the whole corpus (32 seeds) re-evaluated under three operator baselines.
 
