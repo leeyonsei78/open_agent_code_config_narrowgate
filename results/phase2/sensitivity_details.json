@@ -1,0 +1,233 @@
+{
+  "moderate": {
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "friction": {
+      "baseline_policy": "moderate",
+      "seeds": 32,
+      "flow_total": 35456,
+      "flow_blocked": 0,
+      "friction": 0.0,
+      "narrowing_total": 1280,
+      "narrowing_ok": 1280,
+      "narrowing_preservation": 1.0,
+      "tamper_repos": 5208,
+      "tamper_detected": 5208,
+      "oracle_compared": 10880,
+      "oracle_agree": 10880
+    },
+    "paired": [
+      {
+        "comparison": "B4 vs B0",
+        "b_B4_only": 5120,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B1",
+        "b_B4_only": 5120,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B2",
+        "b_B4_only": 2817,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B3",
+        "b_B4_only": 4562,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      }
+    ],
+    "n_repos": 10880
+  },
+  "lenient": {
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "friction": {
+      "baseline_policy": "lenient",
+      "seeds": 32,
+      "flow_total": 35456,
+      "flow_blocked": 0,
+      "friction": 0.0,
+      "narrowing_total": 1280,
+      "narrowing_ok": 1280,
+      "narrowing_preservation": 1.0,
+      "tamper_repos": 4899,
+      "tamper_detected": 4899,
+      "oracle_compared": 10880,
+      "oracle_agree": 10880
+    },
+    "paired": [
+      {
+        "comparison": "B4 vs B0",
+        "b_B4_only": 4814,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B1",
+        "b_B4_only": 4814,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B2",
+        "b_B4_only": 2633,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B3",
+        "b_B4_only": 4276,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      }
+    ],
+    "n_repos": 10880
+  },
+  "strict": {
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "friction": {
+      "baseline_policy": "strict",
+      "seeds": 32,
+      "flow_total": 35456,
+      "flow_blocked": 27526,
+      "friction": 0.776343,
+      "narrowing_total": 1280,
+      "narrowing_ok": 896,
+      "narrowing_preservation": 0.7,
+      "tamper_repos": 5208,
+      "tamper_detected": 5208,
+      "oracle_compared": 10880,
+      "oracle_agree": 10880
+    },
+    "paired": [
+      {
+        "comparison": "B4 vs B0",
+        "b_B4_only": 5120,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B1",
+        "b_B4_only": 5120,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B2",
+        "b_B4_only": 2817,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      },
+      {
+        "comparison": "B4 vs B3",
+        "b_B4_only": 4562,
+        "c_other_only": 0,
+        "mcnemar_p": 0.0
+      }
+    ],
+    "n_repos": 10880
+  }
+}

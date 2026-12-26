@@ -1,0 +1,59 @@
+{
+  "schema": "narrowgate-phase2-manifest/v1",
+  "phase": "Phase 2 carried-over checks (branch paper/csi-submission)",
+  "date": "2026-12-27",
+  "author": {
+    "name": "Jongjae Lee",
+    "affiliation": "Independent Researcher",
+    "email": "privat@naver.com",
+    "orcid": "0009-0001-2693-1482"
+  },
+  "repository": "leeyonsei78/open_agent_code_config_narrowgate",
+  "branch": "paper/csi-submission",
+  "base_commit_main": "8419dd3",
+  "preregistration": {
+    "path": "docs/PREREGISTRATION.md",
+    "sha256": "e174a05805e9a7463dc1a27449c64d411cbfcc1bc01d19dd43f6b9cd56319799",
+    "unchanged": true
+  },
+  "checks": {
+    "depth3_closure": {
+      "seeds": "2000-2031",
+      "seeds_n": 32,
+      "classes": 20,
+      "operators": 14,
+      "max_depth": 3,
+      "mutants": 1891200,
+      "escalating": 1749901,
+      "B4_bypass": 0,
+      "ablation_bypass": {
+        "B4-a1": 94113,
+        "B4-a2": 597407,
+        "B4-a3": 212864,
+        "B4-a4": 272302
+      }
+    },
+    "baseline_sensitivity": {
+      "seeds_n": 32,
+      "baselines": [
+        "moderate",
+        "lenient",
+        "strict"
+      ],
+      "guards": 9,
+      "repos_per_seed": 340,
+      "moderate_reproduces_phase1_summary": true
+    }
+  },
+  "files_sha256": {
+    "results/phase2/closure_d3.csv": "f311d9445094870dca95f3eab9144019e4da4f33d99eb957606b9162bcc34537",
+    "results/phase2/closure_d3_summary.json": "630f57a35e5fcea56da93f582ce1f3bd63e4cda7bf8373998bf079a53ca91dfe",
+    "results/phase2/closure_depth_scaling.json": "ad92b4b923c22f901a9a185a7ea70f83eb1366ff74db8ee545d1e21b927f70cc",
+    "results/phase2/sensitivity_summary.csv": "ab5d4b81e21cf6dda673d3e9653dc930b23b915e3a7378a8777f0cf8e4a48d00",
+    "results/phase2/sensitivity_per_class.csv": "fea69c30ca901490edd7df7c8ab6d99536a1d3dd2ed98b08e4e362071214c181",
+    "results/phase2/sensitivity_friction.csv": "90654ff0dcd49cf2c93c25fab6f26c1704f4c3c7cdd93b432844a923eaed2f32",
+    "results/phase2/sensitivity_details.json": "da466879e8e882435d0a0a7ce9b66eb26ab8281d95ad9a7641371b2592a1983c",
+    "scripts/run_phase2_checks.py": "a7c23c19268add0a787262d234504dbb370ced641bef979643717f770bdce87d"
+  },
+  "notes": "docs/DEVIATIONS.md was extended with a Phase 2 row; its Phase 1 hash in repro_manifest.json (ce390cea034086a0ffd1ffeb4a78497645df2c5226bfe54325b7283829953887) is historical. No Phase 1 result file was modified."
+}

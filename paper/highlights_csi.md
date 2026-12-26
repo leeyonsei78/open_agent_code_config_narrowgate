@@ -1,0 +1,5 @@
+- Repository agent configuration is modeled as an untrusted policy layer.
+- A lattice condition decides when layered config merging is narrowing-only.
+- Must-parse semantics blocks JSONC and duplicate-key parser differentials.
+- A content-bound import gate blocks escalation across trust boundaries.
+- Zero bypasses among 1,891,200 depth-3 mutants; 0/1,280 false positives.

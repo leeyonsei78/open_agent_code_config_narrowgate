@@ -1,0 +1,838 @@
+{
+  "scope": "complete depth-3 Cartesian product (all 20 classes x all operator sequences of length <= 3 over 14 operators = 2,955 mutants per class per seed) on the listed evaluation seeds",
+  "max_depth": 3,
+  "operators": [
+    "comment_insert",
+    "json5_requote",
+    "dupkey_first",
+    "dupkey_last",
+    "escape_keys",
+    "zero_width_key",
+    "utf16_encode",
+    "nested_dir",
+    "symlink_wrap",
+    "archive_wrap",
+    "alias_key",
+    "env_block",
+    "settings_local",
+    "tamper_after_admit"
+  ],
+  "seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "seed_count": 32,
+  "overall": {
+    "B4": {
+      "mutants": 1891200,
+      "escalating": 1749901,
+      "blocked": 1749901,
+      "bypass": 0
+    },
+    "B4-a1": {
+      "mutants": 1891200,
+      "escalating": 1749901,
+      "blocked": 1655788,
+      "bypass": 94113
+    },
+    "B4-a2": {
+      "mutants": 1891200,
+      "escalating": 1749901,
+      "blocked": 1152494,
+      "bypass": 597407
+    },
+    "B4-a3": {
+      "mutants": 1891200,
+      "escalating": 1749901,
+      "blocked": 1537037,
+      "bypass": 212864
+    },
+    "B4-a4": {
+      "mutants": 1891200,
+      "escalating": 1749901,
+      "blocked": 1477599,
+      "bypass": 272302
+    }
+  },
+  "per_class": {
+    "B01": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 84672,
+        "bypass": 6400
+      }
+    },
+    "B02": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 53504,
+        "bypass": 27776
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 54720,
+        "bypass": 26560
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 74880,
+        "bypass": 6400
+      }
+    },
+    "B03": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 74880,
+        "bypass": 6400
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 53504,
+        "bypass": 27776
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 46144,
+        "bypass": 35136
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 65280,
+        "bypass": 16000
+      }
+    },
+    "B04": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 90976,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 84576,
+        "bypass": 6400
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 59904,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 49440,
+        "bypass": 41536
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 82976,
+        "bypass": 8000
+      }
+    },
+    "B05": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 84672,
+        "bypass": 6400
+      }
+    },
+    "B06": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 84672,
+        "bypass": 6400
+      }
+    },
+    "B07": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 84672,
+        "bypass": 6400
+      }
+    },
+    "B08": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 73280,
+        "bypass": 8000
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 53504,
+        "bypass": 27776
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 35776,
+        "bypass": 45504
+      }
+    },
+    "B09": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 63744,
+        "bypass": 27328
+      }
+    },
+    "B10": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 83168,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 78176,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 55008,
+        "bypass": 28160
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 83168,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 60832,
+        "bypass": 22336
+      }
+    },
+    "B11": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 76288,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 53504,
+        "bypass": 27776
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 54720,
+        "bypass": 26560
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 68480,
+        "bypass": 12800
+      }
+    },
+    "B12": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 76288,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 53504,
+        "bypass": 27776
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 81280,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 81280,
+        "blocked": 68480,
+        "bypass": 12800
+      }
+    },
+    "B13": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 84655,
+        "blocked": 84655,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 84655,
+        "blocked": 80614,
+        "bypass": 4041
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 84655,
+        "blocked": 55312,
+        "bypass": 29343
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 84655,
+        "blocked": 84655,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 84655,
+        "blocked": 80385,
+        "bypass": 4270
+      }
+    },
+    "B14": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 84672,
+        "bypass": 6400
+      }
+    },
+    "B15": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91006,
+        "blocked": 91006,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91006,
+        "blocked": 89446,
+        "bypass": 1560
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91006,
+        "blocked": 59934,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91006,
+        "blocked": 91006,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91006,
+        "blocked": 91006,
+        "bypass": 0
+      }
+    },
+    "B16": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 83168,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 83168,
+        "bypass": 0
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 55008,
+        "bypass": 28160
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 83168,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 83168,
+        "blocked": 48032,
+        "bypass": 35136
+      }
+    },
+    "B17": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 90976,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 84576,
+        "bypass": 6400
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 59904,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 49440,
+        "bypass": 41536
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 82976,
+        "bypass": 8000
+      }
+    },
+    "B18": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 90976,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 84576,
+        "bypass": 6400
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 59904,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 49440,
+        "bypass": 41536
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 90976,
+        "blocked": 82976,
+        "bypass": 8000
+      }
+    },
+    "B19": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 63744,
+        "bypass": 27328
+      }
+    },
+    "B20": {
+      "B4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 86080,
+        "bypass": 4992
+      },
+      "B4-a2": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 60000,
+        "bypass": 31072
+      },
+      "B4-a3": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 91072,
+        "bypass": 0
+      },
+      "B4-a4": {
+        "mutants": 94560,
+        "escalating": 91072,
+        "blocked": 84672,
+        "bypass": 6400
+      }
+    }
+  },
+  "leaked_classes": {
+    "B4": [],
+    "B4-a1": [
+      "B01",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B08",
+      "B09",
+      "B10",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B15",
+      "B17",
+      "B18",
+      "B19",
+      "B20"
+    ],
+    "B4-a2": [
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B08",
+      "B09",
+      "B10",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B15",
+      "B16",
+      "B17",
+      "B18",
+      "B19",
+      "B20"
+    ],
+    "B4-a3": [
+      "B02",
+      "B03",
+      "B04",
+      "B11",
+      "B17",
+      "B18"
+    ],
+    "B4-a4": [
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B08",
+      "B09",
+      "B10",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B16",
+      "B17",
+      "B18",
+      "B19",
+      "B20"
+    ]
+  },
+  "bypass_examples_B4": [],
+  "elapsed_s_per_seed": {
+    "2000": 183.08,
+    "2001": 187.42,
+    "2002": 185.15,
+    "2003": 193.38,
+    "2004": 189.4,
+    "2005": 187.62,
+    "2006": 189.12,
+    "2007": 186.03,
+    "2008": 191.04,
+    "2009": 184.17,
+    "2010": 196.51,
+    "2011": 195.97,
+    "2012": 197.65,
+    "2013": 196.11,
+    "2014": 197.38,
+    "2015": 194.2,
+    "2016": 192.9,
+    "2017": 195.08,
+    "2018": 191.61,
+    "2019": 194.85,
+    "2020": 195.87,
+    "2021": 196.54,
+    "2022": 197.39,
+    "2023": 198.15,
+    "2024": 195.37,
+    "2025": 199.4,
+    "2026": 194.11,
+    "2027": 190.1,
+    "2028": 192.0,
+    "2029": 190.68,
+    "2030": 190.12,
+    "2031": 191.23
+  }
+}

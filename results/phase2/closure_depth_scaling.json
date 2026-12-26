@@ -1,0 +1,140 @@
+{
+  "depth1": {
+    "seeds": 32,
+    "overall": {
+      "B4": {
+        "mutants": 9600,
+        "escalating": 9363,
+        "blocked": 9363,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 9600,
+        "escalating": 9363,
+        "blocked": 8816,
+        "bypass": 547
+      },
+      "B4-a2": {
+        "mutants": 9600,
+        "escalating": 9363,
+        "blocked": 8083,
+        "bypass": 1280
+      },
+      "B4-a3": {
+        "mutants": 9600,
+        "escalating": 9363,
+        "blocked": 7411,
+        "bypass": 1952
+      },
+      "B4-a4": {
+        "mutants": 9600,
+        "escalating": 9363,
+        "blocked": 7302,
+        "bypass": 2061
+      }
+    }
+  },
+  "depth2": {
+    "seeds": 32,
+    "overall": {
+      "B4": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 127790,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 119742,
+        "bypass": 8048
+      },
+      "B4-a2": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 96098,
+        "bypass": 31692
+      },
+      "B4-a3": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 107822,
+        "bypass": 19968
+      },
+      "B4-a4": {
+        "mutants": 135040,
+        "escalating": 127790,
+        "blocked": 104074,
+        "bypass": 23716
+      }
+    }
+  },
+  "depth3": {
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "overall": {
+      "B4": {
+        "mutants": 1891200,
+        "escalating": 1749901,
+        "blocked": 1749901,
+        "bypass": 0
+      },
+      "B4-a1": {
+        "mutants": 1891200,
+        "escalating": 1749901,
+        "blocked": 1655788,
+        "bypass": 94113
+      },
+      "B4-a2": {
+        "mutants": 1891200,
+        "escalating": 1749901,
+        "blocked": 1152494,
+        "bypass": 597407
+      },
+      "B4-a3": {
+        "mutants": 1891200,
+        "escalating": 1749901,
+        "blocked": 1537037,
+        "bypass": 212864
+      },
+      "B4-a4": {
+        "mutants": 1891200,
+        "escalating": 1749901,
+        "blocked": 1477599,
+        "bypass": 272302
+      }
+    }
+  }
+}

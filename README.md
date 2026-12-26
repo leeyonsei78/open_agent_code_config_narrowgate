@@ -68,6 +68,20 @@ Full tables: [`docs/RESULTS.md`](docs/RESULTS.md); sealed hypotheses: `results/h
 
 ---
 
+## Phase 2 (2026-12-27, branch `paper/csi-submission`) — manuscript and carried-over checks
+
+- **Carried-over checks** (`scripts/run_phase2_checks.py`, outputs in `results/phase2/`, summary `docs/PHASE2_RESULTS.md`):
+  depth-3 mutation closure over all 32 evaluation seeds (1,891,200 mutants; 1,749,901 escalating; B4 bypass **0**) and
+  baseline sensitivity under the three pre-declared baselines (`moderate` reproduces `results/summary.csv` exactly;
+  `lenient`: B4 ESBR 100 % of 4,814; `strict`: B4 ESBR 100 % of 5,120, with relative cost measures reported).
+  No Phase 1 file was modified; `docs/DEVIATIONS.md` records the Phase 2 row.
+- **CSI manuscript package** in `paper/`: `manuscript_csi.md` → `manuscript_csi.docx` (19 tables, 8 figures at 15.5 cm,
+  46 references), `highlights_csi.docx`, `cover_letter_csi.docx`, `declarations_csi.docx`, `figures_csi/Figure_1..8.png`.
+  Build: `python paper/build_docx_csi.py`; verify: `python paper/verify_csi_submission.py` (ALL CHECKS PASSED,
+  0 table mismatches, 0 forbidden-string hits). Submission history: `paper/docs/SUBMISSION_HISTORY.md`.
+
+---
+
 ## Phase 1 deliverables
 
 ### Gate (`narrowgate/`)

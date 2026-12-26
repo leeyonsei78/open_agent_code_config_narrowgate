@@ -33,3 +33,13 @@ commit hash **before** the affected experiment is run.
 - The blueprint listed “Track 2” as an optional read-only wild audit; the Phase 0 decision
   (main contribution excludes Track 2; no GitHub crawling code) follows the blueprint's own
   recommendation and the user's confirmed decision.
+
+## Phase 2 carried-over checks (2026-12-27, branch `paper/csi-submission`)
+
+| Date (KST) | Section changed | Change | Reason | Commit |
+|---|---|---|---|---|
+| 2026-12-27 | §2 H3 (closure depth), §5.5/§6 (baseline sensitivity) — carried-over analyses only | **No hypothesis, threshold, metric, seed, baseline or model parameter was changed.** Phase 2 completed the two items that Phase 1 deferred: (a) the mutation closure at **depth 3**, run as the complete Cartesian product (14 operators, sequence length ≤ 3, 2,955 mutants per class per seed) over **all 32 evaluation seeds** (1,891,200 mutants; 1,749,901 escalating ground-truth mutants); (b) the **baseline sensitivity** analysis of the full corpus (32 seeds × 300 repositories + 40 composition chains, all nine guards) under the three pre-declared baselines `moderate` (reproducibility control: reproduces `results/summary.csv` exactly), `lenient` and `strict`. All outputs are written under `results/phase2/`; no Phase 1 result file was modified. | H3's preregistered scope is "length ≤ 3 if computationally feasible" (Phase 1 stopped at depth 2 for time); `lenient` / `strict` were pre-declared for the sensitivity analysis in `docs/spec_snapshot/phase1_model_parameters.json`. | Phase 2 commit on `paper/csi-submission` (digests in `results/phase2/phase2_manifest.json`) |
+
+- `docs/PREREGISTRATION.md` is unchanged (SHA-256 `e174a05805e9a7463dc1a27449c64d411cbfcc1bc01d19dd43f6b9cd56319799`).
+- Script: `scripts/run_phase2_checks.py` (`sensitivity`, `closure-d1`, `closure-d3`, `aggregate`). Summary: `docs/PHASE2_RESULTS.md`.
+- Scope note: the depth-3 closure is complete for the defined operator set (14 operators) and maximum sequence length 3; it is not an unbounded search.

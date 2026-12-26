@@ -1,0 +1,4 @@
+baseline_policy,seeds,flow_total,flow_blocked,friction,narrowing_total,narrowing_ok,narrowing_preservation,tamper_repos,tamper_detected,oracle_compared,oracle_agree
+moderate,32,35456,0,0.0,1280,1280,1.0,5208,5208,10880,10880
+lenient,32,35456,0,0.0,1280,1280,1.0,4899,4899,10880,10880
+strict,32,35456,27526,0.776343,1280,896,0.7,5208,5208,10880,10880
