@@ -1,0 +1,237 @@
+{
+  "owasp2026": {
+    "cite": "OWASP Foundation 2026",
+    "ref": "OWASP Foundation (2026) AI Agent Security Cheat Sheet. OWASP Cheat Sheet Series, commit ef4e12b9, 12 December 2026. https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+    "sort": "owasp foundation 2026"
+  },
+  "msrc53773": {
+    "cite": "Microsoft 2025",
+    "ref": "Microsoft Security Response Center (2025) CVE-2025-53773: GitHub Copilot and Visual Studio Remote Code Execution Vulnerability. Microsoft Security Update Guide, 12 August 2025. https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53773",
+    "sort": "microsoft 2025"
+  },
+  "nvd53773": {
+    "cite": "NVD 2025c",
+    "ref": "National Vulnerability Database (2025c) CVE-2025-53773. NIST. https://nvd.nist.gov/vuln/detail/CVE-2025-53773",
+    "sort": "nvd 2025c"
+  },
+  "rehberger2025": {
+    "cite": "Rehberger 2025",
+    "ref": "Rehberger J (2025) GitHub Copilot Remote Code Execution via Prompt Injection. Embrace The Red, 12 August 2025. https://embracethered.com/blog/posts/2025/github-copilot-remote-code-execution-via-prompt-injection/",
+    "sort": "rehberger 2025"
+  },
+  "ghsa33068": {
+    "cite": "GitHub Advisory Database 2026",
+    "ref": "GitHub Advisory Database (2026) GHSA-mmgp-wc2j-qcv7: Claude Code has a Workspace Trust Dialog Bypass via Repo-Controlled Settings File (CVE-2026-33068). 18 March 2026. https://github.com/advisories/GHSA-mmgp-wc2j-qcv7",
+    "sort": "github advisory database 2026"
+  },
+  "nvd33068": {
+    "cite": "NVD 2026b",
+    "ref": "National Vulnerability Database (2026b) CVE-2026-33068. NIST, 20 March 2026. https://nvd.nist.gov/vuln/detail/CVE-2026-33068",
+    "sort": "nvd 2026b"
+  },
+  "claudecode2026": {
+    "cite": "Anthropic 2026",
+    "ref": "Anthropic (2026) Claude Code settings: settings files and precedence. Claude Code documentation, accessed 26 December 2026. https://code.claude.com/docs/en/settings",
+    "sort": "anthropic 2026"
+  },
+  "nvd59536": {
+    "cite": "NVD 2025d",
+    "ref": "National Vulnerability Database (2025d) CVE-2025-59536. NIST, 3 October 2025. https://nvd.nist.gov/vuln/detail/CVE-2025-59536",
+    "sort": "nvd 2025d"
+  },
+  "nvd54135": {
+    "cite": "NVD 2025b",
+    "ref": "National Vulnerability Database (2025b) CVE-2025-54135. NIST, 5 August 2025. https://nvd.nist.gov/vuln/detail/CVE-2025-54135",
+    "sort": "nvd 2025b"
+  },
+  "nvd54136": {
+    "cite": "NVD 2025a",
+    "ref": "National Vulnerability Database (2025a) CVE-2025-54136. NIST, 2 August 2025. https://nvd.nist.gov/vuln/detail/CVE-2025-54136",
+    "sort": "nvd 2025a"
+  },
+  "nvd21852": {
+    "cite": "NVD 2026a",
+    "ref": "National Vulnerability Database (2026a) CVE-2026-21852. NIST, 21 January 2026. https://nvd.nist.gov/vuln/detail/CVE-2026-21852",
+    "sort": "nvd 2026a"
+  },
+  "efsr2026": {
+    "cite": "Financial Services Commission 2026",
+    "ref": "Financial Services Commission (2026) Electronic Financial Supervisory Regulation (전자금융감독규정), Notice No. 2026-29, effective 15 July 2026, §15(1)3(a), §15(1)5 and §15(4). https://www.law.go.kr",
+    "sort": "financial services commission 2026"
+  },
+  "fsec2025": {
+    "cite": "Financial Security Institute 2025",
+    "ref": "Financial Security Institute (2025) Security Guide for the Application of the Network-Separation Exception for Research and Development Purposes (연구·개발 목적의 망분리 예외 적용에 따른 보안 해설서), April 2025. https://www.fsec.or.kr/bbs/detail?bbsNo=11688&menuNo=69",
+    "sort": "financial security institute 2025"
+  },
+  "fss2024": {
+    "cite": "Financial Supervisory Service 2024",
+    "ref": "Financial Supervisory Service (2024) No-Action Letter on the Transfer of Files Produced in a DMZ Segment through a Network-Linkage Solution, 23 May 2024. https://better.fsc.go.kr",
+    "sort": "financial supervisory service 2024"
+  },
+  "aws2026": {
+    "cite": "Amazon Web Services 2026",
+    "ref": "Amazon Web Services (2026) Financial Cloud Guide, Part 2 (금융 클라우드 길라잡이 Part 2). AWS Tech Blog, 23 July 2026. https://aws.amazon.com/ko/blogs/tech/financial-cloud-guide-a-to-z-part2/",
+    "sort": "amazon web services 2026"
+  },
+  "rfc8785": {
+    "cite": "Rundgren et al. 2020",
+    "ref": "Rundgren A, Jordan B, Erdtman S (2020) JSON Canonicalization Scheme (JCS). RFC 8785, June 2020. https://doi.org/10.17487/RFC8785",
+    "sort": "rundgren et al. 2020"
+  },
+  "li2026context": {
+    "cite": "Li et al. 2026a",
+    "ref": "Li Z, Cui J, Chen A, Liao X, Xing L (2026a) What's in Your Agent's Context? Context Privilege Escalation Attacks against AI Agent Harness. arXiv:2609.01222. https://arxiv.org/abs/2609.01222",
+    "sort": "li et al. 2026a"
+  },
+  "li2026hookpry": {
+    "cite": "Li et al. 2026b",
+    "ref": "Li P, Zhang L, Hou J, Wu S, Li S, Kang Z, Zhang X (2026b) A Blind Trust, the Bloody Thrust: When Attacker-Controlled Hook Updates Steer AI Agent Harnesses towards Malicious Behaviors. arXiv:2609.03884. https://arxiv.org/abs/2609.03884",
+    "sort": "li et al. 2026b"
+  },
+  "wang2026laundering": {
+    "cite": "Wang 2026",
+    "ref": "Wang Y (2026) Approval Laundering: Systematizing Approval–Execution Binding Failures in AI Coding-Agent Harnesses. arXiv:2609.38983. https://arxiv.org/abs/2609.38983",
+    "sort": "wang 2026"
+  },
+  "yang2026approval": {
+    "cite": "Yang et al. 2026",
+    "ref": "Yang X, Zhang Y, Liu J, Chen Y, Cao Y, Hooi B, Zhang J (2026) From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents. arXiv:2610.22987. https://arxiv.org/abs/2610.22987",
+    "sort": "yang et al. 2026"
+  },
+  "fei2026answering": {
+    "cite": "Fei et al. 2026",
+    "ref": "Fei Z, Fei H, Chen J, Wang X, Gope P, Sikdar B, Zhang Y (2026) When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy. arXiv:2611.32195. https://arxiv.org/abs/2611.32195",
+    "sort": "fei et al. 2026"
+  },
+  "liu2026shell": {
+    "cite": "Liu et al. 2026",
+    "ref": "Liu Y, Zhao Y, Lyu Y, Zhang T, Wang H, Lo D (2026) How Agentic AI Coding Assistants Become the Attacker's Shell. arXiv:2605.25871. https://arxiv.org/abs/2605.25871",
+    "sort": "liu et al. 2026"
+  },
+  "isbarov2026gitinject": {
+    "cite": "Isbarov et al. 2026",
+    "ref": "Isbarov J, Suleymanov U, Shumailov I, Kantarcioglu M (2026) GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines. arXiv:2606.09935. https://arxiv.org/abs/2606.09935",
+    "sort": "isbarov et al. 2026"
+  },
+  "demoura2026memory": {
+    "cite": "de Moura et al. 2026",
+    "ref": "de Moura TS, Güler S, Noller Y (2026) Security Impact of Coding Agent's Memory Files. arXiv:2610.38521. https://arxiv.org/abs/2610.38521",
+    "sort": "de moura et al. 2026"
+  },
+  "schmotz2026skillinject": {
+    "cite": "Schmotz et al. 2026",
+    "ref": "Schmotz D, Beurer-Kellner L, Abdelnabi S, Andriushchenko M (2026) Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks. arXiv:2602.20156. https://arxiv.org/abs/2602.20156",
+    "sort": "schmotz et al. 2026"
+  },
+  "chen2026hostboundary": {
+    "cite": "Chen et al. 2026a",
+    "ref": "Chen Y, Wang T, Zhao B, Chang B, Guo H, Shi F, Wang R, Shen Y (2026a) From Capabilities to Compromises: A Systematic Study of Host-Boundary Enforcement in CLI Coding Agents. In: Proc. 45th International Symposium on Reliable Distributed Systems (SRDS). https://doi.org/10.23919/SRDSCPS00116.2026.00034",
+    "sort": "chen et al. 2026a"
+  },
+  "luo2026written": {
+    "cite": "Luo et al. 2026",
+    "ref": "Luo X, Zhang R, Zhou H, Yolland W, Kedia S, Chen X, Wang H, Garg SK, Meng Y, Chen W, Chang S, Yan H, Liu Y, Kolay S, Singh G, Ma C, Wang W (2026) Written Under Policy, Executed Later: Tool-Written Files and What It Takes to Stop Them. arXiv:2612.30297. https://arxiv.org/abs/2612.30297",
+    "sort": "luo et al. 2026"
+  },
+  "kapner2026scanning": {
+    "cite": "Kapner et al. 2026",
+    "ref": "Kapner B, Soceanu C, Petrunin A, Gartner H (2026) Scanning the Harness: Configuration Exposures in AI Coding-Agent Supply Chains. arXiv:2609.07360. https://arxiv.org/abs/2609.07360",
+    "sort": "kapner et al. 2026"
+  },
+  "galster2026dataset": {
+    "cite": "Galster et al. 2026",
+    "ref": "Galster M, Mohsenimofidi S, Böhme L, Lulla JL, Abubakar MA, Treude C, Baltes S (2026) A Dataset of Agentic AI Coding Tool Configurations. arXiv:2605.08435. https://arxiv.org/abs/2605.08435",
+    "sort": "galster et al. 2026"
+  },
+  "madatha2026zenodo": {
+    "cite": "Madatha 2026b",
+    "ref": "Madatha P (2026b) GitHub Agent-Configuration Prevalence Study: Dataset and Reproduction Scripts. Zenodo. https://doi.org/10.5281/zenodo.20780913",
+    "sort": "madatha 2026b"
+  },
+  "madatha2026controlplane": {
+    "cite": "Madatha 2026a",
+    "ref": "Madatha P (2026a) A Deterministic Control Plane for LLM Coding Agents. arXiv:2606.26924. https://arxiv.org/abs/2606.26924",
+    "sort": "madatha 2026a"
+  },
+  "chen2026mcpzoo": {
+    "cite": "Chen et al. 2026b",
+    "ref": "Chen P, An B, Wu M, Wan B, Hong G, Chen J, et al. (2026b) Rethinking MCP Security: A Large-Scale Study of Runtime MCP Servers and Security Scanner Reliability. arXiv:2607.11086. https://arxiv.org/abs/2607.11086",
+    "sort": "chen et al. 2026b"
+  },
+  "zhou2026mcpauth": {
+    "cite": "Zhou et al. 2026a",
+    "ref": "Zhou H, Zhang X, Zhang H, Zhang H, Zhang M, Yang M (2026a) A First Measurement Study on Authentication Security in Real-World Remote MCP Servers. arXiv:2605.22333. https://arxiv.org/abs/2605.22333",
+    "sort": "zhou et al. 2026a"
+  },
+  "li2025mcp": {
+    "cite": "Li et al. 2025",
+    "ref": "Li Z, Li K, Ma B, Xu M, Zhang Y, Cheng X (2025) We Urgently Need Privilege Management in MCP: A Measurement of API Usage in MCP Ecosystems. arXiv:2507.06250. https://arxiv.org/abs/2507.06250",
+    "sort": "li et al. 2025"
+  },
+  "hasan2026mcp": {
+    "cite": "Hasan et al. 2026",
+    "ref": "Hasan MM, Li H, Fallahzadeh E, Rajbahadur GK, Adams B, Hassan AE (2026) Model Context Protocol (MCP) at First Glance: Studying the Security and Maintainability of MCP Servers. ACM Transactions on Software Engineering and Methodology. https://doi.org/10.1145/3814959",
+    "sort": "hasan et al. 2026"
+  },
+  "patel2026instruction": {
+    "cite": "Patel 2026",
+    "ref": "Patel S (2026) Are AI Coding-Agent Instruction Files Being Weaponised? A Census of 1.47 Million Files and a Test of Eight Coding Agents. Preprints 202611.3179.v1. https://doi.org/10.20944/preprints202611.3179.v1",
+    "sort": "patel 2026"
+  },
+  "shi2026progent": {
+    "cite": "Shi et al. 2026",
+    "ref": "Shi T, He J, Wang Z, Li H, Wu L, Guo W, et al. (2026) Progent: Securing AI Agents with Privilege Control. arXiv:2504.11703. https://arxiv.org/abs/2504.11703",
+    "sort": "shi et al. 2026"
+  },
+  "jiang2026chaincaps": {
+    "cite": "Jiang et al. 2026",
+    "ref": "Jiang X, Yang S, Li Z, Liu L, Yu H, Liu Y (2026) ChainCaps: Composition-Safe Tool-Using Agents via Monotonic Capability Attenuation. arXiv:2605.26542. https://arxiv.org/abs/2605.26542",
+    "sort": "jiang et al. 2026"
+  },
+  "zhu2025miniscope": {
+    "cite": "Zhu et al. 2026b",
+    "ref": "Zhu J, Huang X, Tseng K, Vernik G, Patil SG, Fang V, et al. (2026b) MiniScope: Authorizing Agents with Least-Privilege Permissions. arXiv:2512.11147. https://arxiv.org/abs/2512.11147",
+    "sort": "zhu et al. 2026b"
+  },
+  "pidlisnyi2026faceted": {
+    "cite": "Pidlisnyi 2026a",
+    "ref": "Pidlisnyi T (2026a) Faceted Authority Attenuation: A Product Lattice Model for AI Agent Governance. Zenodo. https://doi.org/10.5281/zenodo.19260072",
+    "sort": "pidlisnyi 2026a"
+  },
+  "pidlisnyi2026narrowing": {
+    "cite": "Pidlisnyi 2026b",
+    "ref": "Pidlisnyi T (2026b) Monotonic Narrowing for Agent Authority: Formal Invariants, Adversarial Testing, and Open Problems for Autonomous AI Systems. SSRN. https://doi.org/10.2139/ssrn.6415678",
+    "sort": "pidlisnyi 2026b"
+  },
+  "zhou2026refusal": {
+    "cite": "Zhou 2026b",
+    "ref": "Zhou D (2026b) The Refusal Loop: When Enforcement Undermines Authorization in LLM Agents. arXiv:2612.01151. https://arxiv.org/abs/2612.01151",
+    "sort": "zhou 2026b"
+  },
+  "christodorescu2025foundations": {
+    "cite": "Christodorescu et al. 2026",
+    "ref": "Christodorescu M, Fernandes E, Hooda A, Jha S, Rehberger J, Chaudhuri K, et al. (2026) Systems Security Foundations for Agentic Computing. arXiv:2512.01295. https://arxiv.org/abs/2512.01295",
+    "sort": "christodorescu et al. 2026"
+  },
+  "zhu2026harnessbench": {
+    "cite": "Zhu et al. 2026a",
+    "ref": "Zhu Z, Huang L, Ji R, Ye M, Zhou Z, Guo H, et al. (2026a) HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses? arXiv:2610.07639. https://arxiv.org/abs/2610.07639",
+    "sort": "zhu et al. 2026a"
+  },
+  "hegelich2026defense": {
+    "cite": "Hegelich et al. 2026",
+    "ref": "Hegelich S, Sarhan H, Shahrezaye M, Hegelich K, Montag C, Schneider R, et al. (2026) From Attack Surface to Defense Architecture: Compositional Security for Agentic Coding Harnesses. arXiv:2611.13960. https://arxiv.org/abs/2611.13960",
+    "sort": "hegelich et al. 2026"
+  },
+  "dinu2026cortex": {
+    "cite": "Dinu and Zeba 2026",
+    "ref": "Dinu M-C, Zeba F (2026) Cortex: A Fixed-Point Theory of Governed Coding Agents. arXiv:2610.24255. https://arxiv.org/abs/2610.24255",
+    "sort": "dinu and zeba 2026"
+  },
+  "harnesseval2026": {
+    "cite": "Red Hat Community AI Tools 2026",
+    "ref": "Red Hat Community AI Tools (2026) harness-eval v8.3.0, commit bf2a315, 18 December 2026. GitHub. https://github.com/redhat-community-ai-tools/harness-eval",
+    "sort": "Red Hat Community AI Tools 2026"
+  }
+}

@@ -14,6 +14,7 @@ ORCID 0009-0001-2693-1482.
 | # | Journal | Manuscript ID | Submitted (KST) | Decision (KST) | Handling editor | Reason | Resubmission restriction | Next step |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Computer Standards & Interfaces (Elsevier; ISSN 0920-5489; Q1; hybrid, subscription route $0; single anonymized) | *(not yet submitted)* | — | — | — | Branch `paper/csi-submission`: first CSI package, prepared 2026-12-27 — "A Narrowing-Only Conformance Contract for AI Coding-Agent Configuration: Formal Semantics, Import-Boundary Gate, and Adaptive Bypass Evaluation" | — | **Pending**: author portal submission by the author (Subscription publishing option, $0) |
+| 2 | Empirical Software Engineering (Springer; ISSN 1382-3256; Q2; hybrid; single-anonymous per publisher-page extract) | *(not yet submitted)* | — | — | — | Branch `paper/emse-submission` (from `paper/csi-submission` @ `117612b` + `exp/r1-wild-audit` @ `5ab21df` + `exp/r1b-param-refinement`): EMSE package prepared 2026-12-28 — §5.12 wild audit (R1/R1b), Springer Basic author-date references, Tables 19–21, Figures 9–11 | — | **Pending**: author portal submission (Editorial Manager https://www.editorialmanager.com/emse) |
 
 ### Status note (2026-12-27, CSI package prepared)
 
@@ -69,3 +70,22 @@ ORCID 0009-0001-2693-1482.
 4. **Cover-letter novelty statement first.** CSI declined a different manuscript (PQC/HNDL) on
    2026-12-19; the first two sentences of the cover letter state that this is a new, distinct
    manuscript and name its own novelty.
+
+---
+
+## 5. EMSE package status (2026-12-28)
+
+- Branch `paper/emse-submission` carries the EMSE manuscript (`paper/manuscript_emse.md`), author-date references
+  (`paper/references_emse.json`, 47 entries), build/verify scripts (`paper/build_docx_emse.py`,
+  `paper/verify_emse_submission.py`), figures 1–11 (`paper/figures_emse/`) and the staged upload bundle
+  `/workspace/documents/emse-upload-20261228/` (`manuscript_emse.docx`, `cover_letter_emse.docx`,
+  `declarations_emse.docx`, `figures/`, `README.md`).
+- The package is built on the `exp/r1-wild-audit` and `exp/r1b-param-refinement` results: new §5.12 (R1/R1b wild audit),
+  Tables 19–20 (R1 vs R1b ablation; bypass classes), Table 21 (positioning, renumbered from CSI Table 19),
+  Figures 9–11 (R1 vs R1b comparison; R1b verdicts/classes; R1b coverage/precision).
+- Abstract rewritten to 250 words; keywords 6; citations converted from Elsevier numbered `[n]` to
+  Springer Basic author-date. `python paper/verify_emse_submission.py` → ALL CHECKS PASSED.
+- Springer's submission-guidelines page returned HTTP 503 on 2026-12-28; EMSE requirements were checked against
+  publisher-page extracts (abstract 150–250 words, ≥4 keywords, author-date, single-anonymous/single-blind review
+  — one template site says double-anonymous; confirm on the portal). No portal account or submission was created.
+- Open items: Zenodo DOI placeholder, Word page-break check, EMSE guideline re-confirmation, author portal submission.
