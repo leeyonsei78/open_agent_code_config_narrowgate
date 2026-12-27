@@ -1,0 +1,25 @@
+path_family,files,recognized_by_narrowgate,unrecognized,pct_recognized,mechanisms,examples
+agents_md_root_name,3676,3676,0,100.0,context_file:3676,AGENTS.md | AGENTS.md | AGENTS.md
+claude_md_root_name,3394,3394,0,100.0,context_file:3394,CLAUDE.md | packages/react-sdk/CLAUDE.md | CLAUDE.md
+other,2747,0,2747,0.0,context_file:62;settings:31;subagents:21;hooks:7;rules:2,.github/instructions/gui_translation_instructions.md | .github/instructions/update_motor_diagrams.md | .github/instructions/manually_translate_the_user_interface.md
+claude_skills_skill_md,1651,1651,0,100.0,skills:1625,.claude/skills/rig-review/SKILL.md | .claude/skills/rig-migrate/SKILL.md | .claude/skills/rig-wasm-check/SKILL.md
+copilot_instructions_md,1183,0,1183,0.0,context_file:1182,.github/copilot-instructions.md | .github/copilot-instructions.md | .github/copilot-instructions.md
+commands_md,1098,0,1098,0.0,commands:1096,.claude/commands/changelog.md | .claude/commands/migration-guide.md | .claude/commands/rig-agent-scaffold.md
+cursor_rules_mdc,995,0,995,0.0,rules:995,.cursor/rules/frontend.mdc | .cursor/rules/backend.mdc | .cursor/rules/rig-quality.mdc
+instructions_md,802,0,802,0.0,context_file:802,.github/instructions/rig.instructions.md | .github/instructions/bicep.instructions.md | .github/instructions/releasenotes.instructions.md
+claude_agents_md,496,496,0,100.0,subagents:496,.claude/agents/analyze-logs.md | .claude/agents/identify-ci-failures.md | .claude/agents/retrospective.md
+github_skills_skill_md,444,0,444,0.0,skills:422,.github/skills/github-pr-inline-reply/SKILL.md | .github/skills/policy-compilation/SKILL.md | .github/skills/policy-emulator/SKILL.md
+github_agents_md,368,0,368,0.0,subagents:367,.github/agents/basic-client-agent.md | .github/agents/web.agent.md | .github/agents/triager.agent.md
+other_skills_skill_md,334,0,334,0.0,skills:331;commands:2,.cursor/skills/medialibrary-development/SKILL.md | .cursor/skills/tailwindcss-development/SKILL.md | .cursor/skills/pest-testing/SKILL.md
+claude_settings,308,308,0,100.0,settings:308;hooks:95,.claude/settings.json | .claude/settings.json | .claude/settings.json
+gemini_md_root_name,217,217,0,100.0,context_file:217,GEMINI.md | GEMINI.md | config/GEMINI.md
+cursorrules,107,0,107,0.0,context_file:107,.cursorrules | fern/.cursorrules | examples/showcases/multi-agent-canvas/frontend/.cursorrules
+claude_settings_local,88,88,0,100.0,settings:88,.claude/settings.local.json | .claude/settings.local.json | .claude/settings.local.json
+dot_mcp_json,87,87,0,100.0,mcp:86,.mcp.json | .mcp.json | .mcp.json
+plugin_json,36,0,36,0.0,,apps/cli/ai/plugin/.claude-plugin/plugin.json | claude-plugin/atomic-agents/.claude-plugin/plugin.json | skills/.claude-plugin/plugin.json
+cursor_mcp_json,35,35,0,100.0,mcp:35,.cursor/mcp.json | .cursor/mcp.json | .cursor/mcp.json
+gemini_settings,33,33,0,100.0,settings:33;mcp:13,.gemini/settings.json | .gemini/settings.json | .gemini/settings.json
+dotagents_md,29,29,0,100.0,context_file:29,.agents/skills/vercel-react-best-practices/AGENTS.md | .agents/skills/vercel-react-best-practices/AGENTS.md | .agents/AGENTS.md
+gemini_skills_skill_md,24,0,24,0.0,skills:6,.gemini/skills/triage/SKILL.md | .gemini/skills/capemon-developer/SKILL.md | .gemini/skills/mcp-activation/SKILL.md
+codex_config,12,12,0,100.0,settings:12;mcp:4,.codex/config.toml | .codex/config.toml | .codex/config.toml
+gitattributes,1,1,0,100.0,,.github/skills/.gitattributes

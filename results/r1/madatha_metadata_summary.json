@@ -1,0 +1,56 @@
+{
+  "content_available": false,
+  "content_note": "file_records store file paths and SHA-256 hashes, not file contents; narrowgate cannot be run on this corpus",
+  "file_records_by_path_family": {
+    "agents_md_root_name": 6,
+    "claude_agents_md": 477,
+    "claude_md_root_name": 398,
+    "claude_settings": 149,
+    "claude_settings_local": 97,
+    "claude_skills_skill_md": 886,
+    "commands_md": 964,
+    "copilot_instructions_md": 261,
+    "cursor_rules_mdc": 427,
+    "cursorrules": 17,
+    "dot_mcp_json": 1,
+    "gitattributes": 2,
+    "other": 5468,
+    "other_skills_skill_md": 1,
+    "plugin_json": 29,
+    "workflow": 24437
+  },
+  "file_records_recognized_by_narrowgate_registry": {
+    "pct_recognized": 78.32,
+    "recognized": 26331,
+    "unrecognized": 7289
+  },
+  "n_file_records": 33620,
+  "n_repositories": 10389,
+  "n_repositories_completed": 10008,
+  "n_repositories_with_file_records": 5053,
+  "permission_scope_strata": [
+    {
+      "repositories": 23,
+      "rows": 98,
+      "stratum": "AI_AGENT_ADHOC"
+    },
+    {
+      "repositories": 1,
+      "rows": 2,
+      "stratum": "COPILOT_INSTRUCTIONS"
+    },
+    {
+      "repositories": 1881,
+      "rows": 16757,
+      "stratum": "GITHUB_ACTIONS"
+    }
+  ],
+  "sha256_overlap_with_galster": {
+    "distinct_hashes_matching": 409,
+    "hashes_matching_galster_bytes": 509,
+    "madatha_file_records_with_hash": 32294,
+    "madatha_repositories_with_a_match": 174,
+    "pct_of_hashed_records": 1.58
+  },
+  "source": "Zenodo 10.5281/zenodo.20780913 v1.0.0 (Madatha, 2026-06-20), analysis.db"
+}

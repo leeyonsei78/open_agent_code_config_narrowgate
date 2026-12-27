@@ -1,0 +1,6 @@
+path_family,files_with_permission_decl,repos,repos_admitted,repos_blocked,examples
+commands_md,144,60,33,27,DataDog/java-profiler :: .claude/commands/jmh.md :: allowed-tools | OrcaSlicer/OrcaSlicer :: .claude/commands/commit-push-pr.md :: allowed-tools | OrcaSlicer/OrcaSlicer :: .claude/commands/dedupe.md :: allowed-tools
+github_agents_md,131,61,54,7,Azure-Samples/azure-search-openai-demo :: .github/agents/fixer.agent.md :: tools | Azure-Samples/azure-search-openai-demo :: .github/agents/triager.agent.md :: tools | CommunityToolkit/Aspire :: .github/agents/client-integration-creator.agent.md :: tools
+github_skills_skill_md,5,3,3,0,dotnet/extensions :: .github/skills/release-notes/SKILL.md :: tools | dotnet/extensions :: .github/skills/run-apichief/SKILL.md :: tools | freshrss/freshrss :: .github/skills/freshrss-git/SKILL.md :: allowed-tools
+other_skills_skill_md,4,3,3,0,MODSetter/SurfSense :: .cursor/skills/python-patterns/SKILL.md :: allowed-tools | eclipse-rdf4j/rdf4j :: .codex/skills/plan-eng-review/SKILL.md :: allowed-tools | eclipse-rdf4j/rdf4j :: .codex/skills/review/SKILL.md :: allowed-tools
+instructions_md,1,1,1,0,stryker-mutator/stryker-net :: .github/instructions/conventional-commit.instructions.md :: tools

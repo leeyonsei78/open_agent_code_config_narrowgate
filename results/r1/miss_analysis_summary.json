@@ -1,0 +1,64 @@
+{
+  "admitted_examples": [
+    "Azure-Samples/azure-search-openai-demo :: .github/agents/fixer.agent.md:tools",
+    "CommunityToolkit/Aspire :: .github/agents/client-integration-creator.agent.md:tools",
+    "FuseCP/FuseCP :: .github/agents/bootstrap-portal-modernization.agent.md:tools",
+    "JMBeresford/retrom :: .github/agents/implementation-planner.agent.md:tools",
+    "MODSetter/SurfSense :: .cursor/skills/python-patterns/SKILL.md:allowed-tools",
+    "OrcaSlicer/OrcaSlicer :: .claude/commands/commit-push-pr.md:allowed-tools",
+    "PellelNitram/xournalpp_htr :: .claude/commands/commit.md:allowed-tools",
+    "VisActor/VChart :: .cursor/commands/speckit.taskstoissues.md:tools",
+    "alkem-io/client-web :: .claude/commands/speckit.taskstoissues.md:tools",
+    "ansible/ansible :: .claude/commands/review.md:allowed-tools",
+    "ansys/pyansys-geometry :: .github/agents/method-implementation-agent.agent.md:tools",
+    "azure/azqr :: .github/agents/kql-validator.md:tools",
+    "azure/azure-cosmos-dotnet-v3 :: .github/agents/msdata-direct-sync-agent.agent.md:tools",
+    "azure/azure-sdk-for-js :: .github/agents/archie.agent.md:tools",
+    "cacti/plugin_intropage :: .github/agents/code-quality.agent.md:tools",
+    "cacti/plugin_monitor :: .github/agents/code-quality.agent.md:tools",
+    "cacti/plugin_routerconfigs :: .github/agents/code-quality.agent.md:tools",
+    "cacti/plugin_syslog :: .github/agents/code-quality.agent.md:tools",
+    "cacti/plugin_thold :: .github/agents/code-quality.agent.md:tools",
+    "cgi-fr/iot-hub-portal :: .github/agents/speckit.taskstoissues.agent.md:tools",
+    "containers/fetchit :: .claude/commands/speckit.taskstoissues.md:tools",
+    "coveo/ui-kit :: .github/agents/maintenance-v1.agent.md:tools",
+    "databricks/databricks-sdk-java :: .claude/commands/write-pr-description.md:allowed-tools",
+    "databricks/databricks-sdk-py :: .claude/commands/write-pr-description.md:allowed-tools",
+    "dgunning/edgartools :: .claude/commands/roadmap.md:allowed_tools"
+  ],
+  "by_path_family": {
+    "commands_md": {
+      "files": 144,
+      "repos": 60,
+      "repos_admitted": 33
+    },
+    "github_agents_md": {
+      "files": 131,
+      "repos": 61,
+      "repos_admitted": 54
+    },
+    "github_skills_skill_md": {
+      "files": 5,
+      "repos": 3,
+      "repos_admitted": 3
+    },
+    "instructions_md": {
+      "files": 1,
+      "repos": 1,
+      "repos_admitted": 1
+    },
+    "other_skills_skill_md": {
+      "files": 4,
+      "repos": 3,
+      "repos_admitted": 3
+    }
+  },
+  "note": "structured permission-bearing declarations in files NOT classified by narrowgate's 15-pattern artefact registry",
+  "repos_admitted_with_unrecognized_permission_decl": 93,
+  "repos_blocked_with_unrecognized_permission_decl": 33,
+  "repos_with_unrecognized_permission_decl": 126,
+  "text_only_keyword_files": {
+    "commands_md": 8,
+    "other": 12
+  }
+}

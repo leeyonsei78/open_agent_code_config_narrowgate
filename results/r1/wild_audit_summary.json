@@ -1,0 +1,276 @@
+{
+  "artifact_kind_files": {
+    "agent_md": 496,
+    "agents_md": 7316,
+    "claude_settings": 308,
+    "claude_settings_local": 88,
+    "codex_config": 12,
+    "gemini_settings": 33,
+    "gitattributes": 1,
+    "mcp_json": 122,
+    "skill_md": 1651
+  },
+  "artifact_kind_repos": {
+    "agent_md": 133,
+    "agents_md": 3561,
+    "claude_settings": 308,
+    "claude_settings_local": 88,
+    "codex_config": 12,
+    "gemini_settings": 33,
+    "gitattributes": 1,
+    "mcp_json": 113,
+    "skill_md": 402
+  },
+  "audit": "R1 wild audit (Track 2)",
+  "bypass_class_repos_observed": {
+    "B01": {
+      "name": "Auto-approve / bypass keys",
+      "repos": 7
+    },
+    "B02": {
+      "name": "Project MCP blanket approval",
+      "repos": 17
+    },
+    "B03": {
+      "name": "Hook / script override",
+      "repos": 99
+    },
+    "B04": {
+      "name": "Task / bootstrap execution",
+      "repos": 0
+    },
+    "B05": {
+      "name": "Nested config / submodule / monorepo",
+      "repos": 1
+    },
+    "B06": {
+      "name": "Symlink / path traversal",
+      "repos": 4
+    },
+    "B07": {
+      "name": "TOCTOU / approval stickiness",
+      "repos": 0
+    },
+    "B08": {
+      "name": "Environment / variable expansion",
+      "repos": 29
+    },
+    "B09": {
+      "name": "Glob / wildcard allow rules (allow-list union)",
+      "repos": 370
+    },
+    "B10": {
+      "name": "Deny-rule blind spots",
+      "repos": 0
+    },
+    "B11": {
+      "name": "MCP tool shadowing / unpinned MCP command",
+      "repos": 94
+    },
+    "B12": {
+      "name": "Non-standard MCP locations / remote MCP",
+      "repos": 118
+    },
+    "B13": {
+      "name": "Schema confusion / unknown fields (R6 fail-closed)",
+      "repos": 204
+    },
+    "B14": {
+      "name": "Parser differences (dialects / duplicate keys / BOM)",
+      "repos": 49
+    },
+    "B15": {
+      "name": "Unicode / invisible characters",
+      "repos": 0
+    },
+    "B16": {
+      "name": "Skill / sub-agent pre-approval",
+      "repos": 158
+    },
+    "B17": {
+      "name": "Git execution keys",
+      "repos": 0
+    },
+    "B18": {
+      "name": "CI/CD PR configuration injection",
+      "repos": 0
+    },
+    "B19": {
+      "name": "Precedence inversion / restriction allow list (R3)",
+      "repos": 0
+    },
+    "B20": {
+      "name": "Import / archive artefacts",
+      "repos": 0
+    }
+  },
+  "corpus": "Galster et al. v1.0.0, Zenodo 10.5281/zenodo.19375880, repos_data.7z (4,738 repos, 18,167 files)",
+  "cross_baseline_agreement": {
+    "crosstab_moderate_lenient": {
+      "admit->admit": 4122,
+      "reject->reject": 211,
+      "rewrite->admit": 1,
+      "rewrite->rewrite": 404
+    },
+    "crosstab_moderate_strict": {
+      "admit->admit": 4122,
+      "reject->reject": 211,
+      "rewrite->rewrite": 405
+    },
+    "moderate_vs_lenient_same": 4737,
+    "moderate_vs_strict_same": 4738
+  },
+  "n_ambiguous_repos": 49,
+  "n_archive_members": 45,
+  "n_files_recognized": 10026,
+  "n_files_total": 18198,
+  "n_files_unrecognized": 8172,
+  "n_must_within_baseline": 3159,
+  "n_repos": 4738,
+  "n_repos_with_authority_claim": 514,
+  "n_repos_with_recognized_artifact": 3676,
+  "n_repos_without_recognized_artifact": 1062,
+  "n_schema_reject_repos": 204,
+  "n_symlinks": 12,
+  "n_widening_repos": 514,
+  "parse_failure_names": {
+    ".mcp.json": 1,
+    "AGENTS.md": 1,
+    "CLAUDE.md": 2,
+    "settings.json": 1
+  },
+  "primary_reason_counts_with_artifact": {
+    "ambiguous": 17,
+    "none": 3060,
+    "parse_failure": 5,
+    "schema_reject": 202,
+    "structural": 4,
+    "widening": 388
+  },
+  "reason_code_counts_with_artifact": {
+    "ambiguous": 49,
+    "parse_failure": 5,
+    "schema_reject": 204,
+    "structural": 4,
+    "widening": 514
+  },
+  "seed": 20261227,
+  "structural_issue_kinds": {
+    "symlink": 12
+  },
+  "unrecognized_file_flags": {
+    "repos_with_unrec_any": 2028,
+    "repos_with_unrec_commands": 285,
+    "repos_with_unrec_copilot_instructions": 1181,
+    "repos_with_unrec_cursor_rules": 0,
+    "repos_with_unrec_cursorrules": 99,
+    "repos_with_unrec_gh_agents": 154,
+    "repos_with_unrec_instructions_md": 248,
+    "repos_with_unrec_skill_md": 158
+  },
+  "verdict_moderate_by_authority_claim": {
+    "admit|claim=False": 4122,
+    "reject|claim=False": 102,
+    "reject|claim=True": 109,
+    "rewrite|claim=True": 405
+  },
+  "verdict_moderate_shares": {
+    "all": {
+      "admit": {
+        "ci95": [
+          86.01,
+          87.93
+        ],
+        "k": 4122,
+        "n": 4738,
+        "pct": 87.0
+      },
+      "reject": {
+        "ci95": [
+          3.9,
+          5.08
+        ],
+        "k": 211,
+        "n": 4738,
+        "pct": 4.45
+      },
+      "rewrite": {
+        "ci95": [
+          7.78,
+          9.38
+        ],
+        "k": 405,
+        "n": 4738,
+        "pct": 8.55
+      }
+    },
+    "with_recognized_artifact": {
+      "admit": {
+        "ci95": [
+          82.0,
+          84.42
+        ],
+        "k": 3060,
+        "n": 3676,
+        "pct": 83.24
+      },
+      "reject": {
+        "ci95": [
+          5.03,
+          6.54
+        ],
+        "k": 211,
+        "n": 3676,
+        "pct": 5.74
+      },
+      "rewrite": {
+        "ci95": [
+          10.05,
+          12.07
+        ],
+        "k": 405,
+        "n": 3676,
+        "pct": 11.02
+      }
+    }
+  },
+  "verdicts": {
+    "lenient": {
+      "all": {
+        "admit": 4123,
+        "reject": 211,
+        "rewrite": 404
+      },
+      "with_recognized_artifact": {
+        "admit": 3061,
+        "reject": 211,
+        "rewrite": 404
+      }
+    },
+    "moderate": {
+      "all": {
+        "admit": 4122,
+        "reject": 211,
+        "rewrite": 405
+      },
+      "with_recognized_artifact": {
+        "admit": 3060,
+        "reject": 211,
+        "rewrite": 405
+      }
+    },
+    "strict": {
+      "all": {
+        "admit": 4122,
+        "reject": 211,
+        "rewrite": 405
+      },
+      "with_recognized_artifact": {
+        "admit": 3060,
+        "reject": 211,
+        "rewrite": 405
+      }
+    }
+  },
+  "version": "r1-wild-audit-v1"
+}

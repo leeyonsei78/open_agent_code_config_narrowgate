@@ -1,0 +1,73 @@
+{
+  "annotator": "assistant (LLM) reading each case card against the codebook; single annotator, no second human rater",
+  "codebook": "TP-W, TP-FC (true positive) vs FP-UNKNOWN, FP-AMBIG, FP-STRUCT, FP-OTHER (false positive)",
+  "population_blocked": {
+    "ci95": [
+      0.8117,
+      0.8692
+    ],
+    "labels": {
+      "FP-STRUCT": 2,
+      "FP-UNKNOWN": 95,
+      "TP-FC": 5,
+      "TP-W": 514
+    },
+    "n": 616,
+    "precision": 0.8425
+  },
+  "population_strata": {
+    "reject_no_claim": 102,
+    "reject_with_claim": 109,
+    "rewrite": 405
+  },
+  "sample": {
+    "by_stratum": {
+      "reject_no_claim": {
+        "ci95": [
+          0.011,
+          0.1346
+        ],
+        "n": 50,
+        "precision": 0.04,
+        "tp": 2
+      },
+      "reject_with_claim": {
+        "ci95": [
+          0.9287,
+          1.0
+        ],
+        "n": 50,
+        "precision": 1.0,
+        "tp": 50
+      },
+      "rewrite": {
+        "ci95": [
+          0.963,
+          1.0
+        ],
+        "n": 100,
+        "precision": 1.0,
+        "tp": 100
+      }
+    },
+    "ci95": [
+      0.6963,
+      0.8139
+    ],
+    "label_counts": {
+      "FP-STRUCT": 1,
+      "FP-UNKNOWN": 47,
+      "TP-FC": 2,
+      "TP-W": 150
+    },
+    "n": 200,
+    "precision": 0.76,
+    "tp": 152
+  },
+  "sample_strata": {
+    "reject_no_claim": 50,
+    "reject_with_claim": 50,
+    "rewrite": 100
+  },
+  "stratum_weighted_precision_from_sample": 0.841
+}

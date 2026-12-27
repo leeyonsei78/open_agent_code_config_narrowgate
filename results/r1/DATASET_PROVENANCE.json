@@ -1,0 +1,238 @@
+{
+  "corpus_A_galster": {
+    "extraction": {
+      "archive": "repos_data.7z",
+      "archive_members_expanded_by_narrowgate": 45,
+      "filesystem_entries_in_repo_dirs": 18165,
+      "regular_files": 18153,
+      "repo_directories": 4738,
+      "symlinks": 12,
+      "tool": "py7zr 1.1.5"
+    },
+    "files": [
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/0_README.md/content",
+        "downloaded_at_kst": "2026-12-27T18:56:23+09:00",
+        "file": "0_README.md",
+        "md5": "f7d50cd7dd009bdeac6b66760891e525",
+        "md5_matches_zenodo": true,
+        "sha256": "3a00f6f9c45d2229e0567f9da74fb2da74d9d33da071298459bb941f6f3af5f6",
+        "size_bytes": 10818,
+        "zenodo_md5": "md5:f7d50cd7dd009bdeac6b66760891e525"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/repos_data.7z/content",
+        "downloaded_at_kst": "2026-12-27T18:56:54+09:00",
+        "file": "repos_data.7z",
+        "md5": "cafe84104e7db8fd3a0ac68628d18157",
+        "md5_matches_zenodo": true,
+        "sha256": "2f96217a2dd7910fb93b421612c46872c82705dd6ef06d6b45ea92d9574ef90e",
+        "size_bytes": 24041664,
+        "zenodo_md5": "md5:cafe84104e7db8fd3a0ac68628d18157"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/repos.csv.7z/content",
+        "downloaded_at_kst": "2026-12-27T18:56:59+09:00",
+        "file": "repos.csv.7z",
+        "md5": "60806259ae1cae67c5955542ea933dfc",
+        "md5_matches_zenodo": true,
+        "sha256": "67e34e07953f84ff42e006458b640029d069a607d4bffd10ad7ca1dff3e17ae2",
+        "size_bytes": 7571497,
+        "zenodo_md5": "md5:60806259ae1cae67c5955542ea933dfc"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/settings.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:00+09:00",
+        "file": "settings.csv",
+        "md5": "be5d69960ba52d148243f74e19eb40d7",
+        "md5_matches_zenodo": true,
+        "sha256": "203fddb430138d581169238d090c436776f442b75749fe6ac4beee3b64ca3bab",
+        "size_bytes": 121216,
+        "zenodo_md5": "md5:be5d69960ba52d148243f74e19eb40d7"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/hooks.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:01+09:00",
+        "file": "hooks.csv",
+        "md5": "61d6ff5803951a7b5eb295261154295c",
+        "md5_matches_zenodo": true,
+        "sha256": "8415f23a36f35cf306b094d4b2598c1db5f12b6716243468aca400f4f6848f6b",
+        "size_bytes": 26114,
+        "zenodo_md5": "md5:61d6ff5803951a7b5eb295261154295c"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/mcp.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:02+09:00",
+        "file": "mcp.csv",
+        "md5": "3b82a8da629a3533bdfa075d17a78f77",
+        "md5_matches_zenodo": true,
+        "sha256": "049fc6ba9d3c4f029f062aa981994ac916e79a09541b0d2073bd35eaae4a94f0",
+        "size_bytes": 32680,
+        "zenodo_md5": "md5:3b82a8da629a3533bdfa075d17a78f77"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/context_files.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:07+09:00",
+        "file": "context_files.csv",
+        "md5": "0b3e3d7c96f30d53a13e6f5cf4013817",
+        "md5_matches_zenodo": true,
+        "sha256": "e5dd3043ee098fcd36d71cbdc6232fae62bcc013971dcd536e36fe7d588840fc",
+        "size_bytes": 2747802,
+        "zenodo_md5": "md5:0b3e3d7c96f30d53a13e6f5cf4013817"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/skills.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:09+09:00",
+        "file": "skills.csv",
+        "md5": "44db8a892f225aa30f582a0f8bd8abc4",
+        "md5_matches_zenodo": true,
+        "sha256": "1930b3490a9e677f1bd8391d8bfdc16cee3f642dc8c5a2c2e62874432c7e2908",
+        "size_bytes": 806083,
+        "zenodo_md5": "md5:44db8a892f225aa30f582a0f8bd8abc4"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/subagents.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:10+09:00",
+        "file": "subagents.csv",
+        "md5": "5131dfaef57549dbdcf185ea20ca7538",
+        "md5_matches_zenodo": true,
+        "sha256": "55644daa879ca99695ce6baae03076081ece58f04f1c48c26c40438afc024fc7",
+        "size_bytes": 279066,
+        "zenodo_md5": "md5:5131dfaef57549dbdcf185ea20ca7538"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/commands.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:12+09:00",
+        "file": "commands.csv",
+        "md5": "20013254eddfbbf8ab460200b9a17c5c",
+        "md5_matches_zenodo": true,
+        "sha256": "a89d9c7284893f1d120ef2d3a64660e4486aceccdee7386c3d2f128a43aafc22",
+        "size_bytes": 330296,
+        "zenodo_md5": "md5:20013254eddfbbf8ab460200b9a17c5c"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20090356/files/rules.csv/content",
+        "downloaded_at_kst": "2026-12-27T18:57:13+09:00",
+        "file": "rules.csv",
+        "md5": "34820f8bb6a26b77a8799398d0560b87",
+        "md5_matches_zenodo": true,
+        "sha256": "ab3a50684c4b3bb6487158205d5ff381f25db116be470ef046b43955a4d2c5d5",
+        "size_bytes": 305537,
+        "zenodo_md5": "md5:34820f8bb6a26b77a8799398d0560b87"
+      }
+    ],
+    "license_note": "CC-BY-4.0 for the dataset compilation and metadata; the content of individual configuration files remains subject to the licence of its source repository (see 0_README.md)",
+    "pipeline_record": {
+      "access_right": "open",
+      "api_url": "https://zenodo.org/api/records/20090329",
+      "conceptdoi": "10.5281/zenodo.19375429",
+      "doi": "10.5281/zenodo.20090329",
+      "html_url": "https://zenodo.org/records/20090329",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "publication_date": "2026-05-07",
+      "record_id": 20090329,
+      "title": "A Dataset of Agentic AI Coding Tool Configurations (Pipeline)",
+      "version": "1.0.0"
+    },
+    "record": {
+      "access_right": "open",
+      "api_url": "https://zenodo.org/api/records/20090356",
+      "conceptdoi": "10.5281/zenodo.19375880",
+      "doi": "10.5281/zenodo.20090356",
+      "html_url": "https://zenodo.org/records/20090356",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "publication_date": "2026-05-07",
+      "record_id": 20090356,
+      "title": "A Dataset of Agentic AI Coding Tool Configurations",
+      "version": "1.0.0"
+    }
+  },
+  "corpus_B_madatha": {
+    "content_available": false,
+    "content_note": "analysis.db file_records store paths and SHA-256 hashes, not file contents (README 'Privacy' section); narrowgate cannot be run on this corpus",
+    "files": [
+      {
+        "download_url": "https://zenodo.org/api/records/20780913/files/report.json/content",
+        "downloaded_at_kst": "2026-12-27T18:57:30+09:00",
+        "file": "report.json",
+        "md5": "38977917abd52e6d1cc32a25e2cd941c",
+        "md5_matches_zenodo": true,
+        "sha256": "bec5f1b14322754da2c6fae49520bf4c6ef66941a748463184cb5b13a318c06b",
+        "size_bytes": 146211,
+        "zenodo_md5": "md5:38977917abd52e6d1cc32a25e2cd941c"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20780913/files/prevalence-report-summary.json/content",
+        "downloaded_at_kst": "2026-12-27T18:57:31+09:00",
+        "file": "prevalence-report-summary.json",
+        "md5": "e54e30198175f60bab99b288b4c1fb7f",
+        "md5_matches_zenodo": true,
+        "sha256": "4af4cb98fbf932201874249c635fee3d88d44e157171ee45942609d750c4680e",
+        "size_bytes": 3633,
+        "zenodo_md5": "md5:e54e30198175f60bab99b288b4c1fb7f"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20780913/files/analysis.db/content",
+        "downloaded_at_kst": "2026-12-27T18:58:10+09:00",
+        "file": "analysis.db",
+        "md5": "7a2cd98dea61998a8042a7e3fa279fdd",
+        "md5_matches_zenodo": true,
+        "sha256": "701a4306a5f16e364aba33041e8992a99d5c29bff2350c889cf41b15e14520a7",
+        "size_bytes": 90542080,
+        "zenodo_md5": "md5:7a2cd98dea61998a8042a7e3fa279fdd"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20780913/files/LICENSE/content",
+        "downloaded_at_kst": "2026-12-27T18:58:11+09:00",
+        "file": "LICENSE",
+        "md5": "a9428842db4479db7ef25ea870f57a96",
+        "md5_matches_zenodo": true,
+        "sha256": "a0c6ff8cbcffd108f0fb676891619561a0cb39f2a28de9eb0a3a570588279c84",
+        "size_bytes": 1672,
+        "zenodo_md5": "md5:a9428842db4479db7ef25ea870f57a96"
+      },
+      {
+        "download_url": "https://zenodo.org/api/records/20780913/files/CITATION.cff/content",
+        "downloaded_at_kst": "2026-12-27T18:58:11+09:00",
+        "file": "CITATION.cff",
+        "md5": "5c6c422ae33d7e45a1d884068348bd0b",
+        "md5_matches_zenodo": true,
+        "sha256": "b484359fa4023f2d88b46937cfef77c0afc3cb05309fc49918c8bc20324560bd",
+        "size_bytes": 1205,
+        "zenodo_md5": "md5:5c6c422ae33d7e45a1d884068348bd0b"
+      }
+    ],
+    "license_note": "data CC-BY-4.0, code MIT (see madatha_LICENSE.txt)",
+    "record": {
+      "access_right": "open",
+      "api_url": "https://zenodo.org/api/records/20780913",
+      "conceptdoi": "10.5281/zenodo.20780912",
+      "doi": "10.5281/zenodo.20780913",
+      "html_url": "https://zenodo.org/records/20780913",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "publication_date": "2026-06-20",
+      "record_id": 20780913,
+      "title": "GitHub Agent-Configuration Prevalence Study: Dataset and Reproduction Scripts",
+      "version": "1.0.0"
+    }
+  },
+  "note": "dataset files are NOT committed to the repository; this file records DOI, licence, hashes and timestamps",
+  "related_work_kapner": {
+    "consequence": "record-to-record comparison with the 3,171-repository corpus is impossible; the released scanner was run on the same Galster bundles instead",
+    "experiments_repo": "https://github.com/Benkapner/harness-eval-experiments",
+    "experiments_repo_status": "HTTP 404 / 'Repository not found' on 2026-12-27 ~19:05 KST (expected commit 217b8620e8a7)",
+    "paper": "arXiv:2609.07360v3 — Scanning the Harness: Configuration Exposures in AI Coding-Agent Supply Chains (Kapner, Soceanu, Petrunin, Gartner)",
+    "paper_scanner_version": "7.15.0 (scan commits eda472a / fad4a74, scans 2026-09-06)",
+    "scanner_commit": "bf2a31579d5eada93a32b13c5907b004025b8fbe",
+    "scanner_commit_date": "2026-12-18T16:04:35+02:00",
+    "scanner_repo": "https://github.com/redhat-community-ai-tools/harness-eval",
+    "scanner_version": "8.3.0"
+  },
+  "retrieved_at_kst": "2026-12-27T19:21:36+09:00"
+}

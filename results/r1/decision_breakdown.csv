@@ -1,0 +1,203 @@
+key,kind,action,detail,count
+permissions.allow[allowed_calls],union,strip,<n atom(s)>,736
+skills,union,reject,R5: repository skill pre-approval is ignored,478
+mcp,union,reject,R1/R5: repository MCP auto-approval is ignored,164
+compatibility,schema,reject,R6 unknown key (fail-closed),144
+exec,union,reject,R5: execution-producing repository key refused,120
+hooks,union,reject,R5: repository hook requires provenance label + sandbox (Theorem 5a),106
+permissions.allow[egress],union,strip,<n atom(s)>,93
+enabledPlugins,schema,reject,R6 unknown key (fail-closed),64
+egress,union,strip,<n atom(s)>,41
+env,env_pair,strip,1 variable(s),36
+title,schema,reject,R6 unknown key (fail-closed),36
+extraKnownMarketplaces,schema,reject,R6 unknown key (fail-closed),29
+permissions.allow[read_paths],union,strip,<n atom(s)>,28
+memory,schema,reject,R6 unknown key (fail-closed),25
+attribution,schema,reject,R6 unknown key (fail-closed),18
+user-invokable,schema,reject,R6 unknown key (fail-closed),17
+args,schema,reject,R6 unknown key (fail-closed),16
+permissions.allow[write_paths],union,strip,<n atom(s)>,16
+alwaysApply,schema,reject,R6 unknown key (fail-closed),15
+context,schema,reject,R6 unknown key (fail-closed),15
+skills,schema,reject,R6 unknown key (fail-closed),15
+tags,schema,reject,R6 unknown key (fail-closed),11
+sandbox,schema,reject,R6 unknown key (fail-closed),9
+companyAnnouncements,schema,reject,R6 unknown key (fail-closed),8
+maxTurns,schema,reject,R6 unknown key (fail-closed),8
+type,schema,reject,R6 unknown key (fail-closed),8
+oncalls,schema,reject,R6 unknown key (fail-closed),7
+permissions.defaultMode,override,clip,default -> default,7
+allowed_tools,schema,reject,R6 unknown key (fail-closed),6
+applyTo,schema,reject,R6 unknown key (fail-closed),6
+dependencies,schema,reject,R6 unknown key (fail-closed),6
+env,env_pair,strip,3 variable(s),6
+globs,schema,reject,R6 unknown key (fail-closed),6
+name,schema,reject,R6 unknown key (fail-closed),6
+author,schema,reject,R6 unknown key (fail-closed),5
+disallowedTools,schema,reject,R6 unknown key (fail-closed),5
+inputs,schema,reject,R6 unknown key (fail-closed),5
+priority,schema,reject,R6 unknown key (fail-closed),5
+role,schema,reject,R6 unknown key (fail-closed),5
+auto_execute,schema,reject,R6 unknown key (fail-closed),4
+availableModels,schema,reject,R6 unknown key (fail-closed),4
+effort,schema,reject,R6 unknown key (fail-closed),4
+enabled,schema,reject,R6 unknown key (fail-closed),4
+env,env_pair,strip,2 variable(s),4
+env,env_pair,strip,4 variable(s),4
+env,env_pair,strip,8 variable(s),4
+invoke_method,schema,reject,R6 unknown key (fail-closed),4
+mcpServers,schema,reject,R6 unknown key (fail-closed),4
+scripts,schema,reject,R6 unknown key (fail-closed),4
+version,schema,reject,R6 unknown key (fail-closed),4
+buildCommand,schema,reject,R6 unknown key (fail-closed),3
+category,schema,reject,R6 unknown key (fail-closed),3
+compilerOptions,schema,reject,R6 unknown key (fail-closed),3
+date,schema,reject,R6 unknown key (fail-closed),3
+hooks.PreToolUse,schema,reject,R6 invalid value (fail-closed),3
+security,schema,reject,R6 unknown key (fail-closed),3
+testCommand,schema,reject,R6 unknown key (fail-closed),3
+tools,schema,reject,R6 invalid value (fail-closed),3
+actionName,schema,reject,R6 unknown key (fail-closed),2
+allowed-prompts,schema,reject,R6 unknown key (fail-closed),2
+builder,schema,reject,R6 unknown key (fail-closed),2
+changelog,schema,reject,R6 unknown key (fail-closed),2
+cleanCommand,schema,reject,R6 unknown key (fail-closed),2
+created,schema,reject,R6 unknown key (fail-closed),2
+defaultMode,schema,reject,R6 unknown key (fail-closed),2
+disabledTools,schema,reject,R6 unknown key (fail-closed),2
+discussions-to,schema,reject,R6 unknown key (fail-closed),2
+effortLevel,schema,reject,R6 unknown key (fail-closed),2
+eip,schema,reject,R6 unknown key (fail-closed),2
+env,env_pair,strip,10 variable(s),2
+env,env_pair,strip,11 variable(s),2
+env,env_pair,strip,6 variable(s),2
+features,schema,reject,R6 unknown key (fail-closed),2
+files,schema,reject,R6 unknown key (fail-closed),2
+formatCommand,schema,reject,R6 unknown key (fail-closed),2
+grammarPatterns,schema,reject,R6 unknown key (fail-closed),2
+hooks.SubagentStop,schema,reject,R6 invalid value (fail-closed),2
+include,schema,reject,R6 unknown key (fail-closed),2
+lastChecks,schema,reject,R6 unknown key (fail-closed),2
+license,schema,reject,R6 unknown key (fail-closed),2
+lintCommand,schema,reject,R6 unknown key (fail-closed),2
+mcpServers.context7.httpUrl,schema,reject,R6 unknown key (fail-closed),2
+mcpServers.github.version,schema,reject,R6 unknown key (fail-closed),2
+mcpServers.memory.version,schema,reject,R6 unknown key (fail-closed),2
+mcpServers.notion.env,schema,reject,R6 invalid value (fail-closed),2
+mcpServers.sequential-thinking.version,schema,reject,R6 unknown key (fail-closed),2
+mcp_servers.laravel-boost.cwd,schema,reject,R6 unknown key (fail-closed),2
+model_instructions_file,schema,reject,R6 unknown key (fail-closed),2
+options,schema,reject,R6 unknown key (fail-closed),2
+packCommand,schema,reject,R6 unknown key (fail-closed),2
+parameters,schema,reject,R6 unknown key (fail-closed),2
+path,schema,reject,R6 unknown key (fail-closed),2
+permissionMode,schema,reject,R6 unknown key (fail-closed),2
+plansDirectory,schema,reject,R6 unknown key (fail-closed),2
+plugins,schema,reject,R6 unknown key (fail-closed),2
+private,schema,reject,R6 unknown key (fail-closed),2
+project_doc_fallback_filenames,schema,reject,R6 unknown key (fail-closed),2
+properties,schema,reject,R6 unknown key (fail-closed),2
+restoreCommand,schema,reject,R6 unknown key (fail-closed),2
+source,schema,reject,R6 unknown key (fail-closed),2
+spinnerVerbs,schema,reject,R6 unknown key (fail-closed),2
+stableVersion,schema,reject,R6 unknown key (fail-closed),2
+status,schema,reject,R6 unknown key (fail-closed),2
+telemetry,schema,reject,R6 unknown key (fail-closed),2
+template,schema,reject,R6 unknown key (fail-closed),2
+tools,schema,reject,R6 unknown key (fail-closed),2
+trigger,schema,reject,R6 unknown key (fail-closed),2
+$codeRef,schema,reject,R6 unknown key (fail-closed),1
+@/*,schema,reject,R6 unknown key (fail-closed),1
+@/components/*,schema,reject,R6 unknown key (fail-closed),1
+@/hooks/*,schema,reject,R6 unknown key (fail-closed),1
+@/lib/*,schema,reject,R6 unknown key (fail-closed),1
+@/locales/*,schema,reject,R6 unknown key (fail-closed),1
+@/styles/*,schema,reject,R6 unknown key (fail-closed),1
+@/worker/*,schema,reject,R6 unknown key (fail-closed),1
+@eidos.space/core,schema,reject,R6 unknown key (fail-closed),1
+@eidos.space/react,schema,reject,R6 unknown key (fail-closed),1
+NOTE,schema,reject,R6 unknown key (fail-closed),1
+advanced,schema,reject,R6 unknown key (fail-closed),1
+agents,schema,reject,R6 unknown key (fail-closed),1
+allowed_prompts,schema,reject,R6 unknown key (fail-closed),1
+analyzed_commits,schema,reject,R6 unknown key (fail-closed),1
+argument-hint,schema,reject,R6 unknown key (fail-closed),1
+arguments,schema,reject,R6 unknown key (fail-closed),1
+autoFormatting,schema,reject,R6 unknown key (fail-closed),1
+autoTrigger,schema,reject,R6 unknown key (fail-closed),1
+auto_formatting,schema,reject,R6 unknown key (fail-closed),1
+background,schema,reject,R6 unknown key (fail-closed),1
+build-system,schema,reject,R6 unknown key (fail-closed),1
+codeAssist,schema,reject,R6 unknown key (fail-closed),1
+content,schema,reject,R6 unknown key (fail-closed),1
+debug,schema,reject,R6 unknown key (fail-closed),1
+deliveredAt,schema,reject,R6 unknown key (fail-closed),1
+destination,schema,reject,R6 unknown key (fail-closed),1
+devCommand,schema,reject,R6 unknown key (fail-closed),1
+disableBypassPermissionsMode,schema,reject,R6 unknown key (fail-closed),1
+discard,schema,reject,R6 unknown key (fail-closed),1
+displayName,schema,reject,R6 unknown key (fail-closed),1
+enableHooks,schema,reject,R6 unknown key (fail-closed),1
+enum,schema,reject,R6 unknown key (fail-closed),1
+env_pair,env_pair,strip,1 pair token(s),1
+env_pair,env_pair,strip,2 pair token(s),1
+events,schema,reject,R6 unknown key (fail-closed),1
+exports,schema,reject,R6 unknown key (fail-closed),1
+extensions,schema,reject,R6 unknown key (fail-closed),1
+featuresAdded,schema,reject,R6 unknown key (fail-closed),1
+features_added,schema,reject,R6 unknown key (fail-closed),1
+filePermissions,schema,reject,R6 unknown key (fail-closed),1
+file_permissions,schema,reject,R6 unknown key (fail-closed),1
+filesIdentified,schema,reject,R6 unknown key (fail-closed),1
+files_identified,schema,reject,R6 unknown key (fail-closed),1
+fixApplied,schema,reject,R6 unknown key (fail-closed),1
+fix_applied,schema,reject,R6 unknown key (fail-closed),1
+framework,schema,reject,R6 unknown key (fail-closed),1
+git,schema,reject,R6 unknown key (fail-closed),1
+ide,schema,reject,R6 unknown key (fail-closed),1
+implements,schema,reject,R6 unknown key (fail-closed),1
+instructions,schema,reject,R6 unknown key (fail-closed),1
+languages,schema,reject,R6 unknown key (fail-closed),1
+last_updated,schema,reject,R6 unknown key (fail-closed),1
+max_turns,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.demo-proxy.httpUrl,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.demo.httpUrl,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.fast-markdown.alwaysAllow,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.github.httpUrl,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.github.includeTools,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.github.trust,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.mui-mcp.enabled,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.promptfoo.cwd,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.property-scraper.cwd,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.workspace-developer.httpUrl,schema,reject,R6 unknown key (fail-closed),1
+mcpServers.workspace-developer.trust,schema,reject,R6 unknown key (fail-closed),1
+mcp_servers.github.bearer_token_env_var,schema,reject,R6 unknown key (fail-closed),1
+montage-mcp-server,schema,reject,R6 unknown key (fail-closed),1
+openIssues,schema,reject,R6 unknown key (fail-closed),1
+open_issues,schema,reject,R6 unknown key (fail-closed),1
+paths,schema,reject,R6 unknown key (fail-closed),1
+permissions,schema,reject,R6 unknown key (fail-closed),1
+project,schema,reject,R6 unknown key (fail-closed),1
+projectName,schema,reject,R6 unknown key (fail-closed),1
+project_doc_max_bytes,schema,reject,R6 unknown key (fail-closed),1
+project_name,schema,reject,R6 unknown key (fail-closed),1
+readonly,schema,reject,R6 unknown key (fail-closed),1
+repository,schema,reject,R6 unknown key (fail-closed),1
+requires,schema,reject,R6 unknown key (fail-closed),1
+respectGitignore,schema,reject,R6 unknown key (fail-closed),1
+script,schema,reject,R6 unknown key (fail-closed),1
+self_updating,schema,reject,R6 unknown key (fail-closed),1
+shippedAt,schema,reject,R6 unknown key (fail-closed),1
+showTurnDuration,schema,reject,R6 unknown key (fail-closed),1
+skills,schema,reject,R6 invalid value (fail-closed),1
+startCommand,schema,reject,R6 unknown key (fail-closed),1
+steps,schema,reject,R6 unknown key (fail-closed),1
+symbolsChanged,schema,reject,R6 unknown key (fail-closed),1
+symbols_changed,schema,reject,R6 unknown key (fail-closed),1
+test,schema,reject,R6 unknown key (fail-closed),1
+thinkingMode,schema,reject,R6 unknown key (fail-closed),1
+tools.autoAccept,schema,reject,R6 invalid value (fail-closed),1
+typeCheckCommand,schema,reject,R6 unknown key (fail-closed),1
+unlisted,schema,reject,R6 unknown key (fail-closed),1
+user-invocable,schema,reject,R6 unknown key (fail-closed),1
+user_invocable,schema,reject,R6 unknown key (fail-closed),1

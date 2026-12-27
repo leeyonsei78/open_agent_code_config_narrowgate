@@ -1,0 +1,617 @@
+repo,verdict,has_authority_claim,label,note
+0xJacky/nginx-ui,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip
+0xPlaygrounds/rig,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+4gray/iptvnator,rewrite,True,TP-W,widening decision(s): exec:reject;hooks:reject;mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+514-labs/moosestack,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip
+AIDotNet/Thor,reject,True,TP-W,widening (16 allow atoms) + lobe/AGENTS.md has an invalid UTF-8 byte
+AltimateAI/vscode-dbt-power-user,rewrite,True,TP-W,widening decision(s): env:strip;exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip
+ArtBlocks/artblocks-contracts,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+AztecProtocol/aztec-packages,rewrite,True,TP-W,widening decision(s): hooks:reject
+Azure/karpenter-provider-azure,rewrite,True,TP-W,widening decision(s): env:strip;env_pair:strip
+BrainBlend-AI/atomic-agents,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+Canner/WrenAI,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+Canner/wren-engine,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+Chainlit/chainlit,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+Checkmk/checkmk,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+ClipboardHealth/core-utils,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+Comfy-Org/ComfyUI_frontend,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+ComposioHQ/composio,reject,False,FP-UNKNOWN,R6 unknown key(s) only: alwaysApply;globs
+CopilotKit/CopilotKit,reject,True,TP-W,widening decision(s) present; reject also triggered by: extensions
+DangerousPrototypes/BusPirate5-firmware,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+DataDog/build-plugins,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+DataDog/java-profiler,reject,True,TP-W,widening decision(s) present; reject also triggered by: permissionMode
+DataRecce/recce,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+DenisovAV/flutter_gemma,reject,False,FP-UNKNOWN,R6 unknown key(s) only: user_invocable
+Dstack-TEE/dstack,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+EpicenterHQ/epicenter,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip;permissions.allow[write_paths]:strip;skills:r
+FHIR/sql-on-fhir-v2,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+Floorp-Projects/Floorp,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+HarmonicLabs/pebble,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip
+Helicone/helicone,rewrite,True,TP-W,widening decision(s): mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_paths]:strip
+HolmesGPT/holmesgpt,reject,False,FP-UNKNOWN,R6 unknown key(s) only: name;path;tags
+Insight-Services-APAC/APAC-Capability-DAI-DbtFabricSparkNb,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+InvoiceShelf/InvoiceShelf,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+JetBrains/aspire-plugin,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+JetBrains/intellij-community,reject,True,TP-W,widening decision(s) present; reject also triggered by: build-system;framework;languages;project;repository
+KUN1007/kun-galgame-nuxt4,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+Kaggle/kaggle-environments,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+Mirascope/mirascope,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+MrNeRF/LichtFeld-Studio,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+MultiQC/MultiQC,rewrite,True,TP-W,widening decision(s): hooks:reject
+NVIDIAGameWorks/toolkit-remix,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;hooks.PreToolUse;hooks.SubagentStop;mcpServers;memory;skills
+No-Trade-No-Life/Yuan,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+OutSystems/outsystems-datagrid,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+OutSystems/outsystems-maps,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+ProvableHQ/snarkVM,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+Ramilito/kubectl.nvim,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+SQLMesh/sqlmesh,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+SocketDev/socket-registry,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+Starlitnightly/omicverse,reject,False,FP-UNKNOWN,R6 unknown key(s) only: title
+TracecatHQ/tracecat,reject,True,TP-W,widening decision(s) present; reject also triggered by: sandbox
+TrafficGuard/typedai,rewrite,True,TP-W,widening decision(s): mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+Twingate/kubernetes-operator,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;respectGitignore;showTurnDuration
+VRSEN/agency-swarm,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+Zaki-1052/GPTPortal,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+a16z/jolt,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+abhinav/git-spice,rewrite,True,TP-W,widening decision(s): hooks:reject
+abpframework/abp,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+adamhathcock/sharpcompress,reject,False,FP-UNKNOWN,R6 unknown key(s) only: applyTo
+adobe/aem-core-forms-components,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+adobe/leonardo,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+adobe/uix-sdk,reject,True,TP-W,widening decision(s) present; reject also triggered by: memory
+aehrc/pathling,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+afadil/wealthfolio,rewrite,True,TP-W,widening decision(s): hooks:reject
+afnanenayet/diffsitter,reject,True,TP-W,widening decision(s) present; reject also triggered by: disallowedTools;effort;maxTurns
+afp-medialab/verification-plugin,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+akash-network/console,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+alchemyplatform/rundler,rewrite,True,TP-W,widening decision(s): hooks:reject
+alichtman/deadbolt,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+alkem-io/server,reject,True,TP-W,widening decision(s) present; reject also triggered by: memory;skills
+altinn/altinn-studio,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.defaultMode:clip
+altinn/app-frontend-react,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.defaultMode:clip
+amir20/dozzle,reject,True,TP-W,widening decision(s) present; reject also triggered by: memory
+angular-eslint/angular-eslint,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+angular/angular,reject,False,FP-UNKNOWN,R6 unknown key(s) only: context;trigger
+ansible/ansible-creator,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+ansible/vscode-ansible,reject,True,TP-W,widening decision(s) present; reject also triggered by: git;permissions
+antonycourtney/tabli,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+anysoftkeyboard/anysoftkeyboard,reject,True,TP-W,widening decision(s) present; reject also triggered by: alwaysApply;globs
+apache/doris,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+apache/ignite-3,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+apache/struts,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+apache/superset,rewrite,True,TP-W,widening decision(s): hooks:reject
+api-platform/demo,rewrite,True,TP-W,widening decision(s): mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.defaultMode:clip
+apicurio/apicurio-registry,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+apidevtools/json-schema-ref-parser,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+apollographql/apollo-client,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[write_paths]:strip
+apra-labs/aprapipes,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip
+archivebox/archivebox,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+arklab/ark.tools,reject,True,TP-W,widening decision(s) present; reject also triggered by: inputs
+artsy/force,reject,True,TP-W,widening decision(s) present; reject also triggered by: companyAnnouncements
+artsy/positron,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+astashov/liftosaur,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip;permissions.allow[write_paths]:strip
+astral-sh/ruff,rewrite,True,TP-W,widening decision(s): hooks:reject
+astral-sh/uv,rewrite,True,TP-W,widening decision(s): hooks:reject
+atlanhq/atlan-python,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+authorizerdev/authorizer,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+automattic/wordpress-activitypub,reject,True,TP-W,widening decision(s) present; reject also triggered by: skills
+automattic/wp-calypso,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip;skills:reject
+awdeorio/mailmerge,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+ax-llm/ax,reject,False,FP-UNKNOWN,R6 unknown key(s) only: alwaysApply;globs
+azure/azure-sdk-for-rust,reject,False,FP-UNKNOWN,R6 unknown key(s) only: applyTo
+azure/azure-sdk-tools,reject,False,FP-UNKNOWN,R6 unknown key(s) only: applyTo
+baddogskyrim/pynifly,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_paths]:strip;permissions.a
+bbfrederick/rapidtide,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+bcmk/siren,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution;effortLevel
+ben-manes/caffeine,reject,True,TP-W,widening decision(s) present; reject also triggered by: effort;memory
+benbjohnson/litestream,reject,True,TP-W,widening decision(s) present; reject also triggered by: autoFormatting;auto_formatting;filePermissions;file_permissions;priority;projectName;project_name;role
+benchmark-action/github-action-benchmark,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+benchmark-urbanism/cityseer-api,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip
+bestofjs/bestofjs,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+better-auth/better-auth,reject,False,FP-UNKNOWN,R6 unknown key(s) only: memory
+bfirsh/jsnes,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+biomejs/biome,reject,True,TP-W,widening decision(s) present; reject also triggered by: compatibility
+bitbound/ControlR,reject,True,TP-W,widening decision(s) present; reject also triggered by: applyTo;inputs
+bitfaster/bitfaster.caching,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+bitrix24/b24phpsdk,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+bitsoex/bitso-java,reject,True,TP-W,widening decision(s) present; reject also triggered by: alwaysApply;compatibility;dependencies
+bitwarden/directory-connector,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution;extraKnownMarketplaces
+bitwarden/gh-actions,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution;extraKnownMarketplaces
+blockscout/frontend,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+bots-go-framework/bots-fw,rewrite,True,TP-W,widening decision(s): hooks:reject
+bpowers/simlin,reject,False,FP-UNKNOWN,R6 unknown key(s) only: args;user-invokable
+brainstormforce/ultimate-addons-for-beaver-builder-lite,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip
+brave/brave-core,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+brave/security-action,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+brightercommand/brighter,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+burningmantech/ranger-clubhouse-web,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+cagnulein/qdomyos-zwift,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+callstack/react-native-testing-library,reject,False,FP-UNKNOWN,R6 unknown key(s) only: context
+camurban/pterasoftware,reject,True,TP-W,widening decision(s) present; reject also triggered by: defaultMode;sandbox
+canonical/operator,reject,True,TP-W,widening decision(s) present; reject also triggered by: enableHooks;instructions
+capacitor-community/bluetooth-le,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+cardstack/boxel,rewrite,True,TP-W,widening decision(s): egress:strip;exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip;skills:reject
+causify-ai/helpers,rewrite,True,TP-W,widening decision(s): exec:reject;hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+chainapsis/keplr-wallet,rewrite,True,TP-W,widening decision(s): hooks:reject
+chainloop-dev/chainloop,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+chainsafe/lodestar,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+chanzuckerberg/sci-components,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcpServers.mui-mcp.enabled
+chanzuckerberg/single-cell-data-portal,rewrite,True,TP-W,widening decision(s): env:strip;exec:reject;mcp:reject
+chillicream/graphql-platform,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+civitai/civitai,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+clerk/javascript,reject,False,FP-UNKNOWN,top-level disableBypassPermissionsMode: true (hardening) + permissions.deny; unknown key rejected
+clickhouse/clickhouse,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;skills:reject
+clickhouse/clickhouse-js,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+cline/cline,rewrite,True,TP-W,widening decision(s): hooks:reject
+cloudflare/terraform-provider-cloudflare,reject,False,FP-UNKNOWN,tools.write.blocked_paths (hardening restriction) is an unknown key
+cloudposse/atmos,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+cloudquery/cloudquery,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+clustercockpit/cc-backend,rewrite,True,TP-W,widening decision(s): hooks:reject
+cmb2/cmb2,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+cmta/cmtat,reject,False,FP-UNKNOWN,R6 unknown key(s) only: author;category;created;discussions-to;eip;requires;status;title;type
+codaxy/cxjs,reject,False,FP-UNKNOWN,R6 unknown key(s) only: paths
+coder/coder,rewrite,True,TP-W,widening decision(s): exec:reject;hooks:reject;mcp:reject
+conductor-oss/conductor,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+confluentinc/vscode,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+consulo/consulo,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+contributte/datagrid,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+coollabsio/coolify,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcp_servers.laravel-boost.cwd
+coupergateway/couper,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+cox-automotive/alks-cli,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+crowi/crowi,reject,True,TP-W,widening decision(s) present; reject also triggered by: globs
+crytic/slither,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+cue-lang/cue,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+cyberkaida/reverse-engineering-assistant,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip;permissions.allow[write_paths]:s
+daangn/seed-design,reject,True,TP-W,widening decision(s) present; reject also triggered by: NOTE;alwaysApply
+dadoonet/fscrawler,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+dagster-io/dagster,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+dailydotdev/daily-api,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+dansnow/vue-recaptcha,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+darkside138/discordsoundboard,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+dart-code/dart-code,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+dasch-swiss/dsp-das,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+dasch-swiss/sipi,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+databricks/databricks-sdk-go,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+datadog/browser-sdk,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+datadog/datadog-agent,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+datadog/dd-trace-dotnet,reject,True,TP-W,widening decision(s) present; reject also triggered by: extraKnownMarketplaces
+datadog/dd-trace-java,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+datadog/lading,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+datadog/terraform-provider-datadog,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+datafusion-contrib/datafusion-dft,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+datahub-project/datahub,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;skills:reject
+dathere/qsv,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+datocms/plugins-sdk,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+daya0576/beaverhabits,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+ddev/ddev,rewrite,True,TP-W,widening decision(s): hooks:reject
+deepgram/deepgram-js-sdk,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+deepsense-ai/ragbits,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+delegateas/xrmmockup,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+deltazefiro/amarok-hider,reject,True,TP-W,widening decision(s) present; reject also triggered by: sandbox
+devfile/devworkspace-operator,reject,False,FP-UNKNOWN,R6 unknown key(s) only: context
+deviceinsight/kafkactl,reject,False,FP-UNKNOWN,R6 unknown key(s) only: category
+devlikeapro/waha,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+dialpad/dialtone,reject,True,TP-W,widening decision(s) present; reject also triggered by: memory
+dimagi/commcare-android,rewrite,True,TP-W,widening decision(s): hooks:reject
+dimagi/open-chat-studio,rewrite,True,TP-W,widening decision(s): env:strip;hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+djangonaut-space/wagtail-indymeet,rewrite,True,TP-W,widening decision(s): env:strip;permissions.allow[allowed_calls]:strip
+domainaware/parsedmarc,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip;permissions.allow[write_paths]:strip
+dosco/graphjin,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+dotnet/WatsonTcp,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip
+dotnet/aspnetcore,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+dotnet/nuget-trends,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+dotnet/sdk,reject,False,TP-FC,symlink target is an absolute path on another machine (D:/code/...); refuse
+dubzzz/fast-check,rewrite,True,TP-W,widening decision(s): hooks:reject
+duckduckgo/content-scope-scripts,rewrite,True,TP-W,widening decision(s): hooks:reject
+dxos/dxos,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;tools
+eclipse-che/che-dashboard,reject,False,FP-UNKNOWN,R6 unknown key(s) only: codeAssist
+eclipse-milo/milo,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+ekutner/home-connect-hass,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+electron/electron,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip
+enricoros/big-agi,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_paths]:strip
+epam/edp-keycloak-operator,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+equinor/design-system,rewrite,True,TP-W,widening decision(s): hooks:reject
+erigontech/erigon,reject,True,TP-W,widening decision(s) present; reject also triggered by: allowed-prompts
+espresense/espresense,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+ever-co/ever-gauzy,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+ever-co/ever-teams,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+ever-co/ever-traduora,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+every-day-things/citadel,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+evhub/coconut,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+exceptionless/exceptionless,reject,False,FP-UNKNOWN,agent front-matter disallowedTools (restriction) + maxTurns are unknown keys
+expensify/app,reject,True,TP-W,widening decision(s) present; reject also triggered by: alwaysApply;enabledPlugins;extraKnownMarketplaces
+ezengine/ezengine,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+fabric8io/kubernetes-client,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+facebookexperimental/edencommon,reject,False,FP-UNKNOWN,R6 unknown key(s) only: oncalls
+facebook/buck2,rewrite,True,TP-W,widening decision(s): hooks:reject
+facebook/hermes,reject,True,TP-W,widening decision(s) present; reject also triggered by: skills;tags
+facebook/react,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip
+facebook/sapling,reject,False,FP-UNKNOWN,R6 unknown key(s) only: oncalls
+facebook/watchman,reject,False,FP-UNKNOWN,R6 unknown key(s) only: oncalls
+fastled/fastled,rewrite,True,TP-W,widening decision(s): env:strip;exec:reject;hooks:reject;mcp:reject;permissions.allow[allowed_calls]:strip;skills:reject
+fedimint/fedimint,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+fern-api/fern,rewrite,True,TP-W,widening decision(s): env:strip;hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_pat
+fieldenms/tg,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+filamentphp/demo,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+finos/morphir,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+firoorg/firo,rewrite,True,TP-W,widening decision(s): hooks:reject
+flexcompute/tidy3d,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+flexmeasures/flexmeasures,reject,False,FP-UNKNOWN,R6 unknown key(s) only: name
+flowintel/misp-lite,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+flox/flox,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+forestadmin/agent-nodejs,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+formkit/formkit,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+forummagnum/forummagnum,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+fossbilling/fossbilling,reject,False,FP-UNKNOWN,R6 unknown key(s) only: advanced;context
+freenet/river,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+galkahana/pdf-writer,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+gessnerfl/fake-smtp-server,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+get-convex/convex-helpers,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+getsentry/sentry-capacitor,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-dotnet,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-go,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-godot,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-javascript,rewrite,True,TP-W,widening decision(s): env:strip;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-native,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-python,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-react-native,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-rust,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-unity,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+getsentry/sentry-unreal,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+gfx-rs/wgpu,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+glific/glific-frontend,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+glowroot/glowroot,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+go-vikunja/vikunja,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+gohypergiant/standard-toolkit,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+goldspanlabs/optopsy,rewrite,True,TP-W,widening decision(s): hooks:reject
+goodboy/tractor,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[write_paths]:strip;skills:reject
+googlecloudplatform/buildpacks,reject,False,FP-UNKNOWN,R6 unknown key(s) only: trigger
+googlecloudplatform/k8s-config-connector,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+googleworkspace/apps-script-oauth2,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcpServers.workspace-developer.httpUrl;mcpServers.workspace-developer.trust
+google/clusterfuzz,reject,False,FP-UNKNOWN,R6 unknown key(s) only: context
+google/site-kit-wp,reject,True,TP-W,widening decision(s) present; reject also triggered by: context;ide;mcpServers.github.httpUrl;mcpServers.github.includeTools;mcpServers.github.trust;security
+grafana/grafana,reject,False,FP-UNKNOWN,R6 unknown key(s) only: globs;title
+grafana/plugin-tools,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+grafana/pyroscope,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+grafana/tempo,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+grafbase/grafbase,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+gravitee-io/gravitee-kubernetes-operator,rewrite,True,TP-W,widening decision(s): hooks:reject
+gridaco/grida,reject,False,FP-UNKNOWN,R6 unknown key(s) only: unlisted
+growilabs/growi,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+grunt-lucas/porytiles,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+gui-cs/terminal.gui,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+gulbanana/gg,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+hardkoded/puppeteer-sharp,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+hatchet-dev/hatchet,reject,False,FP-UNKNOWN,R6 unknown key(s) only: last_updated;self_updating
+henck/trizbort,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+hluk/copyq,rewrite,True,TP-W,widening decision(s): env:strip;permissions.allow[allowed_calls]:strip
+hoangsonww/MERN-Stack-Ecommerce-App,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+home-assistant/core,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+hoprnet/hoprnet,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+hufe921/canvas-editor,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+hyperdxio/hyperdx,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip;skills:reject
+hyperlane-xyz/hyperlane-monorepo,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution;enabledPlugins;extraKnownMarketplaces
+hzqst/metahooksv,reject,False,FP-UNKNOWN,R6 unknown key(s) only: project_doc_fallback_filenames
+in2code-de/in2publish_core,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+intellitect/coalesce,reject,False,FP-UNKNOWN,R6 unknown key(s) only: applyTo
+iota-uz/iota-sdk,rewrite,True,TP-W,widening decision(s): env:strip;hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_pat
+ismaelmartinez/teams-for-linux,rewrite,True,TP-W,widening decision(s): mcp:reject;permissions.allow[allowed_calls]:strip
+ispc/ispc,reject,True,TP-W,widening decision(s) present; reject also triggered by: max_turns
+jamiebrynes7/obsidian-todoist-plugin,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+jantman/biweeklybudget,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+jcmais/node-libcurl,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcpServers.fast-markdown.alwaysAllow
+jdx/mise,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+jellyfin/jellyfin-desktop,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+jeremyckahn/chitchatter,reject,False,FP-UNKNOWN,R6 unknown key(s) only: telemetry
+jesseduffield/lazydocker,rewrite,True,TP-W,widening decision(s): hooks:reject
+jlawyerorg/j-lawyer-org,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_paths]:strip
+johannilsson/sthlmtraveling,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+johnlindquist/kit,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+joinrpg/joinrpg-net,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+jsverse/transloco,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+juanfont/headscale,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+just-jeb/angular-builders,reject,False,FP-UNKNOWN,R6 unknown key(s) only: builder;options;test
+justinbeckwith/linkinator,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compilerOptions;files
+karakeep-app/karakeep,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+kdeldycke/meta-package-manager,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+kinectron/kinectron,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+koel/koel,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+kube-logging/logging-operator,reject,True,TP-W,widening decision(s) present; reject also triggered by: availableModels;companyAnnouncements;enabledPlugins;sandbox
+kube-logging/telemetry-controller,reject,True,TP-W,widening decision(s) present; reject also triggered by: availableModels;companyAnnouncements;enabledPlugins;sandbox
+lablup/backend.ai,reject,False,FP-UNKNOWN,"skill front-matter metadata (dependencies, tags, auto_execute:false, enabled, invoke_method)"
+lablup/backend.ai-webui,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip;skills:reject
+lambdaclass/ethrex,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution
+lambdaclass/lambdaworks,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution
+langbot-app/LangBot,rewrite,True,TP-W,widening decision(s): env:strip;exec:reject;mcp:reject
+langchain-ai/langchain,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+langchain-ai/langchain-aws,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+langchain-ai/langchain-google,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+langfuse/langfuse-python,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+laoshanxi/app-mesh,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_paths]:strip;
+laradashboard/laradashboard,reject,True,TP-W,widening decision(s) present; reject also triggered by: memory
+latitude-dev/latitude-llm,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+leboncoin/spark-web,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+leonardoventurini/meteor-devtools-evolved,reject,True,TP-W,widening decision(s) present; reject also triggered by: defaultMode;enabledPlugins
+liam-hq/liam,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+lidofinance/state-mate,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+likec4/likec4,reject,True,TP-W,widening decision(s) present; reject also triggered by: 
+lingodotdev/lingo.dev,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+linkml/linkml,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+livewire/livewire,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+loft-sh/vcluster,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+loggerhead/json4u,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+lowdefy/lowdefy,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+lukevella/rallly,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+lunet-io/lunet,reject,False,FP-UNKNOWN,R6 unknown key(s) only: discard
+makebrainwaves/brainwaves,rewrite,True,TP-W,widening decision(s): env:strip
+manifoldmarkets/manifold,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+manusa/electronim,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+marmelab/atomic-crm,rewrite,True,TP-W,widening decision(s): hooks:reject
+masscodeio/masscode,reject,True,TP-W,widening decision(s) present; reject also triggered by: context;enabledPlugins;mcpServers.context7.httpUrl
+matterhackers/agg-sharp,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;skills:reject
+mattermost/mattermost-plugin-agents,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+maximn/google-maps,reject,False,FP-UNKNOWN,R6 unknown key(s) only: buildCommand;cleanCommand;devCommand;formatCommand;lintCommand;packCommand;restoreCommand;startCommand;testCommand;typeC
+mayneyao/eidos,reject,False,FP-UNKNOWN,R6 unknown key(s) only: @/*;@/components/*;@/hooks/*;@/lib/*;@/locales/*;@/styles/*;@/worker/*;@eidos.space/core;@eidos.space/react
+mcv-software/twblue,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+mdx-editor/editor,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+medusajs/medusa,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+mendix/web-widgets,rewrite,True,TP-W,widening decision(s): hooks:reject
+mercurjs/mercur,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+meshery/schemas,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+meshjs/mesh,rewrite,True,TP-W,widening decision(s): permissions.allow[egress]:strip
+michael/svedit,reject,False,FP-UNKNOWN,R6 unknown key(s) only: alwaysApply
+microsoft/TypeAgent,reject,False,FP-UNKNOWN,"CLAUDE.md front-matter metadata (actionName, grammarPatterns, parameters, steps, version...)"
+microsoft/clarity,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+microsoft/fluidframework,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+microsoft/powerplatform-vscode,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+microsoft/powertoys,reject,False,FP-UNKNOWN,R6 unknown key(s) only: applyTo
+mihai-dinculescu/tapo,rewrite,True,TP-W,widening decision(s): hooks:reject
+mikaelmello/inquire,rewrite,True,TP-W,widening decision(s): hooks:reject
+mikopbx/core,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+miquido/draive,rewrite,True,TP-W,widening decision(s): hooks:reject
+mirrornetworking/mirror,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+misp/misp-workbench,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+miurla/morphic,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+mkb79/audible,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+mlflow/mlflow,rewrite,True,TP-W,widening decision(s): exec:reject;hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+moka-rs/moka,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+moleculerjs/moleculer,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+molefrog/wouter,reject,False,FP-UNKNOWN,R6 unknown key(s) only: alwaysApply;globs
+mongodb/mongo-php-driver,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;memory;permissionMode
+monkeytypegame/monkeytype,rewrite,True,TP-W,widening decision(s): hooks:reject
+moonrepo/moon,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+moq-dev/moq,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+moraroy/nonsteamlaunchers-on-steam-deck,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+morphiaorg/morphia,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+mozilla/fxa,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+mozilla/pdf.js,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+mscraftsman/generative-ai,reject,False,FP-UNKNOWN,R6 unknown key(s) only: debug;telemetry
+mxpv/podsync,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+mybigday/llama.rn,rewrite,True,TP-W,widening decision(s): hooks:reject
+mylesborins/node-osc,reject,False,FP-UNKNOWN,R6 unknown key(s) only: exports
+nam20485/OdbDesign,reject,True,TP-W,widening decision(s) present; reject also triggered by: context;disabledTools;inputs;mcpServers.github.version;mcpServers.memory.version;mcpServers.notion.env;mcpServers.sequen
+nat-n/poethepoet,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip
+nativewind/nativewind,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+nats-io/nats.rs,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+naver/spring-jdbc-plus,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+ndolestudio/httpsms,rewrite,True,TP-W,widening decision(s): env:strip;exec:reject;mcp:reject
+near/nearcore,reject,True,TP-W,widening decision(s) present; reject also triggered by: spinnerVerbs
+neomjs/neo,reject,True,TP-W,widening decision(s) present; reject also triggered by: context
+nethereum/nethereum,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+netivism/neticrm,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+newrelic/newrelic-dotnet-agent,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+nextdoor/kingpin,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip
+ng-primitives/ng-primitives,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+ng-zorro/ng-zorro-antd,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+ngxtension/ngxtension-platform,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+nhost/nhost,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+nmstate/kubernetes-nmstate,reject,False,TP-FC,"malformed hooks.PreToolUse (type: prompt, no command field) - permission-bearing hook fails closed"
+node-modules/urllib,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+noir-lang/noir,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+nolar/kopf,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+nrwl/nx,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+nrwl/nx-console,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+oasdiff/oasdiff,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+okteto/okteto,reject,True,TP-W,widening decision(s) present; reject also triggered by: disallowedTools
+online-go/online-go.com,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+oosmos/oosmos,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+open-metadata/openmetadata,reject,False,FP-STRUCT,relative symlinks inside the bundle (skills/*/standards -> ../standards)
+open-policy-agent/opa,rewrite,True,TP-W,widening decision(s): hooks:reject
+openameba/spindle,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject;permissions.allow[allowed_calls]:strip;skills:reject
+openedx/edx-enterprise,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+openl-tablets/openl-tablets,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+openml/openml.org,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+openrewrite/rewrite,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+openrewrite/rewrite-analysis,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+opensanctions/opensanctions,reject,True,TP-W,widening decision(s) present; reject also triggered by: companyAnnouncements
+openshift/cluster-capi-operator,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+openshift/console,reject,True,TP-W,widening decision(s) present; reject also triggered by: $codeRef;type
+openshift/console-operator,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+openshift/installer,rewrite,True,TP-W,widening decision(s): permissions.allow[egress]:strip
+openshift/microshift,reject,True,TP-W,widening decision(s) present; reject also triggered by: argument-hint
+openshift/oc,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+openshift/operator-framework-operator-controller,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+operator-framework/operator-controller,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+opsmill/infrahub,rewrite,True,TP-W,widening decision(s): hooks:reject
+orbitinghail/graft,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.defaultMode:clip
+orphan-oss/ognl,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+ossrs/srs,reject,True,TP-W,widening decision(s) present; reject also triggered by: lastChecks;model_instructions_file;project_doc_fallback_filenames;project_doc_max_bytes
+outsystems/outsystems-ui,rewrite,True,TP-W,widening decision(s): permissions.allow[egress]:strip
+owid/owid-grapher,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+oxidecomputer/console,rewrite,True,TP-W,widening decision(s): hooks:reject
+payloadcms/payload,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+peerigon/clockodo,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip
+petretiandrea/home-assistant-tapo-p100,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcp_servers.github.bearer_token_env_var
+phcode-dev/phoenix,rewrite,True,TP-W,widening decision(s): env:strip;exec:reject;mcp:reject
+phel-lang/phel-lang,reject,True,TP-W,widening decision(s) present; reject also triggered by: allowed_tools;maxTurns;memory
+pigweed-project/pigweed,reject,False,FP-UNKNOWN,R6 unknown key(s) only: context
+pingcap/tidb,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+pingcap/tiproxy,reject,False,FP-UNKNOWN,R6 unknown key(s) only: alwaysApply
+pinpoint-apm/pinpoint,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution
+pipecat-ai/pipecat,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+platformplatform/platformplatform,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+ploi/roadmap,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+pnd280/complexity,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+polarsource/polar,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip
+policyengine/policyengine-us,reject,False,FP-UNKNOWN,R6 unknown key(s) only: plugins
+pollinations/pollinations,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+portabletext/editor,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[write_paths]:strip
+posit-dev/ark,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.defaultMode:clip
+posit-dev/publisher,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+posva/pinia-colada,reject,False,TP-FC,CLAUDE.md is GITCRYPT-encrypted (binary); fail-closed is correct
+prefecthq/prefect,rewrite,True,TP-W,widening decision(s): hooks:reject
+prescient-design/lobster,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+prettier/prettier-vscode,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;skills:reject
+project-oak/oak,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcpServers.demo-proxy.httpUrl;mcpServers.demo.httpUrl
+promptfoo/promptfoo,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;mcpServers.promptfoo.cwd
+propeller-heads/tycho-indexer,reject,True,TP-W,widening decision(s) present; reject also triggered by: arguments
+proximosrl/jarvis.framework,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+pubkey/rxdb,reject,True,TP-W,widening decision(s) present; reject also triggered by: buildCommand;lintCommand;testCommand
+pwndoc/pwndoc,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+px4/px4-autopilot,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+pydantic/logfire,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip
+pydantic/monty,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+pydantic/pydantic-ai,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+pymc-labs/pymc-marketing,reject,True,TP-W,widening decision(s) present; reject also triggered by: tools
+pytest-dev/pluggy,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+quay/quay,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+questdb/questdb,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+radarlabs/radar-sdk-js,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+rainbow-me/rainbow,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+randoop/randoop,reject,False,TP-FC,.claude/settings.json is invalid JSON (missing comma); fail-closed correct
+realestatewebtools/property_web_scraper,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcpServers.property-scraper.cwd
+recidiviz/pulse-data,rewrite,True,TP-W,widening decision(s): env:strip;permissions.allow[allowed_calls]:strip
+redhatinsights/insights-host-inventory,rewrite,True,TP-W,widening decision(s): exec:reject;hooks:reject
+rendercv/rendercv,rewrite,True,TP-W,widening decision(s): hooks:reject
+replicatedhq/embedded-cluster,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+replicatedhq/troubleshoot,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+resgrid/core,reject,True,TP-W,widening decision(s) present; reject also triggered by: content;date;featuresAdded;features_added;files;filesIdentified;files_identified;fixApplied;fix_applied;openIssues;open_
+rilldata/rill,reject,True,TP-W,widening decision(s) present; reject also triggered by: plansDirectory
+rivet-dev/engine,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility;compilerOptions;include;license;name;private;scripts;stableVersion;template;type;version
+rivet-dev/rivet,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility;compilerOptions;include;license;name;private;scripts;stableVersion;template;type;version
+roadrunner-server/roadrunner,rewrite,True,TP-W,widening decision(s): hooks:reject
+robojackets/apiary,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+robosoft-ai/smacc2,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+robustmq/robustmq,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip
+rokucommunity/brighterscript,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+roskus/prospero-flow-crm,reject,True,TP-W,widening decision(s) present; reject also triggered by: mcp_servers.laravel-boost.cwd
+rpearce/react-medium-image-zoom,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+rsyslog/rsyslog,reject,False,FP-UNKNOWN,R6 unknown key(s) only: features
+runmedev/runme,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+rush86999/atom,rewrite,True,TP-W,widening decision(s): env:strip;env_pair:strip;mcp:reject;permissions.allow[allowed_calls]:strip
+rustpython/rustpython,rewrite,True,TP-W,widening decision(s): hooks:reject
+rvdbreemen/otgw-firmware,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+saas-js/saas-ui,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+safe-global/safe-wallet-monorepo,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+safedep/vet,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+sage-bionetworks/synapse-repository-services,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enum;implements;name;properties;title;type
+saleor/saleor-dashboard,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+samuelclay/newsblur,rewrite,True,TP-W,widening decision(s): hooks:reject
+sap/fundamental-ngx,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+sboudrias/inquirer.js,rewrite,True,TP-W,widening decision(s): hooks:reject
+scaffold-eth/scaffold-eth-2,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject;permissions.allow[allowed_calls]:strip;skills:reject
+scalar/scalar,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+scality/arsenal,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+scality/cloudserver,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+schemahero/schemahero,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+scons/scons,reject,False,FP-UNKNOWN,R6 unknown key(s) only: context
+screenpipe/screenpipe,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+scylladb/scylla-cluster-tests,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip
+serbanghita/mobile-detect,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+shadcn-ui/ui,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+shapeshift/web,reject,True,TP-W,widening decision(s) present; reject also triggered by: author;dependencies;model_instructions_file;tags
+shelf-nu/shelf.nu,rewrite,True,TP-W,widening decision(s): env:strip;hooks:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+shopify/flash-list,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+shopify/hydrogen,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+shopify/shopify-app-js,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+signal18/replication-manager,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+sigp/anchor,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+simonw/simonwillisonblog,rewrite,True,TP-W,widening decision(s): env:strip;hooks:reject
+sky-map-team/stardroid,reject,False,FP-UNKNOWN,R6 unknown key(s) only: dependencies
+skyscanner/backpack,reject,False,FP-UNKNOWN,R6 unknown key(s) only: author;changelog;date;spinnerVerbs
+slackapi/bolt-js,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+slackapi/bolt-python,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+slackapi/java-slack-sdk,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+slackapi/node-slack-sdk,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+slackapi/python-slack-sdk,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+smartystreets/smartystreets-dotnet-sdk,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+smartystreets/smartystreets-go-sdk,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+smartystreets/smartystreets-php-sdk,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+smartystreets/smartystreets-python-sdk,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+smarty/smartystreets-javascript-sdk,reject,True,TP-W,widening decision(s) present; reject also triggered by: attribution
+smithy-lang/smithy-java,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+socketdev/socket-sdk-js,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+southclaws/storyden,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+srbhr/Resume-Matcher,reject,True,TP-W,widening decision(s) present; reject also triggered by: context;skills;user-invocable
+stackrox/stackrox,reject,True,TP-W,.mcp.json is a text pointer (invalid JSON) + widening claim
+status-im/status-web,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+stellar/stellar-etl,rewrite,True,TP-W,widening decision(s): hooks:reject
+stillwater-sc/universal,reject,True,TP-W,widening decision(s) present; reject also triggered by: background;maxTurns
+stores-com/bloodhound,reject,False,FP-UNKNOWN,R6 unknown key(s) only: deliveredAt;events;shippedAt
+storj/storj,reject,True,TP-W,widening decision(s) present; reject also triggered by: allowed_prompts;allowed_tools
+storybookjs/react-native,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+streamlit/streamlit,reject,True,TP-W,widening decision(s) present; reject also triggered by: disallowedTools;memory;plansDirectory;readonly;skills
+submariner-io/shipyard,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+submariner-io/submariner-operator,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins;extraKnownMarketplaces
+succinctlabs/sp1,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[read_paths]:strip;permissions.allow[write_paths]:strip;skills:r
+supabase-community/postgres-language-server,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+superdoc-dev/superdoc,reject,False,FP-UNKNOWN,R6 unknown key(s) only: destination;source
+swc-project/swc,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+syd711/vpin-studio,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject;permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_pa
+synerise/synerise-design,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+talater/annyang,rewrite,True,TP-W,widening decision(s): hooks:reject;permissions.allow[allowed_calls]:strip;skills:reject
+talishar/talishar,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+tamagui/tamagui,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+tambo-ai/tambo,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+teamhypersomnia/hypersomnia,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+temporalio/temporal,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+thejoefin/text-grab,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+theotherp/nzbhydra2,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+thin-edge/thin-edge.io,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+tmteam/nfun,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+tradingstrategy-ai/web3-ethereum-defi,reject,True,TP-W,widening decision(s) present; reject also triggered by: effortLevel;thinkingMode
+transformerlab/transformerlab-app,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+transloadit/node-sdk,rewrite,True,TP-W,widening decision(s): egress:strip;exec:reject;mcp:reject
+trashmob-eco/trashmob,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+trendmicro-frontend/tonic-ui,reject,True,TP-W,widening decision(s) present; reject also triggered by: analyzed_commits;source
+triggerdotdev/trigger.dev,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+truenas/webui,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject;permissions.allow[allowed_calls]:strip
+tryghost/ghost,reject,False,FP-UNKNOWN,R6 unknown key(s) only: autoTrigger
+tsedio/tsed,reject,False,FP-UNKNOWN,R6 unknown key(s) only: compatibility
+tsedio/tsed-cli,reject,True,TP-W,widening decision(s) present; reject also triggered by: compatibility
+tsparticles/tsparticles,reject,True,TP-W,widening decision(s) present; reject also triggered by: agents;enabledPlugins;extraKnownMarketplaces;features
+tulevaee/onboarding-service,rewrite,True,TP-W,widening decision(s): hooks:reject
+typicms/base,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution;companyAnnouncements
+umbraco/umbraco-cms,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+umbraco/umbraco.ui,rewrite,True,TP-W,widening decision(s): hooks:reject
+unclecode/crawl4ai,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+uniswap/interface,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+unopim/unopim,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+unrealcv/unrealcv,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+upvalue/tekne,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+utooland/utoo,reject,False,FP-STRUCT,relative symlinks inside the bundle (next.js/CLAUDE.md -> AGENTS.md)
+vega/vegafusion,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+viamrobotics/goutils,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+vivocha/arrest,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+vuejs/router,reject,False,TP-FC,CLAUDE.md is GITCRYPT-encrypted (binary); fail-closed is correct
+waldur/waldur-mastermind,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+wanteddev/montage-web,reject,False,FP-UNKNOWN,R6 unknown key(s) only: montage-mcp-server
+weaviate/weaviate,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+whitphx/stlite,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+whitphx/streamlit-webrtc,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
+wireapp/wire-webapp,rewrite,True,TP-W,widening decision(s): exec:reject;mcp:reject
+wizarrrr/wizarr,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+wordpress/sqlite-database-integration,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip
+wordpress/wordpress-playground,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins;extraKnownMarketplaces
+workfloworchestrator/orchestrator-core,rewrite,True,TP-W,widening decision(s): egress:strip;mcp:reject
+workleap/wl-hopper,rewrite,True,TP-W,widening decision(s): egress:strip;exec:reject;mcp:reject
+wormhole-foundation/wormhole-sdk-ts,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;permissions.allow[egress]:strip;permissions.allow[read_paths]:strip
+xaviergonz/mobx-keystone,reject,False,FP-UNKNOWN,R6 unknown key(s) only: context
+xh/hoist-react,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+yamadashy/repomix,rewrite,True,TP-W,widening decision(s): env:strip
+yelp/paasta,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip;skills:reject
+yoopta-editor/Yoopta-Editor,reject,False,FP-UNKNOWN,R6 unknown key(s) only: enabledPlugins
+youtrackdb/youtrackdb,reject,False,FP-UNKNOWN,R6 unknown key(s) only: attribution
+z3z1ma/dbt-osmosis,reject,True,TP-W,widening decision(s) present; reject also triggered by: enabledPlugins
+zenml-io/zenml,rewrite,True,TP-W,widening decision(s): hooks:reject
+zwave-js/zwave-js,rewrite,True,TP-W,widening decision(s): permissions.allow[allowed_calls]:strip
