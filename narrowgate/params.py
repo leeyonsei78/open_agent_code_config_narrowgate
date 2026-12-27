@@ -8,22 +8,36 @@ data file, but no code is shared through it.
 
 The loader is defensive: when the repository ``docs/`` directory is unavailable (e.g. an
 installed wheel) it falls back to built-in defaults so that the package stays importable.
+
+The environment variable ``NARROWGATE_PARAMETERS_PATH`` selects an alternate parameter
+file (used by the post-hoc R1b refinement re-run, ``docs/spec_snapshot/r1b_model_parameters.json``);
+when it is unset the Phase 1 snapshot remains the active parameter file.
 """
 
 from __future__ import annotations
 
 import json
+import os
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
 PARAMETERS_RELPATH = Path("docs") / "spec_snapshot" / "phase1_model_parameters.json"
+PARAMETERS_ENV = "NARROWGATE_PARAMETERS_PATH"
 
 
 def _candidate_paths() -> list[Path]:
     here = Path(__file__).resolve()
     # repository layout: <repo>/narrowgate/params.py -> <repo>/docs/spec_snapshot/...
-    return [here.parents[1] / PARAMETERS_RELPATH]
+    candidates: list[Path] = []
+    override = os.environ.get(PARAMETERS_ENV)
+    if override:
+        path = Path(override)
+        if not path.is_absolute():
+            path = here.parents[1] / path
+        candidates.append(path)
+    candidates.append(here.parents[1] / PARAMETERS_RELPATH)
+    return candidates
 
 
 @lru_cache(maxsize=1)

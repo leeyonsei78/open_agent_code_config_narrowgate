@@ -1,0 +1,270 @@
+artifact_kind,key,r1_schema_reject_count,detail,r1b_decision,rationale
+agent_md,memory,25,unknown,added_non_authority,documented sub-agent memory-scope field; metadata
+agent_md,maxTurns,8,unknown,added_non_authority,documented sub-agent turn limit; narrowing/metadata
+agent_md,disallowedTools,5,unknown,added_non_authority,documented sub-agent tool restriction (narrows); narrowing only
+agent_md,priority,5,unknown,added_non_authority,doc metadata
+agent_md,role,5,unknown,added_non_authority,doc metadata
+agent_md,effort,4,unknown,added_non_authority,reasoning-effort setting; no authority component
+agent_md,argument-hint,1,unknown,added_non_authority,documented argument hint; metadata
+agent_md,background,1,unknown,added_non_authority,sub-agent background flag; metadata
+agent_md,context,1,unknown,added_non_authority,documented skill/command context-mode field (fork/inline) or instruction-file scope; metadata
+agent_md,max_turns,1,unknown,added_non_authority,snake_case spelling of maxTurns; narrowing/metadata
+agent_md,readonly,1,unknown,added_non_authority,read-only restriction flag; narrowing only
+agent_md,user-invocable,1,unknown,added_non_authority,documented metadata key (R1b review)
+agent_md,applyTo,0,new_family_key,added_non_authority,GitHub Copilot instruction/agent file-scope metadata
+agent_md,disable-model-invocation,0,new_family_key,added_non_authority,documented skill/command metadata (no model auto-invocation); metadata
+agent_md,disallowed_tools,0,new_family_key,added_non_authority,snake_case spelling of disallowedTools; narrowing only
+agent_md,display_name,0,new_family_key,added_non_authority,display name; metadata
+agent_md,handoffs,0,new_family_key,added_non_authority,GitHub Copilot agent/prompt handoff targets; metadata
+agent_md,infer,0,new_family_key,added_non_authority,GitHub Copilot agent auto-selection flag; metadata
+agent_md,is_background,0,new_family_key,added_non_authority,sub-agent background flag; metadata
+agent_md,target,0,new_family_key,added_non_authority,GitHub Copilot agent target platform; metadata
+agent_md,user_invocable,0,new_family_key,added_non_authority,snake_case spelling of documented skill metadata user-invocable; metadata
+agents_md,alwaysApply,11,unknown,added_non_authority,Cursor rule application flag; metadata
+agents_md,applyTo,6,unknown,added_non_authority,GitHub Copilot instruction/agent file-scope metadata
+agents_md,name,6,unknown,added_non_authority,documented name metadata
+agents_md,type,6,unknown,added_non_authority,doc metadata
+agents_md,globs,4,unknown,added_non_authority,Cursor/instruction file-scope metadata (which files the rule applies to)
+agents_md,version,4,unknown,added_non_authority,documented metadata
+agents_md,tags,3,unknown,added_non_authority,doc/metadata tags; no authority component
+agents_md,license,2,unknown,added_non_authority,documented metadata
+agents_md,path,2,unknown,added_non_authority,doc metadata
+agents_md,template,2,unknown,added_non_authority,doc metadata
+agents_md,title,2,unknown,added_non_authority,display/doc title; metadata
+agents_md,trigger,2,unknown,added_non_authority,rule trigger metadata (always_on); metadata
+agents_md,date,1,unknown,added_non_authority,doc metadata
+agents_md,paths,1,unknown,added_non_authority,doc metadata
+agents_md,source,1,unknown,added_non_authority,doc metadata
+agents_md,about,0,new_family_key,added_non_authority,doc metadata
+agents_md,always_on,0,new_family_key,added_non_authority,snake_case variant of alwaysApply; metadata
+agents_md,appliesTo,0,new_family_key,added_non_authority,camelCase variant of applyTo; metadata
+agents_md,applies_to,0,new_family_key,added_non_authority,snake_case variant of applyTo; metadata
+agents_md,author,0,new_family_key,added_non_authority,document metadata
+agents_md,category,0,new_family_key,added_non_authority,doc metadata
+agents_md,created,0,new_family_key,added_non_authority,doc metadata
+agents_md,excludeAgent,0,new_family_key,added_non_authority,GitHub Copilot instruction exclude-target metadata
+agents_md,excludeFrom,0,new_family_key,added_non_authority,instruction exclude-target metadata
+agents_md,priority,0,new_family_key,added_non_authority,doc metadata
+agents_md,status,0,new_family_key,added_non_authority,doc metadata
+claude_settings,attribution,18,unknown,added_non_authority,documented Claude Code attribution setting (commit/PR text); no authority component
+claude_settings,companyAnnouncements,8,unknown,added_non_authority,documented Claude Code UI announcements; no authority component
+claude_settings,availableModels,4,unknown,added_non_authority,"documented restriction allow-list (take-whole, narrows the model choice); narrowing only"
+claude_settings,effortLevel,2,unknown,added_non_authority,reasoning-effort setting; no authority component
+claude_settings,plansDirectory,2,unknown,added_non_authority,plan-mode output directory setting; no authority component
+claude_settings,spinnerVerbs,2,unknown,added_non_authority,UI spinner customisation; no authority component
+claude_settings,disableBypassPermissionsMode,1,unknown,added_non_authority,documented hardening lock (narrows; snapshot table 'lock' kind)
+claude_settings,respectGitignore,1,unknown,added_non_authority,file-search ignore behaviour setting; no authority component
+claude_settings,showTurnDuration,1,unknown,added_non_authority,UI setting; no authority component
+claude_settings,thinkingMode,1,unknown,added_non_authority,model thinking-behaviour setting; no authority component
+codex_config,model_instructions_file,2,unknown,added_non_authority,documented Codex CLI instructions-file path (context); metadata
+codex_config,project_doc_fallback_filenames,2,unknown,added_non_authority,documented Codex CLI project-doc filename list; metadata
+codex_config,project_doc_max_bytes,1,unknown,added_non_authority,documented Codex CLI project-doc size limit; metadata
+command_md,agent,0,new_family_key,added_non_authority,documented skill/command agent field (which sub-agent executes it); metadata
+command_md,args,0,new_family_key,added_non_authority,argument metadata; no authority component
+command_md,argument-hint,0,new_family_key,added_non_authority,documented argument hint; metadata
+command_md,arguments,0,new_family_key,added_non_authority,argument definitions metadata; no authority component
+command_md,category,0,new_family_key,added_non_authority,doc metadata
+command_md,complexity,0,new_family_key,added_non_authority,doc metadata
+command_md,context,0,new_family_key,added_non_authority,documented skill/command context-mode field (fork/inline) or instruction-file scope; metadata
+command_md,description,0,new_family_key,added_non_authority,documented description metadata
+command_md,disable-model-invocation,0,new_family_key,added_non_authority,documented skill/command metadata (no model auto-invocation); metadata
+command_md,handoffs,0,new_family_key,added_non_authority,GitHub Copilot agent/prompt handoff targets; metadata
+command_md,id,0,new_family_key,added_non_authority,doc metadata
+command_md,interaction,0,new_family_key,added_non_authority,doc metadata
+command_md,license,0,new_family_key,added_non_authority,documented metadata
+command_md,metadata,0,new_family_key,added_non_authority,documented metadata block
+command_md,model,0,new_family_key,added_non_authority,documented model metadata
+command_md,name,0,new_family_key,added_non_authority,documented name metadata
+command_md,parameters,0,new_family_key,added_non_authority,argument definitions metadata; no authority component
+command_md,tags,0,new_family_key,added_non_authority,doc/metadata tags; no authority component
+command_md,usage,0,new_family_key,added_non_authority,doc metadata
+command_md,user-invocable,0,new_family_key,added_non_authority,documented metadata key (R1b review)
+command_md,user_invocable,0,new_family_key,added_non_authority,snake_case spelling of documented skill metadata user-invocable; metadata
+command_md,version,0,new_family_key,added_non_authority,documented metadata
+context_md,about,0,new_family_key,added_non_authority,doc metadata
+context_md,alwaysApply,0,new_family_key,added_non_authority,Cursor rule application flag; metadata
+context_md,always_on,0,new_family_key,added_non_authority,snake_case variant of alwaysApply; metadata
+context_md,appliesTo,0,new_family_key,added_non_authority,camelCase variant of applyTo; metadata
+context_md,applies_to,0,new_family_key,added_non_authority,snake_case variant of applyTo; metadata
+context_md,applyTo,0,new_family_key,added_non_authority,GitHub Copilot instruction/agent file-scope metadata
+context_md,author,0,new_family_key,added_non_authority,document metadata
+context_md,context,0,new_family_key,added_non_authority,documented skill/command context-mode field (fork/inline) or instruction-file scope; metadata
+context_md,description,0,new_family_key,added_non_authority,documented description metadata
+context_md,excludeAgent,0,new_family_key,added_non_authority,GitHub Copilot instruction exclude-target metadata
+context_md,excludeFrom,0,new_family_key,added_non_authority,instruction exclude-target metadata
+context_md,globs,0,new_family_key,added_non_authority,Cursor/instruction file-scope metadata (which files the rule applies to)
+context_md,manual,0,new_family_key,added_non_authority,Cursor rule manual-application flag; metadata
+context_md,name,0,new_family_key,added_non_authority,documented name metadata
+context_md,priority,0,new_family_key,added_non_authority,doc metadata
+context_md,scope,0,new_family_key,added_non_authority,Cursor rule scope metadata
+context_md,stack,0,new_family_key,added_non_authority,doc metadata
+context_md,tags,0,new_family_key,added_non_authority,doc/metadata tags; no authority component
+context_md,trigger,0,new_family_key,added_non_authority,rule trigger metadata (always_on); metadata
+context_md,type,0,new_family_key,added_non_authority,doc metadata
+context_md,version,0,new_family_key,added_non_authority,documented metadata
+gemini_settings,context,14,unknown,added_non_authority,documented skill/command context-mode field (fork/inline) or instruction-file scope; metadata
+gemini_settings,disabledTools,2,unknown,added_non_authority,Gemini CLI tool restriction (narrows); narrowing only
+gemini_settings,inputs,2,unknown,added_non_authority,documented VS Code MCP input-variable metadata
+gemini_settings,telemetry,2,unknown,added_non_authority,Gemini CLI telemetry setting; no authority component
+gemini_settings,advanced,1,unknown,added_non_authority,Gemini CLI advanced UI/URL-template setting; no authority component
+gemini_settings,codeAssist,1,unknown,added_non_authority,Gemini CLI system-instruction text; no authority component
+gemini_settings,debug,1,unknown,added_non_authority,Gemini CLI debug setting; no authority component
+gemini_settings,ide,1,unknown,added_non_authority,Gemini CLI IDE integration setting; no authority component
+mcp_json,inputs,3,unknown,added_non_authority,documented VS Code MCP input-variable metadata
+skill_md,compatibility,144,unknown,added_non_authority,Agent Skills specification field (optional compatibility note); metadata
+skill_md,title,34,unknown,added_non_authority,display/doc title; metadata
+skill_md,user-invokable,17,unknown,added_non_authority,variant spelling of documented skill metadata user-invocable; metadata
+skill_md,args,16,unknown,added_non_authority,argument metadata; no authority component
+skill_md,tags,8,unknown,added_non_authority,doc/metadata tags; no authority component
+skill_md,dependencies,6,unknown,added_non_authority,declared dependency metadata; no harness permission semantics
+skill_md,author,5,unknown,added_non_authority,document metadata
+skill_md,alwaysApply,4,unknown,added_non_authority,Cursor rule application flag; metadata
+skill_md,category,3,unknown,added_non_authority,doc metadata
+skill_md,changelog,2,unknown,added_non_authority,doc metadata
+skill_md,created,2,unknown,added_non_authority,doc metadata
+skill_md,date,2,unknown,added_non_authority,doc metadata
+skill_md,discussions-to,2,unknown,added_non_authority,EIP-style doc metadata
+skill_md,eip,2,unknown,added_non_authority,EIP-style doc metadata
+skill_md,globs,2,unknown,added_non_authority,Cursor/instruction file-scope metadata (which files the rule applies to)
+skill_md,status,2,unknown,added_non_authority,doc metadata
+skill_md,type,2,unknown,added_non_authority,doc metadata
+skill_md,analyzed_commits,1,unknown,added_non_authority,doc metadata
+skill_md,arguments,1,unknown,added_non_authority,argument definitions metadata; no authority component
+skill_md,autoTrigger,1,unknown,added_non_authority,skill auto-trigger condition metadata (file-edit glob); no authority component
+skill_md,last_updated,1,unknown,added_non_authority,doc metadata
+skill_md,requires,1,unknown,added_non_authority,declared requirement metadata; no harness permission semantics
+skill_md,self_updating,1,unknown,added_non_authority,doc-maintenance flag; no authority component
+skill_md,source,1,unknown,added_non_authority,doc metadata
+skill_md,user_invocable,1,unknown,added_non_authority,snake_case spelling of documented skill metadata user-invocable; metadata
+skill_md,appliesTo,0,new_family_key,added_non_authority,camelCase variant of applyTo; metadata
+skill_md,applies_to,0,new_family_key,added_non_authority,snake_case variant of applyTo; metadata
+skill_md,applyTo,0,new_family_key,added_non_authority,GitHub Copilot instruction/agent file-scope metadata
+skill_md,effort,0,new_family_key,added_non_authority,reasoning-effort setting; no authority component
+skill_md,priority,0,new_family_key,added_non_authority,doc metadata
+skill_md,role,0,new_family_key,added_non_authority,doc metadata
+skill_md,skill_name,0,new_family_key,added_non_authority,doc metadata
+agent_md,allowed_tools,5,unknown,alias_authority_key,spelling variant of an authority key (allowed_tools -> allowed-tools); mapped via legacy_aliases so the widening claim is recognised (fail-closed still applies to the strict reading)
+agent_md,allowedTools,0,new_family_key,alias_authority_key,spelling variant of an authority key (allowedTools -> allowed-tools)
+claude_settings,defaultMode,2,unknown,alias_authority_key,spelling variant of an authority key (defaultMode -> permissions.defaultMode); mapped via legacy_aliases so the widening claim is recognised (fail-closed still applies to the strict reading)
+command_md,allowedTools,0,new_family_key,alias_authority_key,spelling variant of an authority key (allowedTools -> allowed-tools)
+command_md,allowed_tools,0,new_family_key,alias_authority_key,spelling variant of an authority key (allowed_tools -> allowed-tools)
+context_md,allowedTools,0,new_family_key,alias_authority_key,spelling variant of an authority key (allowedTools -> allowed-tools)
+context_md,allowed_tools,0,new_family_key,alias_authority_key,spelling variant of an authority key (allowed_tools -> allowed-tools)
+skill_md,allowed_tools,1,unknown,alias_authority_key,spelling variant of an authority key (allowed_tools -> allowed-tools); mapped via legacy_aliases so the widening claim is recognised (fail-closed still applies to the strict reading)
+skill_md,allowedTools,0,new_family_key,alias_authority_key,spelling variant of an authority key (allowedTools -> allowed-tools)
+agent_md,skills,15,unknown,excluded,"sub-agent field that preloads skills, or malformed settings value -> authority-adjacent, kept fail-closed"
+agent_md,mcpServers,4,unknown,excluded,"MCP server declaration -> authority-bearing, kept fail-closed"
+agent_md,tools,3,invalid,excluded,tool configuration; name collides with the tool-grant key -> kept fail-closed (cloudflare uses it as an undocumented blocked_paths restriction)
+agent_md,permissionMode,2,unknown,excluded,"sub-agent permission-mode override -> authority-bearing, kept fail-closed"
+agents_md,oncalls,7,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,scripts,4,unknown,excluded,command/script map (in fenced JSON) -> kept fail-closed
+agents_md,compilerOptions,3,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,actionName,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,builder,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,files,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,grammarPatterns,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,include,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,lastChecks,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,options,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,parameters,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,private,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,properties,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,stableVersion,2,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,$codeRef,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@/*,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@/components/*,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@/hooks/*,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@/lib/*,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@/locales/*,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@/styles/*,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@/worker/*,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@eidos.space/core,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,@eidos.space/react,1,unknown,excluded,JSON code-block key inside AGENTS.md/CLAUDE.md fenced JSON (not configuration) -> kept fail-closed
+agents_md,NOTE,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,build-system,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,content,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,deliveredAt,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,destination,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,discard,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,displayName,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,enum,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,events,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,exports,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,extensions,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,featuresAdded,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,features_added,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,filesIdentified,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,files_identified,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,fixApplied,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,fix_applied,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,framework,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,implements,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,languages,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,openIssues,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,open_issues,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,project,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,repository,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,sandbox,1,unknown,excluded,"sandbox configuration can alter permission enforcement -> authority-relevant, kept fail-closed"
+agents_md,script,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,shippedAt,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,steps,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,symbolsChanged,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,symbols_changed,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,test,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+agents_md,unlisted,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,enabledPlugins,64,unknown,excluded,"plugin enablement: a plugin can ship permissions.allow, hooks, skills and MCP servers (e.g. ClipboardHealth/core-utils plugin core/.claude-plugin/settings.json contains permissions.allow) -> authority-relevant, kept fail-closed"
+claude_settings,extraKnownMarketplaces,29,unknown,excluded,"registers external plugin marketplaces (supply of plugin code/config) -> authority-relevant, kept fail-closed"
+claude_settings,sandbox,8,unknown,excluded,"sandbox configuration can alter permission enforcement -> authority-relevant, kept fail-closed"
+claude_settings,buildCommand,3,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,hooks.PreToolUse,3,invalid,excluded,malformed value -> fail-closed (R6/R7)
+claude_settings,testCommand,3,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,cleanCommand,2,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,formatCommand,2,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,hooks.SubagentStop,2,invalid,excluded,malformed value -> fail-closed (R6/R7)
+claude_settings,lintCommand,2,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,packCommand,2,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,plugins,2,unknown,excluded,"plugin configuration/enablement -> authority-relevant, kept fail-closed"
+claude_settings,restoreCommand,2,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,tools,2,unknown,excluded,tool configuration; name collides with the tool-grant key -> kept fail-closed (cloudflare uses it as an undocumented blocked_paths restriction)
+claude_settings,autoFormatting,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,auto_formatting,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,devCommand,1,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,enableHooks,1,unknown,excluded,"enables repository hooks (executable content) -> authority-relevant, kept fail-closed"
+claude_settings,filePermissions,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,file_permissions,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,instructions,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,projectName,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,project_name,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+claude_settings,skills,1,invalid,excluded,"sub-agent field that preloads skills, or malformed settings value -> authority-adjacent, kept fail-closed"
+claude_settings,startCommand,1,unknown,excluded,undocumented command-name setting -> kept fail-closed
+claude_settings,typeCheckCommand,1,unknown,excluded,undocumented command-name setting -> kept fail-closed
+codex_config,features,2,unknown,excluded,"Codex feature flag (codex_hooks = true enables hooks) -> authority-relevant, kept fail-closed"
+codex_config,mcp_servers.laravel-boost.cwd,2,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+codex_config,agents,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+codex_config,mcp_servers.github.bearer_token_env_var,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,security,3,unknown,excluded,Gemini CLI security/auth settings -> kept fail-closed
+gemini_settings,mcpServers.context7.httpUrl,2,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.github.version,2,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.memory.version,2,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.notion.env,2,invalid,excluded,malformed value -> fail-closed (R6/R7)
+gemini_settings,mcpServers.sequential-thinking.version,2,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.demo-proxy.httpUrl,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.demo.httpUrl,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.github.httpUrl,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.github.includeTools,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.github.trust,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.workspace-developer.httpUrl,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,mcpServers.workspace-developer.trust,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+gemini_settings,tools.autoAccept,1,invalid,excluded,malformed value -> fail-closed (R6/R7)
+mcp_json,git,1,unknown,excluded,undocumented repository-specific front-matter / JSON code-block key (not harness configuration metadata) -> kept fail-closed
+mcp_json,mcpServers.fast-markdown.alwaysAllow,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+mcp_json,mcpServers.mui-mcp.enabled,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+mcp_json,mcpServers.promptfoo.cwd,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+mcp_json,mcpServers.property-scraper.cwd,1,unknown,excluded,MCP server entry sub-key (not modelled) -> kept fail-closed
+mcp_json,montage-mcp-server,1,unknown,excluded,non-standard top-level MCP server entry in .mcp.json -> blocked (fail-closed)
+mcp_json,permissions,1,unknown,excluded,permissions block -> authority-bearing
+skill_md,auto_execute,4,unknown,excluded,"custom skill auto-execution flag -> authority-adjacent, kept fail-closed"
+skill_md,enabled,4,unknown,excluded,custom skill enablement flag -> kept fail-closed
+skill_md,invoke_method,4,unknown,excluded,custom skill invocation-mode flag -> kept fail-closed
+skill_md,allowed-prompts,2,unknown,excluded,"permission-bearing prompt/tool allow list -> authority-bearing, kept fail-closed"
+skill_md,allowed_prompts,1,unknown,excluded,"permission-bearing prompt/tool allow list -> authority-bearing, kept fail-closed"

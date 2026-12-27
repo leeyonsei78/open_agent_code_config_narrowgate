@@ -132,6 +132,8 @@ _ARTIFACT_TYPE_OF_KIND: dict[str, str] = {
     "gemini_settings": "gemini_settings",
     "skill_md": "skill_md",
     "agent_md": "agent_md",
+    "command_md": "command_md",
+    "context_md": "context_md",
     "agents_md": "agents_md",
     "git_config": "git_config",
     "gitattributes": "gitattributes",
@@ -793,7 +795,7 @@ def _project_skill_md(document: Mapping[str, Any], b: _ClaimsBuilder, kind: str)
         else:
             b.unknown_keys.append(str(key))
     if granted:
-        prefix = "agent" if kind == "agent_md" else "skill"
+        prefix = "agent" if kind == "agent_md" else ("command" if kind == "command_md" else "skill")
         b.skills.append(f"{prefix}:{name}")
 
 
@@ -1016,10 +1018,10 @@ def project_artifact(kind: str, document: Mapping[str, Any], *, source_role: str
         _project_codex_config(document, b, "codex_config")
     elif family == "gemini_settings":
         _project_gemini_settings(document, b, "gemini_settings")
-    elif family in ("skill_md", "agent_md"):
+    elif family in ("skill_md", "agent_md", "command_md"):
         _project_skill_md(document, b, family)
-    elif family == "agents_md":
-        _project_agents_md(document, b, "agents_md")
+    elif family in ("agents_md", "context_md"):
+        _project_agents_md(document, b, family)
     elif family == "git_config":
         _project_git_config(document, b, "git_config")
     elif family == "gitattributes":

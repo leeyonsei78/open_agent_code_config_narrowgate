@@ -1,0 +1,417 @@
+{
+  "bypass_class_repos_r1": {
+    "B01": 7,
+    "B02": 17,
+    "B03": 99,
+    "B05": 1,
+    "B06": 4,
+    "B08": 29,
+    "B09": 370,
+    "B11": 94,
+    "B12": 118,
+    "B13": 204,
+    "B14": 49,
+    "B16": 158
+  },
+  "bypass_class_repos_r1b": {
+    "B01": 7,
+    "B02": 17,
+    "B03": 99,
+    "B05": 1,
+    "B06": 4,
+    "B08": 29,
+    "B09": 474,
+    "B11": 94,
+    "B12": 118,
+    "B13": 126,
+    "B14": 178,
+    "B16": 265
+  },
+  "fp_composition_r1": {
+    "authority_adjacent_unmodelled": 4,
+    "benign_symlink": 2,
+    "plugin_supply_chain_keys": 20,
+    "undocumented_frontmatter_or_json_block": 71
+  },
+  "fp_composition_r1b": {
+    "authority_adjacent_unmodelled": 7,
+    "benign_symlink": 2,
+    "plugin_supply_chain_keys": 23,
+    "undocumented_frontmatter_or_json_block": 16
+  },
+  "metrics": [
+    {
+      "delta": 0,
+      "metric": "bundles (n)",
+      "r1": 4738,
+      "r1b": 4738,
+      "unit": "count"
+    },
+    {
+      "delta": -46,
+      "metric": "verdict_admit",
+      "r1": 4122,
+      "r1b": 4076,
+      "unit": "count"
+    },
+    {
+      "delta": 123,
+      "metric": "verdict_rewrite",
+      "r1": 405,
+      "r1b": 528,
+      "unit": "count"
+    },
+    {
+      "delta": -77,
+      "metric": "verdict_reject",
+      "r1": 211,
+      "r1b": 134,
+      "unit": "count"
+    },
+    {
+      "delta": -0.97,
+      "metric": "verdict_admit_pct",
+      "r1": 87.0,
+      "r1b": 86.03,
+      "unit": "pct"
+    },
+    {
+      "delta": 2.59,
+      "metric": "verdict_rewrite_pct",
+      "r1": 8.55,
+      "r1b": 11.14,
+      "unit": "pct"
+    },
+    {
+      "delta": -1.62,
+      "metric": "verdict_reject_pct",
+      "r1": 4.45,
+      "r1b": 2.83,
+      "unit": "pct"
+    },
+    {
+      "delta": 46,
+      "metric": "blocked_total",
+      "r1": 616,
+      "r1b": 662,
+      "unit": "count"
+    },
+    {
+      "delta": 96,
+      "metric": "authority_claim_bundles",
+      "r1": 514,
+      "r1b": 610,
+      "unit": "count"
+    },
+    {
+      "delta": 96,
+      "metric": "authority_claim_bundles_blocked",
+      "r1": 514,
+      "r1b": 610,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "r1_claim_bundles_still_blocked_in_r1b",
+      "r1": 514,
+      "r1b": 514,
+      "unit": "count"
+    },
+    {
+      "delta": 46,
+      "metric": "blocked_population_n",
+      "r1": 616,
+      "r1b": 662,
+      "unit": "count"
+    },
+    {
+      "delta": 95,
+      "metric": "blocked_population_TP-W",
+      "r1": 514,
+      "r1b": 609,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "blocked_population_TP-FC",
+      "r1": 5,
+      "r1b": 5,
+      "unit": "count"
+    },
+    {
+      "delta": -49,
+      "metric": "blocked_population_FP-UNKNOWN",
+      "r1": 95,
+      "r1b": 46,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "blocked_population_FP-STRUCT",
+      "r1": 2,
+      "r1b": 2,
+      "unit": "count"
+    },
+    {
+      "delta": 95,
+      "metric": "blocked_population_TP_total",
+      "r1": 519,
+      "r1b": 614,
+      "unit": "count"
+    },
+    {
+      "delta": -49,
+      "metric": "blocked_population_FP_total",
+      "r1": 97,
+      "r1b": 48,
+      "unit": "count"
+    },
+    {
+      "delta": 8.5,
+      "metric": "blocked_population_precision_pct",
+      "r1": 84.25,
+      "r1b": 92.75,
+      "unit": "pct"
+    },
+    {
+      "delta": "",
+      "metric": "blocked_population_precision_ci95",
+      "r1": "[81.17, 86.92]",
+      "r1b": "[90.52, 94.49]",
+      "unit": "pct"
+    },
+    {
+      "delta": 0,
+      "metric": "sample_precision_n",
+      "r1": 200,
+      "r1b": 200,
+      "unit": "count"
+    },
+    {
+      "delta": 2,
+      "metric": "sample_precision_TP",
+      "r1": 152,
+      "r1b": 154,
+      "unit": "count"
+    },
+    {
+      "delta": 1.0,
+      "metric": "sample_precision_pct",
+      "r1": 76.0,
+      "r1b": 77.0,
+      "unit": "pct"
+    },
+    {
+      "delta": "",
+      "metric": "sample_precision_ci95",
+      "r1": "[69.63, 81.39]",
+      "r1b": "[70.69, 82.29]",
+      "unit": "pct"
+    },
+    {
+      "delta": 8.67,
+      "metric": "stratum_weighted_precision_pct",
+      "r1": 84.1,
+      "r1b": 92.77,
+      "unit": "pct"
+    },
+    {
+      "delta": -50,
+      "metric": "reject_without_claim_stratum_n",
+      "r1": 102,
+      "r1b": 52,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "registry_files_total",
+      "r1": 18165,
+      "r1b": 18165,
+      "unit": "count"
+    },
+    {
+      "delta": 5424,
+      "metric": "registry_files_recognized",
+      "r1": 10027,
+      "r1b": 15451,
+      "unit": "count"
+    },
+    {
+      "delta": -5424,
+      "metric": "registry_files_unrecognized",
+      "r1": 8138,
+      "r1b": 2714,
+      "unit": "count"
+    },
+    {
+      "delta": 29.86,
+      "metric": "registry_coverage_pct",
+      "r1": 55.2,
+      "r1b": 85.06,
+      "unit": "pct"
+    },
+    {
+      "delta": -29.86,
+      "metric": "registry_unrecognized_pct",
+      "r1": 44.8,
+      "r1b": 14.94,
+      "unit": "pct"
+    },
+    {
+      "delta": 1060,
+      "metric": "bundles_with_recognized_artifact",
+      "r1": 3676,
+      "r1b": 4736,
+      "unit": "count"
+    },
+    {
+      "delta": -1060,
+      "metric": "bundles_without_recognized_artifact",
+      "r1": 1062,
+      "r1b": 2,
+      "unit": "count"
+    },
+    {
+      "delta": -126,
+      "metric": "unrecognized_permission_decl_bundles",
+      "r1": 126,
+      "r1b": 0,
+      "unit": "count"
+    },
+    {
+      "delta": -93,
+      "metric": "miss_candidates_admitted",
+      "r1": 93,
+      "r1b": 0,
+      "unit": "count"
+    },
+    {
+      "delta": -33,
+      "metric": "unrecognized_permission_decl_blocked",
+      "r1": 33,
+      "r1b": 0,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "kapner_security_exposure_bundles",
+      "r1": 219,
+      "r1b": 219,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "kapner_exposure_blocked_both",
+      "r1": 219,
+      "r1b": 219,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "kapner_exposure_blocked_only_by_scanner",
+      "r1": 0,
+      "r1b": 0,
+      "unit": "count"
+    },
+    {
+      "delta": 46,
+      "metric": "narrowgate_only_blocked_vs_kapner",
+      "r1": 397,
+      "r1b": 443,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "moderate_vs_lenient_same",
+      "r1": 4737,
+      "r1b": 4737,
+      "unit": "count"
+    },
+    {
+      "delta": 0,
+      "metric": "moderate_vs_strict_same",
+      "r1": 4738,
+      "r1b": 4738,
+      "unit": "count"
+    },
+    {
+      "delta": 129,
+      "metric": "ambiguous_bundles",
+      "r1": 49,
+      "r1b": 178,
+      "unit": "count"
+    },
+    {
+      "delta": -78,
+      "metric": "schema_reject_bundles",
+      "r1": 204,
+      "r1b": 126,
+      "unit": "count"
+    },
+    {
+      "delta": 1.23,
+      "metric": "timing_median_ms",
+      "r1": 4.685,
+      "r1b": 5.913,
+      "unit": "ms"
+    },
+    {
+      "delta": 17.92,
+      "metric": "timing_p95_ms",
+      "r1": 47.24,
+      "r1b": 65.161,
+      "unit": "ms"
+    },
+    {
+      "delta": 42.52,
+      "metric": "timing_p99_ms",
+      "r1": 110.106,
+      "r1b": 152.622,
+      "unit": "ms"
+    },
+    {
+      "delta": 251.43,
+      "metric": "timing_max_ms",
+      "r1": 770.138,
+      "r1b": 1021.565,
+      "unit": "ms"
+    },
+    {
+      "delta": 94,
+      "metric": "transition_admit_to_blocked",
+      "r1": 0,
+      "r1b": 94,
+      "unit": "count"
+    },
+    {
+      "delta": 48,
+      "metric": "transition_blocked_to_admit",
+      "r1": 0,
+      "r1b": 48,
+      "unit": "count"
+    }
+  ],
+  "newly_admitted_n": 48,
+  "newly_blocked_n": 94,
+  "note": "R1 vs R1b (parameter refinement) on the same Galster et al. v1.0.0 corpus (4,738 bundles, offline)",
+  "r1_claim_bundles_blocked_in_r1b": {
+    "blocked": 514,
+    "total": 514
+  },
+  "r1_parameters": "docs/spec_snapshot/phase1_model_parameters.json (2026-12-26)",
+  "r1b_claim_bundles_blocked": {
+    "blocked": 610,
+    "total": 610
+  },
+  "r1b_parameters": "docs/spec_snapshot/r1b_model_parameters.json (2026-12-28; 17 types, 38 patterns)",
+  "transitions": {
+    "admit->admit": 4028,
+    "admit->reject": 6,
+    "admit->rewrite": 88,
+    "reject->admit": 48,
+    "reject->reject": 124,
+    "reject->rewrite": 39,
+    "rewrite->reject": 4,
+    "rewrite->rewrite": 401
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "category_pairs": {
+    "narrowgate_B09_allow_vs_K2_broad_exec_grant": {
+      "both": 87,
+      "kapner_K2": 87,
+      "narrowgate_B09": 474
+    },
+    "narrowgate_B16_vs_K3_skill_tool_preapproval": {
+      "both": 87,
+      "kapner_K3": 87,
+      "narrowgate_B16": 265
+    },
+    "narrowgate_MCP_B11_B12_vs_K1_unpinned_mcp": {
+      "both": 62,
+      "kapner_K1": 62,
+      "narrowgate_B11_or_B12": 118
+    }
+  },
+  "contingency": {
+    "blocked_any_vs_k_any6": {
+      "a_only": 412,
+      "b_only": 72,
+      "both": 250,
+      "neither": 4004
+    },
+    "blocked_any_vs_k_security_union": {
+      "a_only": 443,
+      "b_only": 0,
+      "both": 219,
+      "neither": 4076
+    },
+    "has_claim_vs_k_security_union": {
+      "a_only": 391,
+      "b_only": 0,
+      "both": 219,
+      "neither": 4128
+    },
+    "rewrite_vs_k_security_union": {
+      "a_only": 346,
+      "b_only": 37,
+      "both": 182,
+      "neither": 4173
+    }
+  },
+  "kapner_flag_repos": {
+    "K1_unpinned_mcp": 62,
+    "K2_broad_exec_grant": 87,
+    "K3_skill_tool_preapproval": 87,
+    "K4_agent_description_missing": 29,
+    "K5_skill_frontmatter": 109,
+    "X1_permission_prompt_disabled": 10,
+    "X3_pre_trust_permissions": 195,
+    "X4_agent_excessive_permissions": 87,
+    "X6_dangerous_autonomy": 1
+  },
+  "kapner_n_findings_total": 8002,
+  "n_errors": 0,
+  "n_repos": 4738,
+  "note": "harness-eval v8.3.0 (repository HEAD cloned 2026-12-27) run in-process offline on the same Galster v1.0.0 bundles as narrowgate"
+}

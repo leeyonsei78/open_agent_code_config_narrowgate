@@ -1,0 +1,8 @@
+{
+  "note": "measured on this machine; excluded from deterministic result tables",
+  "n": 4738,
+  "median_ms": 5.913,
+  "p95_ms": 65.161,
+  "p99_ms": 152.622,
+  "max_ms": 1021.565
+}

@@ -20,3 +20,11 @@ before the manuscript is submitted.
 | [`cve_2026_33068_claude_code.md`](cve_2026_33068_claude_code.md) | GHSA-mmgp-wc2j-qcv7 / NVD / Cantina | 확인 |
 | [`related_advisories_and_patches.md`](related_advisories_and_patches.md) | CVE-2025-59536, 54135/54136, 2026-21852, VS Code PR #353948, opencode #22292/#22296, related CVEs | 확인(요약) / 2차 |
 | [`kr_financial_network_separation.md`](kr_financial_network_separation.md) | Korean financial network-separation rules (Layer 2 anchors) | 확인 / 확인(요약) |
+
+## R1b post-hoc refinement (2026-12-28)
+
+`r1b_model_parameters.json` is a **post-hoc** refinement of `phase1_model_parameters.json`
+derived from the R1 wild audit (`results/r1/`) on the Galster et al. v1.0.0 corpus. It is
+not part of the Phase 1 preregistration and is loaded only when
+`NARROWGATE_PARAMETERS_PATH` points to it (see `docs/R1B_PARAM_REFINEMENT_RUNBOOK.md`).
+The Phase 1 snapshot above remains the default and byte-identical (`010b5c2c…`).

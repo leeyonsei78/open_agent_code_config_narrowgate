@@ -1,0 +1,11 @@
+{
+  "admitted_examples": [],
+  "by_path_family": {},
+  "note": "structured permission-bearing declarations in files NOT classified by narrowgate's R1b artefact registry (17 types, 38 patterns)",
+  "repos_admitted_with_unrecognized_permission_decl": 0,
+  "repos_blocked_with_unrecognized_permission_decl": 0,
+  "repos_with_unrecognized_permission_decl": 0,
+  "text_only_keyword_files": {
+    "other": 12
+  }
+}

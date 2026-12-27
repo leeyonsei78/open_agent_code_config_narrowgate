@@ -444,7 +444,7 @@ def must_parse_artifact(kind: str, raw: bytes, dialects: Iterable[Mapping[str, A
         interps = _json_interpretations(kind, raw, dialect_set, errors)
     elif kind == "codex_config":
         interps = _toml_interpretations(kind, raw, errors)
-    elif kind in ("skill_md", "agent_md", "agents_md"):
+    elif kind in ("skill_md", "agent_md", "agents_md", "command_md", "context_md"):
         interps = _markdown_interpretations(kind, raw, dialect_set, errors)
     elif kind == "git_config":
         interps = _gitconfig_interpretations(kind, raw, errors)
