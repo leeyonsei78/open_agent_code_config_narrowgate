@@ -223,9 +223,10 @@ def test_ed25519_signing_roundtrip(tmp_path: Path) -> None:
     private, public = generate_ed25519_keypair()
     signature = sign_record_ed25519(record, private)
     assert verify_signature_ed25519(record, signature, public)
-    assert verify_bundle_at_load_ed25519(record, signature, public, root=str(root), baseline=baseline("moderate"))
+    now = "2026-12-26T23:30:00+09:00"  # fixed clock: the fixture expires at 2026-12-27T23:00+09:00
+    assert verify_bundle_at_load_ed25519(record, signature, public, root=str(root), baseline=baseline("moderate"), now=now)
     files = {".claude/settings.json": (root / ".claude/settings.json").read_bytes()}
-    assert verify_record_ed25519(record, files, signature, public, baseline=baseline("moderate"))
+    assert verify_record_ed25519(record, files, signature, public, baseline=baseline("moderate"), now=now)
 
 
 def test_policy_digest_is_stable() -> None:
