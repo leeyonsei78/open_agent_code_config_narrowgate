@@ -1,0 +1,37 @@
+{
+  "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "note": "Cross-OS/cross-Python reproduction of frozen R1b on Windows 11 + Python 3.13. Windows tar skipped 12 symlinks; 2 benign symlink bundles (FP-STRUCT) absent from R1c: blocked 660 (614 TP + 46 FP-UNKNOWN) vs R1b 662 (614 TP + 46 FP-UNKNOWN + 2 FP-STRUCT). Zero logic drift.",
+  "checks": {
+    "wild_audit_per_repo.csv": {
+      "r1b": "b61c0f2583ec5dedc8782189e5e407053d7b61512b7194980cd80851b986a64e",
+      "r1c": "fda1b59e04bdec38a521de64cfe400d68bbccc67029dc91b8d145139fdd75ebd",
+      "match": false
+    },
+    "wild_audit_summary.json": {
+      "r1b": "8917799b5d025f5a96642ed5c5abb46f13590c23b6db9d028b0c2c1794250010",
+      "r1c": "c29a4c3eaeddccf9f2e3f4aa8216fac492b2e7da5b0a09cc3a39a94d6a606280",
+      "match": false
+    },
+    "decision_breakdown.csv": {
+      "r1b": "6e3443ccb0086a50be6ac06b239876bd29b58da05c1670fc2709d71cefd69442",
+      "r1c": "6e3443ccb0086a50be6ac06b239876bd29b58da05c1670fc2709d71cefd69442",
+      "match": true
+    },
+    "artifact_coverage_summary.json": {
+      "r1b": "bd8868e2d05da6e860b5758a7d6290ad698dda4ed48d11ceeccc9f7cd9d2ef07",
+      "r1c": "00d51aca148e8fdcc60ef925cd8cdd90a7261d04b0cfd3cefd5b30daa1f67cf5",
+      "match": false
+    },
+    "manual_sample.csv": {
+      "r1b": "db693bdc3450c9dd5a42b769add6decb4cb66b9902a65bcf54dd374f48b73a3a",
+      "r1c": "222d3c4210b366b2b190c438e7b8b2b1b0141b238873e9682babf6354096186a",
+      "match": false
+    },
+    "precision_estimate.json": {
+      "r1b": "bbe6b79db6e4efe1c1c1213c7b2d793f427e04f5339970d828b9a5792e4deede",
+      "r1c": "97e9d91d768ddfb3374ee7fd91ce4a117b3e8acc885a82a3a15ac8402545895d",
+      "match": false
+    }
+  }
+}

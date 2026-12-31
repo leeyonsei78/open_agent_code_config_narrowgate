@@ -1,0 +1,14 @@
+[
+  "repos/dotnet\u00a7sdk/.github/skills",
+  "repos/likec4\u00a7likec4/.github/agents/release.agent.md",
+  "repos/open-metadata\u00a7openmetadata/skills/connector-building/standards",
+  "repos/open-metadata\u00a7openmetadata/skills/connector-review/standards",
+  "repos/open-metadata\u00a7openmetadata/skills/connector-standards/standards",
+  "repos/open-metadata\u00a7openmetadata/skills/test-locally/standards",
+  "repos/utooland\u00a7utoo/next.js/CLAUDE.md",
+  "repos/utooland\u00a7utoo/next.js/readme.md",
+  "repos/utooland\u00a7utoo/next.js/test/e2e/app-dir/next-condition/fixtures/instrumentation/sym-linked-packages",
+  "repos/utooland\u00a7utoo/next.js/test/e2e/app-dir/next-condition/fixtures/middleware/sym-linked-packages",
+  "repos/utooland\u00a7utoo/next.js/test/e2e/app-dir/next-condition/fixtures/proxy/sym-linked-packages",
+  "repos/utooland\u00a7utoo/next.js/test/e2e/app-dir/next-condition/fixtures/render/sym-linked-packages"
+]

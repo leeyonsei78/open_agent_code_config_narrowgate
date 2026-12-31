@@ -1,0 +1,355 @@
+{
+  "coverage_by_mechanism": {
+    "commands": {
+      "csv_rows": 1098,
+      "path_families": {
+        "commands_md": 1096,
+        "other_skills_skill_md": 2
+      },
+      "pct_recognized": 98.82,
+      "recognized_rows": 1085,
+      "unrecognized_rows": 13
+    },
+    "context_file": {
+      "csv_rows": 9470,
+      "path_families": {
+        "agents_md_root_name": 3676,
+        "claude_md_root_name": 3394,
+        "copilot_instructions_md": 1183,
+        "cursorrules": 107,
+        "dotagents_md": 29,
+        "gemini_md_root_name": 217,
+        "instructions_md": 802,
+        "other": 62
+      },
+      "pct_recognized": 99.99,
+      "recognized_rows": 9469,
+      "unrecognized_rows": 1
+    },
+    "hooks": {
+      "csv_rows": 102,
+      "path_families": {
+        "claude_settings": 95,
+        "other": 7
+      },
+      "pct_recognized": 93.14,
+      "recognized_rows": 95,
+      "unrecognized_rows": 7
+    },
+    "mcp": {
+      "csv_rows": 138,
+      "path_families": {
+        "codex_config": 4,
+        "cursor_mcp_json": 35,
+        "dot_mcp_json": 86,
+        "gemini_settings": 13
+      },
+      "pct_recognized": 100.0,
+      "recognized_rows": 138,
+      "unrecognized_rows": 0
+    },
+    "rules": {
+      "csv_rows": 997,
+      "path_families": {
+        "cursor_rules_mdc": 995,
+        "other": 2
+      },
+      "pct_recognized": 99.8,
+      "recognized_rows": 995,
+      "unrecognized_rows": 2
+    },
+    "settings": {
+      "csv_rows": 472,
+      "path_families": {
+        "claude_settings": 308,
+        "claude_settings_local": 88,
+        "codex_config": 12,
+        "gemini_settings": 33,
+        "other": 31
+      },
+      "pct_recognized": 93.43,
+      "recognized_rows": 441,
+      "unrecognized_rows": 31
+    },
+    "skills": {
+      "csv_rows": 2430,
+      "path_families": {
+        "claude_skills_skill_md": 1651,
+        "gemini_skills_skill_md": 24,
+        "github_skills_skill_md": 423,
+        "other_skills_skill_md": 332
+      },
+      "pct_recognized": 100.0,
+      "recognized_rows": 2430,
+      "unrecognized_rows": 0
+    },
+    "subagents": {
+      "csv_rows": 884,
+      "path_families": {
+        "claude_agents_md": 496,
+        "github_agents_md": 367,
+        "other": 21
+      },
+      "pct_recognized": 100.0,
+      "recognized_rows": 884,
+      "unrecognized_rows": 0
+    }
+  },
+  "coverage_by_path_family": {
+    "agents_md_root_name": {
+      "examples": [
+        "AGENTS.md",
+        "AGENTS.md",
+        "AGENTS.md"
+      ],
+      "files": 3676,
+      "pct_recognized": 100.0,
+      "recognized": 3676
+    },
+    "claude_agents_md": {
+      "examples": [
+        ".claude/agents/analyze-logs.md",
+        ".claude/agents/identify-ci-failures.md",
+        ".claude/agents/network-logs.md"
+      ],
+      "files": 496,
+      "pct_recognized": 100.0,
+      "recognized": 496
+    },
+    "claude_md_root_name": {
+      "examples": [
+        "CLAUDE.md",
+        "packages/react-sdk/CLAUDE.md",
+        "CLAUDE.md"
+      ],
+      "files": 3393,
+      "pct_recognized": 100.0,
+      "recognized": 3393
+    },
+    "claude_settings": {
+      "examples": [
+        ".claude/settings.json",
+        ".claude/settings.json",
+        ".claude/settings.json"
+      ],
+      "files": 308,
+      "pct_recognized": 100.0,
+      "recognized": 308
+    },
+    "claude_settings_local": {
+      "examples": [
+        ".claude/settings.local.json",
+        ".claude/settings.local.json",
+        ".claude/settings.local.json"
+      ],
+      "files": 88,
+      "pct_recognized": 100.0,
+      "recognized": 88
+    },
+    "claude_skills_skill_md": {
+      "examples": [
+        ".claude/skills/rig-agent-scaffold/SKILL.md",
+        ".claude/skills/rig-migrate/SKILL.md",
+        ".claude/skills/rig-provider/SKILL.md"
+      ],
+      "files": 1651,
+      "pct_recognized": 100.0,
+      "recognized": 1651
+    },
+    "codex_config": {
+      "examples": [
+        ".codex/config.toml",
+        ".codex/config.toml",
+        ".codex/config.toml"
+      ],
+      "files": 12,
+      "pct_recognized": 100.0,
+      "recognized": 12
+    },
+    "commands_md": {
+      "examples": [
+        ".claude/commands/changelog.md",
+        ".claude/commands/migration-guide.md",
+        ".claude/commands/rig-agent-scaffold.md"
+      ],
+      "files": 1098,
+      "pct_recognized": 98.82,
+      "recognized": 1085
+    },
+    "copilot_instructions_md": {
+      "examples": [
+        ".github/copilot-instructions.md",
+        ".github/copilot-instructions.md",
+        ".github/copilot-instructions.md"
+      ],
+      "files": 1183,
+      "pct_recognized": 100.0,
+      "recognized": 1183
+    },
+    "cursor_mcp_json": {
+      "examples": [
+        ".cursor/mcp.json",
+        ".cursor/mcp.json",
+        ".cursor/mcp.json"
+      ],
+      "files": 35,
+      "pct_recognized": 100.0,
+      "recognized": 35
+    },
+    "cursor_rules_mdc": {
+      "examples": [
+        ".cursor/rules/backend.mdc",
+        ".cursor/rules/frontend.mdc",
+        ".cursor/rules/rig-core.mdc"
+      ],
+      "files": 995,
+      "pct_recognized": 100.0,
+      "recognized": 995
+    },
+    "cursorrules": {
+      "examples": [
+        ".cursorrules",
+        "fern/.cursorrules",
+        "examples/showcases/mcp-demo/.cursorrules"
+      ],
+      "files": 107,
+      "pct_recognized": 100.0,
+      "recognized": 107
+    },
+    "dot_mcp_json": {
+      "examples": [
+        ".mcp.json",
+        ".mcp.json",
+        ".mcp.json"
+      ],
+      "files": 87,
+      "pct_recognized": 100.0,
+      "recognized": 87
+    },
+    "dotagents_md": {
+      "examples": [
+        ".agents/skills/vercel-react-best-practices/AGENTS.md",
+        ".agents/skills/vercel-react-best-practices/AGENTS.md",
+        ".agents/AGENTS.md"
+      ],
+      "files": 29,
+      "pct_recognized": 100.0,
+      "recognized": 29
+    },
+    "gemini_md_root_name": {
+      "examples": [
+        "GEMINI.md",
+        "GEMINI.md",
+        "config/GEMINI.md"
+      ],
+      "files": 217,
+      "pct_recognized": 100.0,
+      "recognized": 217
+    },
+    "gemini_settings": {
+      "examples": [
+        ".gemini/settings.json",
+        ".gemini/settings.json",
+        ".gemini/settings.json"
+      ],
+      "files": 33,
+      "pct_recognized": 100.0,
+      "recognized": 33
+    },
+    "gemini_skills_skill_md": {
+      "examples": [
+        ".gemini/skills/triage/SKILL.md",
+        ".gemini/skills/capemon-developer/SKILL.md",
+        ".gemini/skills/devcontainer-management/SKILL.md"
+      ],
+      "files": 24,
+      "pct_recognized": 100.0,
+      "recognized": 24
+    },
+    "gitattributes": {
+      "examples": [
+        ".github/skills/.gitattributes"
+      ],
+      "files": 1,
+      "pct_recognized": 100.0,
+      "recognized": 1
+    },
+    "github_agents_md": {
+      "examples": [
+        ".github/agents/basic-client-agent.md",
+        ".github/agents/web.agent.md",
+        ".github/agents/fixer.agent.md"
+      ],
+      "files": 367,
+      "pct_recognized": 100.0,
+      "recognized": 367
+    },
+    "github_skills_skill_md": {
+      "examples": [
+        ".github/skills/github-pr-inline-reply/SKILL.md",
+        ".github/skills/policy-authoring/SKILL.md",
+        ".github/skills/policy-codebase-reference/SKILL.md"
+      ],
+      "files": 444,
+      "pct_recognized": 100.0,
+      "recognized": 444
+    },
+    "instructions_md": {
+      "examples": [
+        ".github/instructions/rig.instructions.md",
+        ".github/instructions/bicep.instructions.md",
+        ".github/instructions/detections.instructions.md"
+      ],
+      "files": 802,
+      "pct_recognized": 100.0,
+      "recognized": 802
+    },
+    "other": {
+      "examples": [
+        ".github/instructions/architecture_validation_instructions.md",
+        ".github/instructions/codebase_analysis_instructions.md",
+        ".github/instructions/gui_translation_instructions.md"
+      ],
+      "files": 2737,
+      "pct_recognized": 3.0,
+      "recognized": 82
+    },
+    "other_skills_skill_md": {
+      "examples": [
+        ".cursor/skills/medialibrary-development/SKILL.md",
+        ".cursor/skills/pest-testing/SKILL.md",
+        ".cursor/skills/tailwindcss-development/SKILL.md"
+      ],
+      "files": 334,
+      "pct_recognized": 100.0,
+      "recognized": 334
+    },
+    "plugin_json": {
+      "examples": [
+        "apps/cli/ai/plugin/.claude-plugin/plugin.json",
+        "claude-plugin/atomic-agents/.claude-plugin/plugin.json",
+        "skills/.claude-plugin/plugin.json"
+      ],
+      "files": 36,
+      "pct_recognized": 0.0,
+      "recognized": 0
+    }
+  },
+  "dataset_mechanism_csv_rows": {
+    "commands": 1098,
+    "context_file": 9470,
+    "hooks": 102,
+    "mcp": 138,
+    "rules": 997,
+    "settings": 472,
+    "skills": 2430,
+    "subagents": 884
+  },
+  "files_in_repo_dirs": 18153,
+  "files_matched_to_dataset_csv": 15428,
+  "files_recognized": 15449,
+  "files_unmatched_to_dataset_csv": 2725,
+  "files_unrecognized": 2704,
+  "note": "coverage of narrowgate's R1b artefact registry (17 types, 38 patterns) over the Galster et al. v1.0.0 corpus",
+  "parameters_file": "docs/spec_snapshot/r1b_model_parameters.json"
+}
