@@ -1,0 +1,25 @@
+{"processed_now": 0, "done_total": 16, "total": 16}
+{
+  "n_repos": 16,
+  "with_artifact": 16,
+  "verdicts_moderate_all": {
+    "admit": 11,
+    "rewrite": 1,
+    "reject": 4
+  },
+  "verdicts_moderate_with_artifact": {
+    "admit": 11,
+    "rewrite": 1,
+    "reject": 4
+  },
+  "verdicts_lenient_all": {
+    "admit": 11,
+    "rewrite": 1,
+    "reject": 4
+  },
+  "verdicts_strict_all": {
+    "admit": 11,
+    "rewrite": 1,
+    "reject": 4
+  }
+}

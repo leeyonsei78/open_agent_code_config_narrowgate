@@ -1,0 +1,33 @@
+{
+  "branch": "exp/r1d-oos-laptop-20270102",
+  "output": "exp/r1d_oos_20270102/out",
+  "command": [
+    "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "C:\\work\\open_agent_code_config_narrowgate\\scripts\\r1b\\run_r1b_audit.py",
+    "--repos",
+    "C:\\work\\e4p1_eval\\p1d_holdout_repos",
+    "--out",
+    "C:\\work\\open_agent_code_config_narrowgate\\exp\\r1d_oos_20270102\\out",
+    "--seed",
+    "20270102",
+    "--max-seconds",
+    "600"
+  ],
+  "parameter_snapshot": "docs/spec_snapshot/r1b_model_parameters.json",
+  "parameter_sha256": "66341d3dc6cb3c47331fe37e4b7243116736bcf1646727463792cac44bbb271c",
+  "p1d_manifest_sha256": "b3f7434fa10b13f2e27cb4039fc75fce0a8ec6339073df068e1fb33ebba1c15e",
+  "raw_outputs": [
+    "decision_breakdown.csv",
+    "r1d_oos_results.json",
+    "report.md",
+    "repro_manifest_r1d_oos.json",
+    "runner_stderr.txt",
+    "runner_stdout.txt",
+    "schema_reject_keys.csv",
+    "split_manifest.json",
+    "wild_audit_per_repo.csv",
+    "wild_audit_per_repo.partial.jsonl",
+    "wild_audit_summary.json",
+    "wild_audit_timing.json"
+  ]
+}

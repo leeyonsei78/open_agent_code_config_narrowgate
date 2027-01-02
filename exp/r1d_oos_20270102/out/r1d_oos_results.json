@@ -1,0 +1,133 @@
+{
+  "evaluation": "R1d frozen R1b parameter evaluation",
+  "seed": 20270102,
+  "parameters": {
+    "derived_from": "docs/spec_snapshot/phase1_model_parameters.json",
+    "derived_from_sha256": "6e3b554e87af1025c4e206721125f55ac59fc41275a8e9b3349857aaf8bf318a",
+    "file": "docs/spec_snapshot/r1b_model_parameters.json",
+    "sha256": "66341d3dc6cb3c47331fe37e4b7243116736bcf1646727463792cac44bbb271c"
+  },
+  "dataset": {
+    "source": "C:\\work\\qmigrate_poc\\exp\\public_eval_20261231\\p1d_holdout",
+    "input_root": "C:\\work\\e4p1_eval\\p1d_holdout_repos",
+    "criteria": "all locally available P1d holdout directories, no rule or parameter tuning",
+    "repository_count": 16,
+    "repositories": [
+      "GianisTsol__python-p2p",
+      "HoloInsight__holoinsight",
+      "binarywang__WxJava",
+      "binjr__binjr",
+      "dhondta__python-codext",
+      "huahua132__skynet_fly",
+      "izcoser__stegpy",
+      "katvio__fractum",
+      "kpdyer__fteproxy",
+      "m32__endesive",
+      "mathiasertl__django-ca",
+      "neo4j__neo4j-java-driver",
+      "pingidentity__ldapsdk",
+      "priyansh-anand__steganographer",
+      "scalar-labs__btm",
+      "skydeadpeng__hongguo-android-cast"
+    ],
+    "galster_directory_count": 4738,
+    "galster_name_overlap_count": 0,
+    "galster_name_overlap": [],
+    "interpretation": "strict corpus-disjoint relative to the local Galster directory snapshot; no directory-name overlap observed"
+  },
+  "admit_rate": {
+    "ci95": [
+      44.4,
+      85.84
+    ],
+    "k": 11,
+    "n": 16,
+    "pct": 68.75
+  },
+  "verdict_counts": {
+    "admit": 11,
+    "rewrite": 1,
+    "reject": 4
+  },
+  "flagged_count": 5,
+  "flagged_by_verdict": {
+    "reject": 4,
+    "rewrite": 1
+  },
+  "wilson_95_ci_pct": [
+    44.4,
+    85.84
+  ],
+  "fp_candidates": {
+    "status": "not_adjudicated",
+    "count": 5,
+    "definition": "all non-admit rows are an adjudication queue; no false-positive labels are inferred",
+    "repos": [
+      {
+        "repo": "HoloInsight__holoinsight",
+        "verdict": "rewrite",
+        "primary_reason": "widening",
+        "reason_codes": "widening"
+      },
+      {
+        "repo": "huahua132__skynet_fly",
+        "verdict": "reject",
+        "primary_reason": "structural",
+        "reason_codes": "structural;parse_failure"
+      },
+      {
+        "repo": "m32__endesive",
+        "verdict": "reject",
+        "primary_reason": "schema_reject",
+        "reason_codes": "schema_reject;ambiguous"
+      },
+      {
+        "repo": "mathiasertl__django-ca",
+        "verdict": "reject",
+        "primary_reason": "parse_failure",
+        "reason_codes": "parse_failure"
+      },
+      {
+        "repo": "skydeadpeng__hongguo-android-cast",
+        "verdict": "reject",
+        "primary_reason": "parse_failure",
+        "reason_codes": "parse_failure"
+      }
+    ]
+  },
+  "runtime": {
+    "wall_seconds": null,
+    "wall_measurement": "not captured as one process; the shell limit required resumable audit chunks",
+    "per_repo_timing": {
+      "note": "measured on this machine; excluded from deterministic result tables",
+      "n": 16,
+      "median_ms": 4792.753,
+      "p95_ms": 62188.231,
+      "p99_ms": 62188.231,
+      "max_ms": 142019.339
+    },
+    "timing_source": "wild_audit_timing.json"
+  },
+  "windows_symlink_observation": {
+    "total_symlinks": 2,
+    "repos_with_symlinks": [
+      {
+        "repo": "huahua132__skynet_fly",
+        "n_symlinks": 2
+      }
+    ],
+    "note": "The audit enumerated the Windows checkout as provided; no symlink normalization or translation was applied."
+  },
+  "command": [
+    "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "C:\\work\\open_agent_code_config_narrowgate\\scripts\\r1b\\run_r1b_audit.py",
+    "--repos",
+    "C:\\work\\e4p1_eval\\p1d_holdout_repos",
+    "--out",
+    "C:\\work\\open_agent_code_config_narrowgate\\exp\\r1d_oos_20270102\\out",
+    "--seed",
+    "20270102",
+    "--max-seconds",
+    "600"
+  ]
+}

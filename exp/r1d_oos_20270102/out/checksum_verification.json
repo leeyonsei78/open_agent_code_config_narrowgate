@@ -1,0 +1,83 @@
+{
+  "manifest": "SHA256SUMS_r1d_oos.txt",
+  "excluded_from_manifest": [
+    "checksum_verification.json",
+    "SHA256SUMS_r1d_oos.txt"
+  ],
+  "files_checked": 12,
+  "all_ok": true,
+  "checks": [
+    {
+      "file": "decision_breakdown.csv",
+      "expected": "2771ab2847900f2809898cc06e25282746473e32b19ae9261820305063cfcf1b",
+      "actual": "2771ab2847900f2809898cc06e25282746473e32b19ae9261820305063cfcf1b",
+      "ok": true
+    },
+    {
+      "file": "r1d_oos_results.json",
+      "expected": "41380de444309ebe01677f3ff4aa78a57baba8ea131717debce3e252cddeb8dd",
+      "actual": "41380de444309ebe01677f3ff4aa78a57baba8ea131717debce3e252cddeb8dd",
+      "ok": true
+    },
+    {
+      "file": "report.md",
+      "expected": "2c481c5ac3183fbde87799acd7e5f0fbeac9af8b55fb25a8e4f4ecb3088616a3",
+      "actual": "2c481c5ac3183fbde87799acd7e5f0fbeac9af8b55fb25a8e4f4ecb3088616a3",
+      "ok": true
+    },
+    {
+      "file": "repro_manifest_r1d_oos.json",
+      "expected": "be01b4052f8b51cd8cacadf6357ecaf39e1831d57c314b020edd8debc3d88a9a",
+      "actual": "be01b4052f8b51cd8cacadf6357ecaf39e1831d57c314b020edd8debc3d88a9a",
+      "ok": true
+    },
+    {
+      "file": "runner_stderr.txt",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ok": true
+    },
+    {
+      "file": "runner_stdout.txt",
+      "expected": "5fd2ff401b401a1f9240f2b4b8520bd65cd70c23c6da3f467ab39e8cf373ab2f",
+      "actual": "5fd2ff401b401a1f9240f2b4b8520bd65cd70c23c6da3f467ab39e8cf373ab2f",
+      "ok": true
+    },
+    {
+      "file": "schema_reject_keys.csv",
+      "expected": "4925d7de2d8c3bf5f974bd5ef6bbc79debe6b0f110fd40e3d746021e3cdb5298",
+      "actual": "4925d7de2d8c3bf5f974bd5ef6bbc79debe6b0f110fd40e3d746021e3cdb5298",
+      "ok": true
+    },
+    {
+      "file": "split_manifest.json",
+      "expected": "2a2da61cff083ae5ea925cd9806bfc8c8e761835b5361f607caea2666887fa22",
+      "actual": "2a2da61cff083ae5ea925cd9806bfc8c8e761835b5361f607caea2666887fa22",
+      "ok": true
+    },
+    {
+      "file": "wild_audit_per_repo.csv",
+      "expected": "225e3f00b549924d5b781c7697b3f038bd10493f99f0367141e889de0363e67c",
+      "actual": "225e3f00b549924d5b781c7697b3f038bd10493f99f0367141e889de0363e67c",
+      "ok": true
+    },
+    {
+      "file": "wild_audit_per_repo.partial.jsonl",
+      "expected": "dfbd208e93e9a5c70d4be813f86dc6fa58e24fc1a04a3094e9c73ef01d320e57",
+      "actual": "dfbd208e93e9a5c70d4be813f86dc6fa58e24fc1a04a3094e9c73ef01d320e57",
+      "ok": true
+    },
+    {
+      "file": "wild_audit_summary.json",
+      "expected": "3459fa93c8bee25cb9dce59fea0bb793959994473e1c3cfd7a47d25cb8422155",
+      "actual": "3459fa93c8bee25cb9dce59fea0bb793959994473e1c3cfd7a47d25cb8422155",
+      "ok": true
+    },
+    {
+      "file": "wild_audit_timing.json",
+      "expected": "7edca8eacc8f45a1d781cc0f3d9d6fedba9af5b7dcbb16a53fa8545e2cab8665",
+      "actual": "7edca8eacc8f45a1d781cc0f3d9d6fedba9af5b7dcbb16a53fa8545e2cab8665",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "evaluation": "R1d frozen R1b parameter evaluation on the P1d public holdout",
+  "selection": {
+    "source": "C:\\work\\qmigrate_poc\\exp\\public_eval_20261231\\p1d_holdout",
+    "input_root": "C:\\work\\e4p1_eval\\p1d_holdout_repos",
+    "criteria": "all locally available P1d holdout directories, no rule or parameter tuning",
+    "repository_count": 16,
+    "repositories": [
+      "GianisTsol__python-p2p",
+      "HoloInsight__holoinsight",
+      "binarywang__WxJava",
+      "binjr__binjr",
+      "dhondta__python-codext",
+      "huahua132__skynet_fly",
+      "izcoser__stegpy",
+      "katvio__fractum",
+      "kpdyer__fteproxy",
+      "m32__endesive",
+      "mathiasertl__django-ca",
+      "neo4j__neo4j-java-driver",
+      "pingidentity__ldapsdk",
+      "priyansh-anand__steganographer",
+      "scalar-labs__btm",
+      "skydeadpeng__hongguo-android-cast"
+    ],
+    "galster_directory_count": 4738,
+    "galster_name_overlap_count": 0,
+    "galster_name_overlap": [],
+    "interpretation": "strict corpus-disjoint relative to the local Galster directory snapshot; no directory-name overlap observed"
+  },
+  "source_sha256": {
+    "p1d_manifest.json": "b3f7434fa10b13f2e27cb4039fc75fce0a8ec6339073df068e1fb33ebba1c15e",
+    "p1d_holdout_protocol.md": "19bb81db5fb78fceec0c60d578f0f079af9ca4a7370050edf0071becee278a94",
+    "r1b_model_parameters.json": "66341d3dc6cb3c47331fe37e4b7243116736bcf1646727463792cac44bbb271c",
+    "galster_repos.csv": "3864af409c28c749ec3e22bde62c6720e509ad1a694e38ebe32b72635fdf63ed"
+  }
+}

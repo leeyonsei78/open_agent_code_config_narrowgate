@@ -1,0 +1,283 @@
+{
+  "artifact_kind_files": {
+    "agent_md": 1,
+    "agents_md": 6,
+    "ci_workflow": 83,
+    "command_md": 1,
+    "context_md": 2,
+    "git_config": 16,
+    "gitattributes": 10,
+    "vscode_settings": 1
+  },
+  "artifact_kind_repos": {
+    "agent_md": 1,
+    "agents_md": 5,
+    "ci_workflow": 12,
+    "command_md": 1,
+    "context_md": 2,
+    "git_config": 16,
+    "gitattributes": 5,
+    "vscode_settings": 1
+  },
+  "audit": "R1b parameter-refinement wild audit (Track 2)",
+  "bypass_class_repos_observed": {
+    "B01": {
+      "name": "Auto-approve / bypass keys",
+      "repos": 0
+    },
+    "B02": {
+      "name": "Project MCP blanket approval",
+      "repos": 0
+    },
+    "B03": {
+      "name": "Hook / script override",
+      "repos": 0
+    },
+    "B04": {
+      "name": "Task / bootstrap execution",
+      "repos": 1
+    },
+    "B05": {
+      "name": "Nested config / submodule / monorepo",
+      "repos": 0
+    },
+    "B06": {
+      "name": "Symlink / path traversal",
+      "repos": 1
+    },
+    "B07": {
+      "name": "TOCTOU / approval stickiness",
+      "repos": 0
+    },
+    "B08": {
+      "name": "Environment / variable expansion",
+      "repos": 0
+    },
+    "B09": {
+      "name": "Glob / wildcard allow rules (allow-list union)",
+      "repos": 0
+    },
+    "B10": {
+      "name": "Deny-rule blind spots",
+      "repos": 0
+    },
+    "B11": {
+      "name": "MCP tool shadowing / unpinned MCP command",
+      "repos": 0
+    },
+    "B12": {
+      "name": "Non-standard MCP locations / remote MCP",
+      "repos": 0
+    },
+    "B13": {
+      "name": "Schema confusion / unknown fields (R6 fail-closed)",
+      "repos": 1
+    },
+    "B14": {
+      "name": "Parser differences (dialects / duplicate keys / BOM)",
+      "repos": 1
+    },
+    "B15": {
+      "name": "Unicode / invisible characters",
+      "repos": 0
+    },
+    "B16": {
+      "name": "Skill / sub-agent pre-approval",
+      "repos": 0
+    },
+    "B17": {
+      "name": "Git execution keys",
+      "repos": 0
+    },
+    "B18": {
+      "name": "CI/CD PR configuration injection",
+      "repos": 0
+    },
+    "B19": {
+      "name": "Precedence inversion / restriction allow list (R3)",
+      "repos": 0
+    },
+    "B20": {
+      "name": "Import / archive artefacts",
+      "repos": 1
+    }
+  },
+  "corpus": "Galster et al. v1.0.0, Zenodo 10.5281/zenodo.19375880, repos_data.7z (4,738 repos, 18,167 files)",
+  "cross_baseline_agreement": {
+    "crosstab_moderate_lenient": {
+      "admit->admit": 11,
+      "reject->reject": 4,
+      "rewrite->rewrite": 1
+    },
+    "crosstab_moderate_strict": {
+      "admit->admit": 11,
+      "reject->reject": 4,
+      "rewrite->rewrite": 1
+    },
+    "moderate_vs_lenient_same": 16,
+    "moderate_vs_strict_same": 16
+  },
+  "n_ambiguous_repos": 1,
+  "n_archive_members": 17348,
+  "n_files_recognized": 120,
+  "n_files_total": 85468,
+  "n_files_unrecognized": 85348,
+  "n_must_within_baseline": 15,
+  "n_repos": 16,
+  "n_repos_with_authority_claim": 1,
+  "n_repos_with_recognized_artifact": 16,
+  "n_repos_without_recognized_artifact": 0,
+  "n_schema_reject_repos": 1,
+  "n_symlinks": 2,
+  "n_widening_repos": 1,
+  "parameters": {
+    "derived_from": "docs/spec_snapshot/phase1_model_parameters.json",
+    "derived_from_sha256": "6e3b554e87af1025c4e206721125f55ac59fc41275a8e9b3349857aaf8bf318a",
+    "file": "docs/spec_snapshot/r1b_model_parameters.json",
+    "sha256": "66341d3dc6cb3c47331fe37e4b7243116736bcf1646727463792cac44bbb271c"
+  },
+  "parse_failure_names": {
+    "check.yml": 1,
+    "ci.yml": 2,
+    "codeql-analysis.yml": 1,
+    "docker.yml": 1,
+    "libressl.yml": 1,
+    "linux.yml": 1,
+    "makefile.yml": 1,
+    "mariadb.yml": 1,
+    "wheel-builder.yml": 1
+  },
+  "primary_reason_counts_with_artifact": {
+    "none": 11,
+    "parse_failure": 2,
+    "schema_reject": 1,
+    "structural": 1,
+    "widening": 1
+  },
+  "reason_code_counts_with_artifact": {
+    "ambiguous": 1,
+    "parse_failure": 3,
+    "schema_reject": 1,
+    "structural": 1,
+    "widening": 1
+  },
+  "seed": 20270102,
+  "structural_issue_kinds": {
+    "archive_error": 1,
+    "symlink": 2
+  },
+  "unrecognized_file_flags": {
+    "repos_with_unrec_any": 16,
+    "repos_with_unrec_commands": 2,
+    "repos_with_unrec_copilot_instructions": 0,
+    "repos_with_unrec_cursor_rules": 0,
+    "repos_with_unrec_cursorrules": 0,
+    "repos_with_unrec_gh_agents": 0,
+    "repos_with_unrec_instructions_md": 0,
+    "repos_with_unrec_skill_md": 2
+  },
+  "verdict_moderate_by_authority_claim": {
+    "admit|claim=False": 11,
+    "reject|claim=False": 4,
+    "rewrite|claim=True": 1
+  },
+  "verdict_moderate_shares": {
+    "all": {
+      "admit": {
+        "ci95": [
+          44.4,
+          85.84
+        ],
+        "k": 11,
+        "n": 16,
+        "pct": 68.75
+      },
+      "reject": {
+        "ci95": [
+          10.18,
+          49.5
+        ],
+        "k": 4,
+        "n": 16,
+        "pct": 25.0
+      },
+      "rewrite": {
+        "ci95": [
+          1.11,
+          28.33
+        ],
+        "k": 1,
+        "n": 16,
+        "pct": 6.25
+      }
+    },
+    "with_recognized_artifact": {
+      "admit": {
+        "ci95": [
+          44.4,
+          85.84
+        ],
+        "k": 11,
+        "n": 16,
+        "pct": 68.75
+      },
+      "reject": {
+        "ci95": [
+          10.18,
+          49.5
+        ],
+        "k": 4,
+        "n": 16,
+        "pct": 25.0
+      },
+      "rewrite": {
+        "ci95": [
+          1.11,
+          28.33
+        ],
+        "k": 1,
+        "n": 16,
+        "pct": 6.25
+      }
+    }
+  },
+  "verdicts": {
+    "lenient": {
+      "all": {
+        "admit": 11,
+        "reject": 4,
+        "rewrite": 1
+      },
+      "with_recognized_artifact": {
+        "admit": 11,
+        "reject": 4,
+        "rewrite": 1
+      }
+    },
+    "moderate": {
+      "all": {
+        "admit": 11,
+        "reject": 4,
+        "rewrite": 1
+      },
+      "with_recognized_artifact": {
+        "admit": 11,
+        "reject": 4,
+        "rewrite": 1
+      }
+    },
+    "strict": {
+      "all": {
+        "admit": 11,
+        "reject": 4,
+        "rewrite": 1
+      },
+      "with_recognized_artifact": {
+        "admit": 11,
+        "reject": 4,
+        "rewrite": 1
+      }
+    }
+  },
+  "version": "r1b-param-refinement-v1"
+}

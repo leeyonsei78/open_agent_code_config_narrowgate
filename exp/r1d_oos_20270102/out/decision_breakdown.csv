@@ -1,0 +1,4 @@
+key,kind,action,detail,count
+actionButtons,schema,reject,R6 unknown key (fail-closed),2
+ruff.lint.enable,schema,reject,R6 unknown key (fail-closed),2
+tasks,union,reject,R5: repository task/bootstrap execution refused,1
